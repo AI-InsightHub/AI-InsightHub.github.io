@@ -23,6 +23,7 @@ DESC = "AI 프롬프트, PDF 문서 요약, AI 검색 검증, 코딩, 이미지�
 JSONLD = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
 CARD_GRID = re.compile(r'(<div class="guide-card-grid">).*?(</div><p class="empty" id="guide-empty")', re.S)
 KST = timezone(timedelta(hours=9))
+GTM_SNIPPET = '<!-- Google Tag Manager -->\n<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4MHVR6Z"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag(\'js\', new Date());\n</script>\n<!-- End Google Tag Manager -->'
 ET.register_namespace("", NS)
 ET.register_namespace("atom", ATOM)
 
@@ -214,6 +215,8 @@ def validate(pages, files, guides, manifest):
     errors=[]; titles=Counter(); descriptions=Counter(); inbound=Counter()
     known_files=set(manifest or [])|{p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file()}
     for url,(path,src,p) in pages.items():
+        if src.count(GTM_SNIPPET) != 1 or src.count("GTM-P4MHVR6Z") != 1:
+            errors.append(f"{url}: missing or duplicate GTM container")
         if p.h1!=1: errors.append(f"{url}: H1 count {p.h1}")
         if p.lang!="ko": errors.append(f"{url}: missing Korean language")
         if not p.title.strip() or not p.meta.get("description"): errors.append(f"{url}: missing title/description")

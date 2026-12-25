@@ -33,3 +33,8 @@
 4. 배포 후 검색엔진 리포트에서 색인 제외 사유, 선택 canonical, 수집 오류를 확인합니다. 사이트맵 제출만으로 색인·노출을 보장하지 않습니다.
 
 공식 문서: [Google 사이트맵](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap), [URL 재수집 요청](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl), [Indexing API 적용 범위](https://developers.google.com/search/apis/indexing-api/v3/quickstart), [네이버 RSS/사이트맵](https://searchadvisor.naver.com/guide/request-feed), [네이버 소유확인](https://searchadvisor.naver.com/guide/faq-start-register), [GitHub Pages 발행 소스](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+## Google Tag Manager (Analytics)
+
+- 컨테이너: `GTM-P4MHVR6Z`. 홈과 모든 SEO 대상 HTML, 새 가이드 발행 템플릿에 Google Tag Manager 설치 코드 1회 적용. 기존 noindex 테마 예제는 제외합니다.
+- GitHub Actions SEO 검사에서 컨테이너 누락·중복을 확인합니다. GA4 측정 ID 및 Google tag가 해당 GTM 컨테이너에 적절히 설정되고 게시되어 있어야 실제 통계가 수집됩니다. GTM 컨테이너 ID 자체가 GA4 측정 ID는 아닙니다.

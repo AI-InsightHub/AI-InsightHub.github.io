@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import sys
 from urllib.parse import urlsplit
-from seo import ROOT, BASE, CATEGORIES, KST, valid_date, plain_json
+from seo import ROOT, BASE, CATEGORIES, KST, valid_date, plain_json, GTM_SNIPPET
 
 def require(value,label):
     if not isinstance(value,str) or not value.strip() or "[작성" in value:
@@ -64,7 +64,9 @@ def render(d):
       {"@type":"Article","@id":url+"#article","headline":title,"description":desc,"datePublished":pub,"dateModified":pub,"author":brand,"publisher":brand,"inLanguage":"ko-KR","mainEntityOfPage":{"@id":url+"#webpage"},"articleSection":category,"citation":[s["url"] for s in sources],"keywords":", ".join(keywords)}]}
     fulltitle=title+" | AI InsightHub"; image=BASE+"/images/og-ai-insighthub.png"
     head=f'''<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="ko"><head><meta charset="utf-8">
+{GTM_SNIPPET}
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(fulltitle)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="{url}"><meta name="theme-color" content="#10244a">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="AI InsightHub"><meta property="og:title" content="{e(fulltitle)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{image}">
