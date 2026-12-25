@@ -67,3 +67,40 @@
 .sidebar-all{display:block;margin-top:12px;border-top:1px solid var(--border);padding:11px 10px 0;font-size:12px;font-weight:750}
 @media(max-width:900px){.category-layout{grid-template-columns:minmax(0,1fr);gap:22px}.category-sidebar{position:static}.sidebar-panel nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:720px){.category-item{flex-direction:column}.category-item .category{padding:12px 9px;min-height:70px}.category-filter{border-left:0;border-top:1px solid #e8edf5;padding:5px;align-self:stretch}.category-hero-inner{padding:21px 18px 27px}.category-hero h1{font-size:32px;letter-spacing:-1px}.category-hero p{font-size:14px}.category-layout{padding:20px 16px 35px}.category-main{gap:17px}.category-main h2{font-size:20px}.category-main section{scroll-margin-top:100px}.criteria-list,.related-grid{grid-template-columns:1fr}.sidebar-panel nav{grid-template-columns:repeat(2,minmax(0,1fr))}.category-table th,.category-table td{padding:12px 10px}.category-table table{min-width:650px}.category-table td:first-of-type{min-width:170px}.section-jump a{font-size:12px;padding:6px 9px}.category-main .section-head p{font-size:13px}.answer-panel{padding:17px 16px}.answer-panel p{font-size:14px}}
+
+
+/* Service directory and detail profiles */
+.tool-head h3 a{color:var(--ink)}.tool-head h3 a:hover{color:var(--blue)}.tags a{font-size:11px;border-radius:4px;padding:3px 7px;background:#f0f4fa;color:#455b7c}.tags a:hover{background:#e4ecfb;text-decoration:none}
+.directory-heading-action{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}.directory-heading-action>a{font-size:13px;font-weight:750;white-space:nowrap}
+.directory-search{max-width:760px;box-shadow:none;margin:0 auto 20px}
+.directory-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.directory-filters .category-filter,.directory-filters .text-button{border:1px solid var(--border);padding:7px 13px;border-radius:7px;background:white;color:#405675;font-size:13px;font-weight:700}
+.directory-filters .category-filter:hover,.directory-filters .category-filter[aria-pressed=true]{background:#e9f1ff;color:#1a4ab5;border-color:#9ab8f2}
+.directory-page .tool-card p{flex:1}.directory-page .panel h2{font-size:22px;margin:0 0 8px}.directory-page .panel>p{color:var(--muted);font-size:14px}
+.profile-hero{background:white;border-bottom:1px solid var(--border)}.profile-hero-inner{max-width:1220px;margin:auto;padding:24px 28px 29px}
+.profile-breadcrumb{color:#526983}.profile-breadcrumb a{color:#385c9c}.profile-breadcrumb span[aria-current]{color:var(--ink)}
+.profile-top{display:flex;justify-content:space-between;align-items:center;gap:22px}.profile-title-group{display:flex;align-items:center;gap:17px;min-width:0}
+.profile-logo{width:66px;height:66px;border-radius:14px;font-size:23px;box-shadow:inset 0 0 0 1px #a3b6cf35}
+.profile-provider{font-size:13px;font-weight:650;color:#516987;margin:0 0 4px}
+.profile-top h1{font-size:clamp(28px,3.2vw,42px);font-weight:850;line-height:1.2;letter-spacing:-1.3px;margin:0;overflow-wrap:anywhere;word-break:normal}
+.profile-top h1 span{font-size:clamp(16px,2vw,24px);color:#617491;font-weight:650;letter-spacing:-.5px}
+.profile-actions{display:flex;gap:9px;flex-shrink:0}
+.profile-primary,.profile-secondary{display:inline-flex;align-items:center;justify-content:center;padding:11px 14px;border-radius:8px;font-size:13px;font-weight:750;white-space:nowrap}
+.profile-primary{background:var(--blue);color:white}.profile-primary:hover{background:#174cc1;text-decoration:none}
+.profile-secondary{border:1px solid #c4d5f1;background:#f1f6ff;color:#194cba}.profile-secondary:hover{background:#e6efff;text-decoration:none}
+.profile-intro{color:#405772;font-size:16px;max-width:960px;line-height:1.8;margin:18px 0 13px}
+.profile-taglist{display:flex;flex-wrap:wrap;gap:6px}.profile-taglist a{background:#eff4fd;border:1px solid #e1eafa;border-radius:5px;padding:4px 7px;color:#345783;font-size:12px;font-weight:650}
+.profile-meta{font-size:12px;color:#5d7089;display:flex;flex-wrap:wrap;gap:18px;margin-top:13px}
+.profile-meta span+span{position:relative}.profile-meta span+span:before{content:"";position:absolute;left:-9px;top:4px;width:1px;height:11px;background:#dfe7f1}
+.profile-price-table table{min-width:0;table-layout:fixed}.profile-price-table thead th:first-child,.profile-price-table tbody th{width:29%}
+.profile-price-table td,.profile-price-table th{vertical-align:top;font-size:14px;line-height:1.7;padding:13px 14px;overflow-wrap:anywhere}
+.profile-price-table td{color:#435a76}
+.pros-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pros-block,.cons-block{padding:16px;border:1px solid var(--border);border-radius:10px;background:#f9fbfd}
+.pros-block h3,.cons-block h3{font-size:16px;margin:0 0 8px}.pros-block h3{color:#126950}.cons-block h3{color:#8f5719}
+.pros-block ul,.cons-block ul{padding-left:19px;margin:0;display:flex;flex-direction:column;gap:7px;font-size:14px;color:#435a76;line-height:1.7}
+.pros-block li::marker{color:#25866c}.cons-block li::marker{color:#aa7545}
+.example-box{margin-top:17px;border:1px solid #dce7fa;border-radius:9px;background:#f2f6fe;padding:13px 15px}
+.example-box h3{font-size:14px;color:#22529b;margin:0 0 5px}.example-box p{font-size:14px;color:#3c516f;line-height:1.75;margin:0}
+.service-related{display:flex;flex-direction:row;align-items:center;gap:9px}.service-related .tool-icon{width:34px;height:34px;font-size:12px}.service-related>div{min-width:0;display:flex;flex-direction:column;overflow-wrap:anywhere}
+@media(max-width:1050px){.profile-top{align-items:flex-start;flex-direction:column;gap:13px}.profile-actions{flex-wrap:wrap}.header-inner .nav{gap:13px}}
+@media(max-width:720px){.profile-hero-inner{padding:21px 18px 24px}.profile-title-group{gap:12px}.profile-logo{width:50px;height:50px;font-size:17px}.profile-top h1{letter-spacing:-.8px}.profile-intro{font-size:14px;margin:14px 0}.profile-actions{width:100%}.profile-primary,.profile-secondary{padding:10px;flex:1}.profile-price-table td,.profile-price-table th{padding:10px;font-size:13px}.profile-price-table tbody th{width:33%}.pros-grid{grid-template-columns:1fr}.directory-search{margin-bottom:15px}.directory-filters{gap:5px;margin-bottom:20px}.directory-filters .category-filter,.directory-filters .text-button{font-size:12px;padding:6px 9px}.directory-heading-action{gap:6px}.directory-heading-action>a{font-size:11px}.directory-page .section-head h2{font-size:21px}}
