@@ -1,12 +1,13 @@
 # AI-InsightHub.github.io
 
-## Model benchmark pages (Stage 4)
+## AI 모델 벤치마크 자동 갱신
 
-- `/ai-ranking/`: dated editorial sample, sortable by score, cost per task, or time per task.
-- `/ai-model-compare/`: select two or three configurations. All metrics are from the same snapshot.
-- Source: https://artificialanalysis.ai/embed/llm-performance-leaderboard (Artificial Analysis Intelligence Index v5.1.1; accessed 2026-12-25). Model scores and cost/time are limited quotations, not an API feed or exhaustive ranking. See https://artificialanalysis.ai/brand-kit for citation rules and obtain appropriate rights before commercial, bulk or automated redistribution.
-- To update the dated snapshot, verify the version, date, configuration, provider, and units; update static ranking rows, comparison table defaults, comparison JSON, and homepage preview together. Keep the source links and avoid mixing index versions.
-
+- 성능: [Epoch Capabilities Index](https://epoch.ai/eci), [공개 CSV](https://epoch.ai/data/eci_scores.csv), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 원본 ECI 점수만 사용하며 타 지표와 섞지 않습니다.
+- `.github/scripts/update_benchmarks.py --check-only`로 매일 소스 구조, 데이터 변경과 신규 모델을 점검합니다. 실제 변경은 매주 월요일 08:00 KST 예약 작업에서 처리합니다.
+- `assets/data/benchmark-metrics.json`: 공식 API 가격(USD/100만 텍스트 토큰, 입력/출력 분리), 공개 재사용 허용 속도(출력 토큰/초), 정확한 모델 ID, 확인일, URL 및 측정 조건. 출처 및 조건을 재확인한 뒤 필요한 값만 변경합니다. 확인되지 않은 값은 제거하고 임의로 추정하지 않습니다. 속도는 재사용 가능 라이선스 명시가 필수입니다.
+- `python3 .github/scripts/update_benchmarks.py` → `python3 .github/scripts/seo.py --write` → `python3 .github/scripts/seo.py`. 동일 스냅샷에서 홈페이지, 순위표, 비교 페이지 및 데이터 JSON을 생성합니다. 변경이 없으면 날짜만 바꾸지 않습니다. CSV 오류 시 기존 정상 데이터 유지. 대량 누락, 중복, 비정상 수치 검사.
+- 예약 작업은 GitHub 연결을 사용해 검사를 통과한 변경을 main에 원자적으로 커밋하고 기존 Pages 배포를 확인합니다. API 키·유료 데이터 공급사는 필요하지 않습니다. 연결 끊김·데이터 오류 시 배포하지 않고 알립니다.
+- 구글·네이버 인증 및 애널리틱스 설정을 보존합니다. AI 서비스 상세 페이지 추가는 이 모델 목록과 별개입니다.
 
 ## AI practical guides (Stage 5)
 

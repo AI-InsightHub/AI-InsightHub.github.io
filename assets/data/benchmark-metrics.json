@@ -1,0 +1,9 @@
+{
+  "Claude Opus 5.6": {"price": {"input": 4, "output": 20, "unit": "USD/1M text tokens", "conditions": "Claude Platform 기본 요금", "verified_on": "2026-12-25", "url": "https://www.anthropic.com/claude/opus"}},
+  "Claude Fable 5.2": {"price": {"input": 8, "output": 40, "unit": "USD/1M text tokens", "conditions": "Claude Platform 기본 요금", "verified_on": "2026-12-25", "url": "https://www.anthropic.com/claude/fable"}},
+  "Claude Sonnet 5.6": {"price": {"input": 2, "output": 10, "unit": "USD/1M text tokens", "conditions": "Claude Platform 기본 요금", "verified_on": "2026-12-25", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"}},
+  "GPT-6.3 Astra": {"price": {"input": 8, "output": 40, "unit": "USD/1M text tokens", "conditions": "OpenAI API Standard · Short", "verified_on": "2026-12-25", "url": "https://platform.openai.com/pricing"}},
+  "GPT-6.2 Sol": {"price": {"input": 2, "output": 10, "unit": "USD/1M text tokens", "conditions": "OpenAI API Standard · Short", "verified_on": "2026-12-25", "url": "https://platform.openai.com/pricing"}},
+  "GPT-6.1 Terra": {"price": {"input": 1, "output": 5, "unit": "USD/1M text tokens", "conditions": "OpenAI API Standard · Short", "verified_on": "2026-12-25", "url": "https://platform.openai.com/pricing"}},
+  "GPT-6 Luna": {"price": {"input": 0.1, "output": 0.5, "unit": "USD/1M text tokens", "conditions": "OpenAI API Standard · Short", "verified_on": "2026-12-25", "url": "https://platform.openai.com/pricing"}}
+}
