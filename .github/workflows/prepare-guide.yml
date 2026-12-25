@@ -1,0 +1,43 @@
+name: Prepare approved AI guide
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Approved JSON filename without .json (in .github/guide-drafts/)"
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: prepare-approved-guide
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Generate the guide, list, RSS, sitemap and validate
+        env:
+          GUIDE_SLUG: ${{ inputs.slug }}
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/publish_guide.py "$GUIDE_SLUG"
+          python3 .github/scripts/seo.py --write
+          python3 .github/scripts/seo.py
+      - name: Push review branch (does not publish)
+        env:
+          GUIDE_SLUG: ${{ inputs.slug }}
+        run: |
+          set -euo pipefail
+          branch="guide-review-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git switch -c "$branch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "guides/$GUIDE_SLUG/index.html" guides/index.html guides/feed.xml sitemap.xml
+          git commit -m "Prepare reviewed AI guide: $GUIDE_SLUG"
+          git push origin "HEAD:refs/heads/$branch"
+          printf 'Review and merge to main: https://github.com/%s/compare/main...%s?expand=1\n' "$GITHUB_REPOSITORY" "$branch" >> "$GITHUB_STEP_SUMMARY"

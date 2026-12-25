@@ -1,0 +1,28 @@
+{
+  "approved": false,
+  "slug": "example",
+  "title": "[작성: 제목]",
+  "description": "[작성: 고유 메타설명]",
+  "category": "입문·글쓰기",
+  "verified_date": "[작성: YYYY-MM-DD]",
+  "keywords": ["[작성: 관련 검색어]"],
+  "intro": "[작성: 먼저 직접 답변]",
+  "summary": ["[작성: 핵심 요약 1]", "[작성: 핵심 요약 2]"],
+  "sections": [
+    {"heading": "[작성: 소제목 1]", "paragraphs": ["[작성: 근거가 있는 내용]"]},
+    {"heading": "[작성: 소제목 2]", "paragraphs": ["[작성: 구체적인 실행 절차]"]},
+    {"heading": "[작성: 소제목 3]", "paragraphs": ["[작성: 주의 사항과 한계]"]}
+  ],
+  "prompts": [{"label": "[작성: 프롬프트 제목]", "text": "[작성: 실전 입력 예시]"}],
+  "faq": [
+    {"question": "[작성: 질문 1]", "answer": "[작성: 답변 1]"},
+    {"question": "[작성: 질문 2]", "answer": "[작성: 답변 2]"},
+    {"question": "[작성: 질문 3]", "answer": "[작성: 답변 3]"}
+  ],
+  "conclusion": "[작성: 다음 단계]",
+  "sources": [
+    {"label": "[작성: 공식 출처 1]", "url": "[작성: 검증한 HTTPS URL]"},
+    {"label": "[작성: 공식 출처 2]", "url": "[작성: 검증한 HTTPS URL]"}
+  ],
+  "related": [{"label": "AI 서비스 목록", "path": "/tools/"}]
+}
