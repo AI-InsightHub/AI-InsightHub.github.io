@@ -1,0 +1,32 @@
+.deals{max-width:1220px;margin:auto;padding:28px}
+.intro{background:radial-gradient(circle at 95% 135%,#3979f7 0 18%,transparent 18.2% 23%,#ffffff15 23.2% 30%,transparent 30.2%),linear-gradient(115deg,#102d67,#215add);border-radius:20px;padding:36px 44px;color:white}
+.eyebrow,.intro small{font-size:13px;color:#d9eaff;font-weight:600}
+.intro h1{font-size:clamp(26px,4vw,40px);letter-spacing:-.05em;margin:12px 0 0}
+.intro p{margin:5px 0 20px;color:#e9f2ff}
+.deals form{display:flex;max-width:640px;background:white;padding:6px;border-radius:12px;margin-bottom:10px}
+.deals input{flex:1;min-width:0;border:0;padding:0 12px}
+.deals button,.deals select{border:1px solid var(--border);background:white;color:var(--ink);border-radius:9px;font:inherit;font-size:14px;padding:9px 14px;font-weight:600}
+.deals form button,#chips [aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}
+.deals button:hover{border-color:var(--blue)}
+#chips,.controls,.entry header,.end{display:flex;align-items:center;gap:8px}
+#chips{margin:25px 0 14px;overflow:auto;padding:4px;white-space:nowrap}
+#chips button{border-radius:25px}
+.controls{flex-wrap:wrap}
+#count{margin-right:auto;font-size:20px}
+.notice,.entry small{font-size:13px;color:var(--muted)}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:18px 0}
+.entry{background:white;border:1px solid var(--border);border-radius:16px;padding:22px;display:flex;flex-direction:column;overflow-wrap:anywhere;word-break:normal}
+.entry:hover{border-color:#96b8f7;box-shadow:0 6px 20px #132e6110}
+.entry header{justify-content:space-between;font-size:13px;color:var(--muted)}
+.entry b{color:#1753bf;background:#edf4ff;border-radius:6px;padding:4px 9px}
+.entry .free{background:#e5f9ef;color:#087153}
+.entry .sale{background:#fff1dd;color:#a33d00}
+.entry h2{font-size:19px;margin:16px 0 6px}
+.entry h3{font-size:18px;color:var(--blue-dark);margin:0 0 12px;line-height:1.4}
+.entry p{margin:0 0 14px;font-size:14px;color:var(--muted)}
+.entry .meta{margin-top:auto;padding:12px 0}
+.end{border-top:1px solid var(--border);padding-top:14px;justify-content:space-between;font-size:14px;font-weight:650}
+#more{display:block;margin:20px auto;padding:12px 44px}
+#more[hidden]{display:none}
+@media(max-width:940px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.deals{padding:16px}.intro{padding:24px 18px}.intro p{font-size:14px}#cards{grid-template-columns:1fr}#count{width:100%}.controls select,.controls button{font-size:13px;padding:8px 5px;flex:auto}}
