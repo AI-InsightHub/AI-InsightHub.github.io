@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta name="naver-site-verification" content="fa654e05c0f7a10fc6d755d05e2541da2753e511" />
+  <meta name="google-site-verification" content="W5FbpRVxqhJHgKf3ho0dQhQQL02hMql6AG0A9tsJELk" />
+  <meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4MHVR6Z"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 구독료 할인 계산기 | 월 결제액과 연간 절약액 비교 – AI InsightHub</title>
+<meta name="description" content="월 구독료와 할인율, 남은 월 한도, 카드 연회비를 입력해 실제 청구 예상액과 1년 순절약액을 비교하세요.">
+<link rel="canonical" href="https://ai-insighthub.github.io/deals/calculator/">
+<link rel="stylesheet" href="/assets/css/insighthub.css">
+<link rel="stylesheet" href="/deals/deals.css?v=4">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"AI 구독료 할인 계산기","url":"https://ai-insighthub.github.io/deals/calculator/","description":"월 구독료와 할인율, 남은 월 한도, 카드 연회비를 입력해 실제 청구 예상액과 1년 순절약액을 비교하세요.","inLanguage":"ko"}</script>
+<link rel="stylesheet" href="/deals/personal.css"><script defer src="/deals/personal.js"></script>
+<script defer src="/deals/calculator/calc.js"></script></head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="header">
+  <div class="header-inner">
+    <a href="/" class="brand" aria-label="AI InsightHub 홈"><span class="brand-mark" aria-hidden="true">AI</span><span>AI INSIGHT<span class="brand-accent">HUB</span></span></a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="/">홈</a><a href="/ai-ranking/">AI 순위</a><a href="/#recommend">AI 추천</a><a href="/tools/">AI 서비스</a><a href="/ai-model-compare/">AI 비교</a><a href="/guides/">AI 활용 가이드</a>
+    <a href="/deals/" aria-current="page">AI 할인·이벤트</a></nav>
+    <a class="header-cta" href="/#recommend">AI 찾아보기 <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+
+<main id="main" class="deals">
+<section class="intro"><div class="eyebrow"><a href="/deals/">할인·이벤트</a>　/　계산기</div><h1>AI 구독료 할인 계산기</h1><p>월 구독료와 할인율, 남은 월 한도, 카드 연회비를 입력해 실제 청구 예상액과 1년 순절약액을 비교하세요.</p><small>원화 기준 · 입력한 금액은 서버로 전송되지 않습니다.</small></section>
+<div class="personal"><a href="/deals/calculator/" aria-current="page">구독료 계산기</a><details id="saved"><summary>즐겨찾기 <span id="savedCount">0</span><span id="urgent"></span></summary>
+<div class="saved-panel"><p>이 브라우저에만 저장됩니다. 마감일은 한국 날짜 기준이며 실제 종료 시각은 원문에서 확인하세요.</p>
+<label>마감 알림 <select id="lead"><option value="1">1일 전</option><option value="3">3일 전</option><option value="7">7일 전</option></select>부터 표시</label>
+<p>캘린더 파일(.ics)을 가져오면 마감일 오전 9시(한국시간)에 확인 일정이 생깁니다. 선택한 사전 알림 시각이 지났다면 당일 오전 9시에 알립니다. 캘린더 앱의 알림 설정을 확인하세요. 저장한 조건과 일정은 자동 갱신되지 않습니다.</p><div id="savedList"></div></div></details><span id="feedback" role="status"></span></div>
+<div class="calc-grid">
+<form id="costs" autocomplete="off">
+<h2>구독 조건</h2><p>처음 표시된 값은 계산 예시입니다.</p>
+<label>월 구독료 (원)<input name="price" type="number" required min="0" max="100000000" value="30000"></label>
+<label>혜택 방식<select name="kind"><option value="discount">청구 할인</option><option value="points">포인트 적립</option></select></label>
+<label>할인·적립률 (%)<input name="rate" type="number" required min="0" max="100" step="0.01" value="30"></label>
+<label>남은 월 한도 (<span id="unit">원</span>)<input name="cap" type="number" min="0" max="100000000" value="10000" placeholder="비워 두면 한도 없음"></label>
+<label id="conversion" hidden>1포인트 사용 가치 (원)<input name="worth" type="number" min="0" max="100" step="0.01" value="1" required disabled></label>
+<label>부담할 연회비 (원)<input name="fee" type="number" required min="0" max="100000000" value="12000"></label>
+<label>혜택 적용 개월 수<input name="months" type="number" required min="0" max="12" value="12"></label>
+<label class="eligible"><input name="eligible" type="checkbox" checked> 전월 실적과 결제 조건 충족</label>
+<button type="reset">예시 값으로 초기화</button></form>
+<section class="calc-summary" aria-live="polite"><h2>혜택 적용 월 예상 청구액</h2><strong id="bill"></strong>
+<dl><dt>월 청구 할인</dt><dd id="deduct"></dd><dt>월 적립 포인트</dt><dd id="points"></dd><dt>연간 혜택 환산액</dt><dd id="gross"></dd><dt>연회비 포함 연간 순비용</dt><dd id="net"></dd><dt id="netLabel">연간 순절약액</dt><dd id="saving"></dd></dl><p id="explain"></p>
+<a href="/deals/cards/">카드별 할인율과 한도 비교 →</a></section></div>
+<section class="how"><h2>한도와 연회비를 어떻게 입력하나요?</h2><p>같은 영역에서 월 한도 1만원 중 4천원을 이미 썼다면 남은 6천원을 입력하세요. 한도 0은 이번 달 혜택이 없다는 뜻입니다. 보유 카드의 추가 비용만 비교할 때는 연회비를 0원으로 설정하세요.</p>
+<p>매월 같은 구독료를 12개월 납부하고, 지정한 개월 수만큼 같은 혜택을 받는다고 가정합니다. 월 할인·적립은 소수점 아래를 버립니다. 포인트 가치는 직접 입력한 환산액이며 청구액에서 차감하지 않습니다. 환율, 해외 수수료, 실적 충족에 드는 추가 지출은 별도입니다.</p></section></main>
+<footer class="footer" id="about">
+  <div class="footer-inner"><div><a href="/" class="brand footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span>AI INSIGHT<span class="brand-accent">HUB</span></span></a><p>한국어 AI 서비스 추천 및 비교 정보를 제공하는 독립 정보 사이트입니다.</p></div><div class="footer-links"><a href="/guides/">AI 활용 가이드</a><a href="/#recommend">AI 추천</a><a href="/ai-model-compare/">AI 비교</a><a href="/ai-ranking/#methodology">평가 기준</a><a href="https://github.com/AI-InsightHub/AI-InsightHub.github.io/issues" target="_blank" rel="noopener noreferrer">오류 제보</a></div></div>
+  <div class="footer-bottom"><span>© 2026 AI InsightHub · 최초 콘텐츠 갱신 <time datetime="2026-12-25">2026.12.25</time></span><span>기능·요금 출처: 각 서비스 공식 홈페이지</span></div>
+</footer>
+</body>
+</html>

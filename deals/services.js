@@ -18,6 +18,7 @@
     if(!cards&&!item.querySelector('h2').textContent.includes(name==='Gemini'?'Google AI':name==='Perplexity'?'Education Pro':name))continue;
     if(item.dataset.end&&item.dataset.end<day())continue;
     const node=add(box,'article','');
+    window.dealSaves?.local(node,item);
     const titles=item.querySelectorAll('.row>div');
     if(item.dataset.end)node.dataset.end=item.dataset.end;
     add(node,'small',cards?item.dataset.bank:item.querySelector('header b').textContent);

@@ -20,7 +20,8 @@
 <link rel="stylesheet" href="/assets/css/insighthub.css">
 <link rel="stylesheet" href="/deals/deals.css?v=4">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"한시적 무료 AI 서비스","url":"https://ai-insighthub.github.io/deals/limited-free/","description":"평소 유료이거나 크레딧이 차감되는 기능을 무료로 개방한 혜택을 모았습니다.","inLanguage":"ko"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://ai-insighthub.github.io/"},{"@type":"ListItem","position":2,"name":"AI 할인·이벤트","item":"https://ai-insighthub.github.io/deals/"},{"@type":"ListItem","position":3,"name":"한시적 무료","item":"https://ai-insighthub.github.io/deals/limited-free/"}]}]}</script>
-<script defer src="/deals/deals.js?v=4"></script></head>
+<link rel="stylesheet" href="/deals/personal.css"><script defer src="/deals/personal.js"></script>
+<script defer src="/deals/deals.js?v=8"></script></head>
 <body>
 <a class="skip-link" href="#main">본문 바로가기</a>
 <header class="header">
@@ -41,6 +42,10 @@
 <form role="search"><input aria-label="혜택 검색" type="search" placeholder="서비스명, 혜택 또는 할인코드" id="query"><button>검색</button></form>
 <small>매일 08시 · 18시 수집 예정 (한국시간)</small>
 </section>
+<div class="personal"><a href="/deals/calculator/" >구독료 계산기</a><details id="saved"><summary>즐겨찾기 <span id="savedCount">0</span><span id="urgent"></span></summary>
+<div class="saved-panel"><p>이 브라우저에만 저장됩니다. 마감일은 한국 날짜 기준이며 실제 종료 시각은 원문에서 확인하세요.</p>
+<label>마감 알림 <select id="lead"><option value="1">1일 전</option><option value="3">3일 전</option><option value="7">7일 전</option></select>부터 표시</label>
+<p>캘린더 파일(.ics)을 가져오면 마감일 오전 9시(한국시간)에 확인 일정이 생깁니다. 선택한 사전 알림 시각이 지났다면 당일 오전 9시에 알립니다. 캘린더 앱의 알림 설정을 확인하세요. 저장한 조건과 일정은 자동 갱신되지 않습니다.</p><div id="savedList"></div></div></details><span id="feedback" role="status"></span></div>
 <nav class="categories" aria-label="혜택별 페이지"><a href="/deals/">전체 혜택</a><a href="/deals/coupons/">할인코드</a><a href="/deals/free-credits/">무료 크레딧</a><a href="/deals/limited-free/" aria-current="page">한시적 무료</a><a href="/deals/free-trials/">무료 체험</a><a href="/deals/api-credits/">API 크레딧</a><a href="/deals/cards/">카드 할인</a><a href="/deals/students/">학생 할인</a><a href="/deals/telecom/">통신사 할인</a><a href="/deals/ending-soon/">마감 임박</a></nav>
 <section id="results" aria-label="혜택 목록">
 <div id="chips"></div>

@@ -1,0 +1,30 @@
+.personal{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start;margin:16px 0}
+.personal>a,.personal summary,.deals .saveDeal{background:#fff;color:#194894;font-weight:650;font-size:14px;border:1px solid #d4def0;padding:9px 14px;border-radius:10px;cursor:pointer}
+.personal>a[aria-current],.deals .saveDeal[aria-pressed=true]{color:#854300;background:#fff5d7;border-color:#eccb76}
+.personal details[open]{width:100%}
+.personal summary{width:fit-content}
+#urgent,.saved-panel .soon{color:#b63e16}
+#feedback{font-size:13px;align-self:center;color:#345}
+.saved-panel{padding:16px 20px;background:white;border:1px solid var(--border);border-radius:14px;margin:10px 0;font-size:14px}
+.saved-panel p{color:var(--muted)}
+#savedList>div{border-top:1px solid var(--border);display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:12px 0}
+#savedList a{flex:1 1 300px;overflow-wrap:anywhere;font-weight:600}
+.saveDeal{align-self:flex-start;margin:0 0 12px}
+.offer .saveDeal,#products .saveDeal{margin:12px 0 0}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+#costs,.calc-summary{border-radius:18px;padding:26px;background:white;border:1px solid var(--border)}
+#costs{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:none;margin:0}
+#costs h2,#costs p,#costs .eligible,#costs button{grid-column:1/-1;margin:0}
+#costs label{font-size:14px;font-weight:650;min-width:0}
+#costs input[type=number],#costs select{display:block;margin-top:6px;width:100%;min-width:0;padding:10px;border:1px solid #bdcde6;border-radius:10px;color:var(--ink);background:#f8faff;font-size:16px}
+#costs .eligible{display:flex;align-items:center;gap:6px}
+#costs .eligible input{flex:none;width:17px;height:17px}
+.calc-grid h2{font-size:19px;margin:0}
+.calc-grid p{font-size:14px;color:var(--muted)}
+.calc-summary strong{display:block;color:var(--blue);font-size:clamp(26px,4vw,38px);letter-spacing:-.04em}
+.calc-summary dl{display:grid;grid-template-columns:auto 1fr;gap:15px 6px;border-block:1px solid var(--border);padding:22px 0}
+.calc-summary dd{text-align:right;margin:0;font-weight:700;overflow-wrap:anywhere}
+#saving,#netLabel{color:#09624f;font-weight:750}
+@media(max-width:850px){.calc-grid{grid-template-columns:1fr}}
+@media(max-width:560px){#costs,.calc-summary,.saved-panel{padding:16px}#costs{gap:14px 10px}#costs label{font-size:13px}.calc-summary dl{font-size:14px}.personal>a,.personal summary{padding:9px 10px}}
+@media(max-width:365px){#costs{grid-template-columns:1fr}}
