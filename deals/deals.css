@@ -41,3 +41,15 @@
 .entry details p{font-size:13px}
 .entry .end{flex-wrap:wrap}
 @media(max-width:640px){#stats{grid-template-columns:1fr 1fr;gap:8px}#stats div{padding:10px 14px}#stats strong{font-size:20px}.controls label{margin-right:auto}}
+
+.categories{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0;background:#fff;border:1px solid var(--border);padding:7px;border-radius:16px}
+.categories a{flex:1;text-align:center;white-space:nowrap;font-size:15px;font-weight:700;color:#405577;padding:11px 13px;border-radius:10px}
+.categories a:hover{background:#edf4ff;text-decoration:none}
+.categories a[aria-current]{background:#153a80;color:white}
+.eyebrow a{color:inherit}
+.how{margin:26px 0;padding:24px 30px;border-radius:16px;border:1px solid var(--border);background:#fff}
+.how h2{margin:0;font-size:20px}.how p{color:#405577}
+.entry .deadline{color:#af3713;font-size:14px;font-weight:700;margin-top:10px}
+.entry .method{color:#245fbb;font-size:13px;margin-top:12px}
+#chips:empty{display:none}
+@media(max-width:640px){.categories{gap:4px}.categories a{font-size:13px;padding:9px 7px}.how{padding:18px}}

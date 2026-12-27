@@ -137,11 +137,27 @@ function benefit(d){
  if(!match)return '';
  return match[0].replace(/^up to /i,'최대 ').replace(/^about /i,'약 ').replace(/^(from|starting at) (.*)/i,'$2부터').replace(/\/(month|mo)$/i,'/월').replace(/\/year$/i,'/년').replace(/%.*$/,'% 할인').replace(/(free |bonus )?credits/i,'크레딧').replace(/free tokens|tokens/i,'토큰');
 }
+const section=$('main').dataset.section||'';
+const daysLeft=d=>d.ends && d.ends!=='9999-12-31'?(Date.parse(d.ends)-Date.parse(day()))/86400000:Infinity;
+const pages={
+ 'coupons':d=>d.code||d.type==='구독 할인',
+ 'free-credits':d=>d.type==='무료 크레딧',
+ 'free-trials':d=>d.type==='무료 체험',
+ 'limited-free':d=>d.type==='한시적 무료',
+ 'api-credits':d=>(d.category==='LLM API'||/\bAPI\b/i.test(d.title||d.credit_value)&&!/\bAPI (?:checks|monitors|tests|events)\b/i.test(d.title||d.credit_value))&&
+   (d.type==='무료 크레딧'||/credits?|tokens?|requests?|API calls?|free API|API usage/i.test(d.title||d.credit_value)),
+ 'ending-soon':d=>daysLeft(d)>=0&&daysLeft(d)<=7
+};
+const defaultSort=section==='ending-soon'?1:0;
+$('sort').selectedIndex=defaultSort;
 function card(d){
  const box=add($('cards'),'article','','entry');
  const head=add(box,'header','');
  add(head,'b',d.type,d.type.includes('무료')?'free':d.type.includes('할인')?'sale':'');
  add(head,'span',d.kr);
+ if(section==='coupons')add(box,'div',d.code?'할인코드 제공':'코드 미표시 · 적용 조건 확인','method');
+ if(daysLeft(d)<=7)add(box,'div',daysLeft(d)?'D-'+daysLeft(d):'오늘 마감','deadline');
+ else if(section==='limited-free')add(box,'div',Number.isFinite(daysLeft(d))?'기간 한정':'종료일 미정','method');
  add(box,'h2',d.vendor);
  const s=d.title||d.credit_value;
  const value=benefit(d);
@@ -170,24 +186,26 @@ function render(reset=true){
  if(reset)limit=12;
  const terms=$('query').value.trim().toLowerCase().split(/\s+/);
  const area=$('area').value,origin=$('origin').value;
- const list=rows.filter(d=>(!$('focusAI').checked||!['accelerator','perk marketplace','database/backend','observability','vector DB'].includes(d.category))&&(type==='전체'||d.type===type)&&(!origin||d.sources.some(x=>x.name===origin))&&
+ const list=rows.filter(d=>(section!=='coupons'||type==='전체'||(type==='코드 있음'?!!d.code:!d.code))&&(!$('focusAI').checked||!['accelerator','perk marketplace','database/backend','observability','vector DB'].includes(d.category))&&(section==='coupons'||type==='전체'||d.type===type)&&(!origin||d.sources.some(x=>x.name===origin))&&
  (!area||d.areas.includes(area))&&(!$('region').checked||d.kr!=='해외 대상')&&terms.every(t=>d.search.includes(t)));
  const sort=$('sort').selectedIndex;
  list.sort((a,b)=>sort===2?a.vendor.localeCompare(b.vendor):sort===1?
  (a.ends||'9999').localeCompare(b.ends||'9999'):b.date.localeCompare(a.date));
+ if(!section){
  $('stats').replaceChildren();
  for(const [name,n] of [['전체 혜택',rows.length],['무료 크레딧',rows.filter(d=>d.type==='무료 크레딧').length],['학생·교육',rows.filter(d=>d.type==='학생·교육').length],['두 출처 일치',rows.filter(d=>d.sources.length>1).length]]){
   const b=add($('stats'),'div',name);add(b,'strong',n+'건');
  }
+ }
  $('count').textContent='혜택 '+list.length+'건';
  $('cards').replaceChildren();
  list.slice(0,limit).forEach(card);
- if(!list.length)add($('cards'),'p','일치하는 혜택이 없습니다. 검색어나 필터를 바꿔 보세요.');
+ if(!list.length)add($('cards'),'p',!rows.length&&section==='ending-soon'?'현재 7일 이내에 마감하는 혜택이 없습니다.':'일치하는 혜택이 없습니다. 검색어나 필터를 바꿔 보세요.');
  $('more').hidden=list.length<=limit;
  $('more').textContent='더 보기  '+Math.min(limit,list.length)+' / '+list.length;
  for(const b of $('chips').children)b.setAttribute('aria-pressed',String(b.textContent===type));
 }
-for(const name of ['전체',...Object.keys(types)]){
+for(const name of section==='coupons'?['전체','코드 있음','코드 미표시']:section?[]:['전체',...Object.keys(types)]){
  add($('chips'),'button',name).onclick=()=>{type=name;render()};
 }
 for(const name of [...Object.keys(fields),'기타'])$('area').add(new Option(name,name));
@@ -197,6 +215,7 @@ for(const id of ['sort','origin','area'])$(id).onchange=()=>render();
 $('query').form.onsubmit=e=>{e.preventDefault();render();$('results').scrollIntoView()};
 $('reset').onclick=()=>{
  for(const id of ['sort','origin','area'])$(id).selectedIndex=0;
+ $('sort').selectedIndex=defaultSort;
  $('focusAI').checked=false;$('region').checked=false;$('query').value='';type='전체';$('chips').scrollLeft=0;render();
 };
 $('more').onclick=()=>{limit+=12;render(false)};
@@ -217,7 +236,8 @@ async function load(){
   }catch{failed.push(origin);return []}
  }));
  ko=await translations;
- rows=merge(data);
+ rows=merge(data).filter(pages[section]||(()=>true));
+ for(const option of $('area').options)option.hidden=!!option.value&&!rows.some(d=>d.areas.includes(option.value));
  $('status').replaceChildren();
  if(failed.length){
   add($('status'),'span',failed.join(', ')+' 데이터를 불러오지 못했습니다. ');
