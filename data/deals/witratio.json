@@ -1,0 +1,583 @@
+{
+  "source": "witratio",
+  "attribution": "https://witratio.com/en/deals/",
+  "count": 64,
+  "offers": [
+    {
+      "vendor": "Alibaba Cloud",
+      "title": "Alibaba Cloud Model Studio: about 1M free tokens per model for new users",
+      "source_url": "https://bailian.console.aliyun.com/",
+      "category": "",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Claude API: free credits for new Console accounts",
+      "source_url": "https://platform.claude.com/",
+      "category": "",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Lindy",
+      "title": "Lindy: start with $50 in free credits",
+      "source_url": "https://www.lindy.ai/pricing",
+      "category": "agent",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "ChatGPT for Teachers free for verified US K-12 educators through June 2027",
+      "source_url": "https://chatgpt.com/pricing",
+      "category": "ai-assistant",
+      "offer_type": "student",
+      "ends": "2027-06-30",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Microsoft",
+      "title": "Microsoft 365 Personal and Premium (with Copilot) 30% off the first month or year",
+      "source_url": "https://www.microsoft.com/en-us/copilot/pricing/individuals",
+      "category": "ai-assistant",
+      "offer_type": "discount",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Notion Labs",
+      "title": "Notion for Startups: up to 6 months free Business plan with Notion AI",
+      "source_url": "https://www.notion.com/startups",
+      "category": "ai-assistant",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Notion Labs",
+      "title": "Notion Education Plan: free Plus workspace for students and educators",
+      "source_url": "https://www.notion.com/product/notion-for-education",
+      "category": "ai-assistant",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Mistral AI",
+      "title": "Mistral Pro (Le Chat / Vibe) $5.99 a month for students",
+      "source_url": "https://chat.mistral.ai/upgrade/plans",
+      "category": "ai-assistant,coding-plan,coding-agent",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Exa Labs",
+      "title": "Exa Search API: onboarding bonus plus $10/month recurring free credits",
+      "source_url": "https://docs.exa.ai/reference/pricing",
+      "category": "ai-search",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "You.com",
+      "title": "You.com Web Search API: $10 free credit (≈2,000 searches)",
+      "source_url": "https://www.you.com/plans",
+      "category": "ai-search",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "The Browser Company",
+      "title": "Dia Better Days ($100/month tier) free for 14 days",
+      "source_url": "https://www.diabrowser.com/pricing",
+      "category": "ai-search",
+      "offer_type": "free-trial",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Perplexity",
+      "title": "Perplexity Education Pro for $10 a month",
+      "source_url": "https://www.perplexity.ai/students",
+      "category": "ai-search",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Deepgram",
+      "title": "Deepgram matches Flux TTS spend with credits, up to $500",
+      "source_url": "https://deepgram.com/pricing",
+      "category": "audio",
+      "offer_type": "free-credits",
+      "ends": "2026-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Google",
+      "title": "Gemini 3.8 Flash TTS at half price until 31 Dec",
+      "source_url": "https://aistudio.google.com/",
+      "category": "audio",
+      "offer_type": "intro-price",
+      "ends": "2026-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Deepgram",
+      "title": "Deepgram Nova-3 streaming speech-to-text at promo pricing",
+      "source_url": "https://deepgram.com/pricing",
+      "category": "audio",
+      "offer_type": "discount",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Suno",
+      "title": "Suno Pro & Premier: 20% off with annual billing ($8/month)",
+      "source_url": "https://suno.com/pricing",
+      "category": "audio",
+      "offer_type": "discount",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Deepgram",
+      "title": "Deepgram: $200 free API credit, no card",
+      "source_url": "https://console.deepgram.com/signup",
+      "category": "audio",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "AssemblyAI",
+      "title": "AssemblyAI: $50 in free speech-to-text API credits, no card required",
+      "source_url": "https://www.assemblyai.com/pricing",
+      "category": "audio",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Alibaba",
+      "title": "Qoder: Qwen3.8 Max and Flash 60% off during off-peak hours",
+      "source_url": "https://docs.qoder.com/events/offpeakrate",
+      "category": "coding-agent",
+      "offer_type": "discount",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Alibaba",
+      "title": "Qoder Efficient model tier uses no credits",
+      "source_url": "https://qoder.com/",
+      "category": "coding-agent",
+      "offer_type": "free-access",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Vercel",
+      "title": "v0: $5 in one-time credits for new users",
+      "source_url": "https://v0.app/pricing",
+      "category": "coding-agent",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "CodeRabbit Inc.",
+      "title": "CodeRabbit: free forever for public open-source repos + 14-day Pro trial",
+      "source_url": "https://www.coderabbit.ai/pricing",
+      "category": "coding-agent",
+      "offer_type": "free-trial",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Amp",
+      "title": "Amp Megawatt 50% off for students and teachers",
+      "source_url": "https://ampcode.com/edu",
+      "category": "coding-agent",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Lovable",
+      "title": "Lovable Pro up to 50% off for students",
+      "source_url": "https://lovable.dev/pricing",
+      "category": "coding-agent",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Replit",
+      "title": "Replit Student Discount: 50% off Replit Core with .edu email",
+      "source_url": "https://replit.com/edu",
+      "category": "coding-agent",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Vercel",
+      "title": "v0 for Students: free student access and UI generation credits",
+      "source_url": "https://v0.app/students",
+      "category": "coding-agent",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "GitHub",
+      "title": "GitHub Copilot Fusion model costs 30% off until 31 Dec",
+      "source_url": "https://github.com/features/copilot",
+      "category": "coding-agent,coding-plan",
+      "offer_type": "discount",
+      "ends": "2026-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Alibaba",
+      "title": "Qoder: up to 6,000 bonus credits on your first subscription",
+      "source_url": "https://qoder.com/pricing",
+      "category": "coding-agent,coding-plan",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "AWS",
+      "title": "Kiro Pro: rest of the month free plus 500 trial credits on first upgrade",
+      "source_url": "https://kiro.dev/pricing",
+      "category": "coding-agent,coding-plan",
+      "offer_type": "free-trial",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Alibaba",
+      "title": "Qoder Pro free for 14 days with 300 credits",
+      "source_url": "https://qoder.com/pricing",
+      "category": "coding-agent,coding-plan",
+      "offer_type": "free-trial",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Zed Industries",
+      "title": "Zed Pro free for 14 days with $5 of model usage",
+      "source_url": "https://zed.dev/pricing",
+      "category": "coding-agent,coding-plan",
+      "offer_type": "free-trial",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "ByteDance",
+      "title": "TRAE (China) Pro from ¥69 for the first month",
+      "source_url": "https://www.trae.cn/pricing",
+      "category": "coding-agent,coding-plan",
+      "offer_type": "intro-price",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "GitHub",
+      "title": "GitHub Copilot free for verified students, teachers and OSS maintainers",
+      "source_url": "https://github.com/settings/education/benefits",
+      "category": "coding-agent,coding-plan",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "JetBrains",
+      "title": "JetBrains Student Pack: free All Products IDE license renewed yearly",
+      "source_url": "https://www.jetbrains.com/academy/student-pack/",
+      "category": "coding-agent,coding-plan",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "OpenCode",
+      "title": "OpenCode Zen: DeepSeek V4.1 Flash, Nemotron 3.5 Super VL, Beam and Hy4 flash free for a limited time",
+      "source_url": "https://opencode.ai/zen",
+      "category": "coding-agent,llm",
+      "offer_type": "free-access",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "ByteDance",
+      "title": "TRAE (China) Pro+ ¥219 and Ultra ¥629 a month",
+      "source_url": "https://www.trae.cn/pricing",
+      "category": "coding-plan",
+      "offer_type": "discount",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Anthropic",
+      "title": "Claude Max and Ultra include monthly Claude API credits",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
+      "category": "coding-plan",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Google",
+      "title": "Google AI Pro free for one year for US college students",
+      "source_url": "https://gemini.google/students/",
+      "category": "coding-plan,ai-assistant,ai-search,coding-agent",
+      "offer_type": "student",
+      "ends": "2026-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Alibaba Cloud",
+      "title": "Alibaba Cloud Coding Plan Pro ¥39.90 for the first month",
+      "source_url": "https://common-buy.aliyun.com/coding-plan",
+      "category": "coding-plan,coding-agent",
+      "offer_type": "intro-price",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Volcano Engine",
+      "title": "Ark Coding Plan: Kimi K3.1 Pro and DeepSeek V4.1 Flash use fewer credits until 31 Jan",
+      "source_url": "https://www.volcengine.com/activity/codingplan",
+      "category": "coding-plan,llm",
+      "offer_type": "discount",
+      "ends": "2027-01-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Gamma",
+      "title": "Gamma Free tier: 400 free AI presentation credits on signup",
+      "source_url": "https://gamma.app/pricing",
+      "category": "design-agent",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Figma",
+      "title": "Figma Education: free Professional plan for verified students and educators",
+      "source_url": "https://www.figma.com/education/",
+      "category": "design-agent",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Modal Labs, Inc.",
+      "title": "Modal Starter Plan: $30/month in free GPU and CPU compute credits",
+      "source_url": "https://modal.com/pricing",
+      "category": "dev-services",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Mobbin",
+      "title": "Mobbin Pro 50% off for students and educators for up to 2 years",
+      "source_url": "https://mobbin.com/education",
+      "category": "dev-services",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Sentry",
+      "title": "Sentry for Education: free 1-year plan with 50K errors and $20/mo AI credits",
+      "source_url": "https://sentry.io/for/education/",
+      "category": "dev-services",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "MongoDB",
+      "title": "MongoDB Student Pack: $50 Atlas credits plus free certification",
+      "source_url": "https://www.mongodb.com/students",
+      "category": "dev-services",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Sisyphus Ventures",
+      "title": "Untitled UI 50% off for full-time students",
+      "source_url": "https://www.untitledui.com/faqs",
+      "category": "dev-services",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Krea",
+      "title": "Krea yearly plans up to 70% off plus discounted Seedance 2.5 and other models",
+      "source_url": "https://www.krea.ai/pricing",
+      "category": "image",
+      "offer_type": "discount",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Canva",
+      "title": "Canva Education: 100% free Pro toolkit for verified K-12 schools",
+      "source_url": "https://www.canva.com/education/",
+      "category": "image",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Tencent",
+      "title": "Hunyuan Hy4 API 50% off until 31 Dec",
+      "source_url": "https://cloud.tencent.com/act/pro/tokenplan",
+      "category": "llm",
+      "offer_type": "intro-price",
+      "ends": "2026-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Tencent",
+      "title": "Hunyuan Hy4 API 50% off on Tencent Cloud International until 31 Dec",
+      "source_url": "https://www.tencentcloud.com/document/product/1300/78937",
+      "category": "llm",
+      "offer_type": "intro-price",
+      "ends": "2026-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Tencent",
+      "title": "Tencent Cloud TokenHub: 1M free tokens for MiniMax-M3 and DeepSeek V4",
+      "source_url": "https://cloud.tencent.com/act/pro/tokenplan",
+      "category": "llm",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "OpenAI",
+      "title": "OpenAI API: free daily tokens for sharing traffic data",
+      "source_url": "https://platform.openai.com/settings/organization/data-controls/sharing",
+      "category": "llm",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "AI21 Labs",
+      "title": "AI21 API: $10 free credits for 7 days",
+      "source_url": "https://studio.ai21.com/",
+      "category": "llm",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "xAI",
+      "title": "xAI Grok API Data Sharing: $150/month in free API credits",
+      "source_url": "https://x.ai/api",
+      "category": "llm",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Zhipu AI (Z.ai)",
+      "title": "Zhipu BigModel & Z.ai: new developer welcome tokens & GLM Coding bundles",
+      "source_url": "https://z.ai/subscribe",
+      "category": "llm,coding-plan",
+      "offer_type": "free-credits",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Jasper",
+      "title": "Jasper Pro: 7-day free trial plus ~20% savings on annual plans",
+      "source_url": "https://www.jasper.ai/pricing",
+      "category": "marketing-agent",
+      "offer_type": "free-trial",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Consensus",
+      "title": "Consensus Education: up to 40% off paid plans with .edu email",
+      "source_url": "https://consensus.app/pricing/",
+      "category": "research-agent",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Elicit",
+      "title": "Elicit Academic Plans: discounted Plus ($19/mo) & Pro ($69/mo) tiers",
+      "source_url": "https://elicit.com/pricing",
+      "category": "research-agent",
+      "offer_type": "student",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Clay",
+      "title": "Clay: 14-day free trial with 1,000 data credits, no card required",
+      "source_url": "https://www.clay.com/pricing",
+      "category": "sales-agent",
+      "offer_type": "free-trial",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Runway AI, Inc.",
+      "title": "Runway: 20% off paid plans annually ($12/mo) plus 125 starter credits",
+      "source_url": "https://runway.com/pricing",
+      "category": "video",
+      "offer_type": "discount",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "ByteDance",
+      "title": "CapCut Pro free for 7 days, no card",
+      "source_url": "https://www.capcut.com/pricing",
+      "category": "video",
+      "offer_type": "free-trial",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "ByteDance",
+      "title": "CapCut Pro: Seedance 2.5 video from $0.12/sec in the first month",
+      "source_url": "https://www.capcut.com/pricing",
+      "category": "video",
+      "offer_type": "intro-price",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "vendor": "Kuaishou (Kling AI)",
+      "title": "Kling AI: up to 34% off annual memberships plus 66 free credits",
+      "source_url": "https://kling.ai/membership/membership-plan",
+      "category": "video,image",
+      "offer_type": "discount",
+      "ends": "9999-12-31",
+      "last_verified": "2026-11-28"
+    }
+  ]
+}
