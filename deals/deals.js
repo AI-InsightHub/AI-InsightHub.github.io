@@ -140,6 +140,12 @@ function benefit(d){
 const section=$('main').dataset.section||'';
 const daysLeft=d=>d.ends && d.ends!=='9999-12-31'?(Date.parse(d.ends)-Date.parse(day()))/86400000:Infinity;
 const pages={
+ chatgpt:d=>/\b(OpenAI|ChatGPT)\b/i.test(d.vendor),
+ claude:d=>/\b(Anthropic|Claude)\b/i.test(d.vendor),
+ gemini:d=>/Google|Gemini/i.test(d.vendor)&&/Gemini|Google AI/i.test(d.vendor+' '+(d.title||''))&&d.id!=='google-ai-pro-students'&&!/US college/i.test(d.title||''),
+ perplexity:d=>/Perplexity/i.test(d.vendor)&&!/^Perplexity Education Pro for \$10/i.test(d.title||''),
+ cursor:d=>/^Cursor\b|^Anysphere\b/i.test(d.vendor),
+ 'kling-ai':d=>/\bKling\b/i.test(d.vendor+' '+(d.title||'')),
  'coupons':d=>d.code||d.type==='구독 할인',
  'free-credits':d=>d.type==='무료 크레딧',
  'free-trials':d=>d.type==='무료 체험',
@@ -158,6 +164,10 @@ function card(d){
  if(section==='coupons')add(box,'div',d.code?'할인코드 제공':'코드 미표시 · 적용 조건 확인','method');
  if(daysLeft(d)<=7)add(box,'div',daysLeft(d)?'D-'+daysLeft(d):'오늘 마감','deadline');
  else if(section==='limited-free')add(box,'div',Number.isFinite(daysLeft(d))?'기간 한정':'종료일 미정','method');
+ if($('main').dataset.product){
+  const purpose=/API|tokens?|pplx-/i.test([d.title,d.credit_value,d.category].join(' '))?'API·개발자':/Codex/i.test(d.vendor)?'Codex':'서비스 혜택';
+  add(box,'div',purpose+' · '+(d.code?'코드 제공':'코드 미표시'),'method');
+ }
  add(box,'h2',d.vendor);
  const s=d.title||d.credit_value;
  const value=benefit(d);
@@ -200,7 +210,7 @@ function render(reset=true){
  $('count').textContent='혜택 '+list.length+'건';
  $('cards').replaceChildren();
  list.slice(0,limit).forEach(card);
- if(!list.length)add($('cards'),'p',!rows.length&&section==='ending-soon'?'현재 7일 이내에 마감하는 혜택이 없습니다.':'일치하는 혜택이 없습니다. 검색어나 필터를 바꿔 보세요.');
+ if(!list.length)add($('cards'),'p',!rows.length&&$('main').dataset.product?'현재 수집된 추가 혜택이 없습니다. 상단 공식 안내에서 개별 프로모션을 확인하세요.':!rows.length&&section==='ending-soon'?'현재 7일 이내에 마감하는 혜택이 없습니다.':'일치하는 혜택이 없습니다. 검색어나 필터를 바꿔 보세요.');
  $('more').hidden=list.length<=limit;
  $('more').textContent='더 보기  '+Math.min(limit,list.length)+' / '+list.length;
  for(const b of $('chips').children)b.setAttribute('aria-pressed',String(b.textContent===type));
@@ -238,6 +248,10 @@ async function load(){
  ko=await translations;
  rows=merge(data).filter(pages[section]||(()=>true));
  for(const option of $('area').options)option.hidden=!!option.value&&!rows.some(d=>d.areas.includes(option.value));
+ if($('main').dataset.product){
+  $('query').form.hidden=!rows.length;
+  $('count').parentElement.hidden=!rows.length;
+ }
  $('status').replaceChildren();
  if(failed.length){
   add($('status'),'span',failed.join(', ')+' 데이터를 불러오지 못했습니다. ');
