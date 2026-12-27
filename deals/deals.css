@@ -30,3 +30,14 @@
 #more[hidden]{display:none}
 @media(max-width:940px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.deals{padding:16px}.intro{padding:24px 18px}.intro p{font-size:14px}#cards{grid-template-columns:1fr}#count{width:100%}.controls select,.controls button{font-size:13px;padding:8px 5px;flex:auto}}
+
+#stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:18px;gap:12px}
+#stats div{background:white;border:1px solid var(--border);padding:14px 20px;color:var(--muted);font-size:14px;border-radius:14px}
+#stats strong{display:block;font-size:24px;color:var(--blue-dark)}
+.entry .value{color:#1557c1;font-size:24px;font-weight:800;margin-bottom:8px}
+.entry h3{font-size:16px;font-weight:600}
+.entry details,.controls label{font-size:13px;color:var(--muted)}
+.entry summary{cursor:pointer;margin-bottom:10px}
+.entry details p{font-size:13px}
+.entry .end{flex-wrap:wrap}
+@media(max-width:640px){#stats{grid-template-columns:1fr 1fr;gap:8px}#stats div{padding:10px 14px}#stats strong{font-size:20px}.controls label{margin-right:auto}}

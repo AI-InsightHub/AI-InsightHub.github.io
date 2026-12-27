@@ -4,22 +4,26 @@ on:
     - cron: '0 9,23 * * *'
   workflow_dispatch:
   push:
-    paths: ['scripts/collect_deals.py']
+    paths: ['scripts/collect_deals.py', 'scripts/translate_deals.py']
 permissions:
   contents: write
 concurrency: collect-ai-deals
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - run: python -m pip install beautifulsoup4==4.13.4
       - id: fetch
         run: python scripts/collect_deals.py
+      - if: always() && !cancelled()
+        run: |
+          python -m pip install ctranslate2==4.9.5 sentencepiece
+          python scripts/translate_deals.py
       - if: always()
         run: |
-          for file in data/deals/{witratio,perq}.json; do
+          for file in data/deals/{witratio,perq,ko}.json; do
             if test -f "$file"; then git add "$file"; fi
           done
           git diff --cached --quiet && exit 0

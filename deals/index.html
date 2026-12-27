@@ -42,14 +42,14 @@
 <small>매일 08시 · 18시 수집 예정 (한국시간)</small>
 </section>
 <section id="results" aria-label="혜택 목록">
-<div id="chips"></div>
+<div id="stats"></div><div id="chips"></div>
 <div class="controls">
 <strong aria-live="polite" id="count">불러오는 중…</strong>
-<select id="area" aria-label="분야"><option value="">모든 분야</option></select>
+<label><input type="checkbox" id="focusAI"> 인프라·제휴 일부 제외</label><label><input type="checkbox" id="region"> 해외 대상 제외</label><select id="area" aria-label="분야"><option value="">모든 분야</option></select>
 <select id="origin" aria-label="출처"><option value="">전체 출처</option><option>WitRatio</option><option>Perq</option></select>
 <select id="sort" aria-label="정렬"><option>최근 확인순</option><option>마감 임박순</option><option>이름순</option></select>
 <button id="reset">초기화</button></div>
-<p class="notice">출처별 등록 건수로 같은 혜택이 중복될 수 있습니다. 한국 계정 적용 여부와 결제 조건은 신청 전 원문에서 확인하세요.</p>
+<p class="notice">같은 혜택은 확인 가능한 범위에서 통합했습니다. 자동 번역과 금액 요약에는 오류가 있을 수 있습니다. 한국 계정 적용 여부와 결제 조건은 신청 전 원문에서 확인하세요.</p>
 <div id="status" role="status"></div>
 <noscript>혜택을 검색하려면 자바스크립트를 켜 주세요.</noscript>
 <div id="cards"></div><button hidden id="more">더 보기</button>
