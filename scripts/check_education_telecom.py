@@ -74,10 +74,11 @@ checks = [(name,terms) for name,url,terms in sources]
 def check(i):
     name, tokens = checks[i]
     try:
-        data = subprocess.check_output(["curl","-fsSL","--compressed","--retry","1","--retry-delay","4","--max-time","25",
-                                        "--max-filesize","12000000", urls[i]],timeout=60)
+        data = subprocess.check_output(["curl","-fsSL","--compressed","--retry","1","--retry-delay","4","--max-time","15",
+                                        "--max-filesize","12000000", urls[i]],timeout=40)
         content = BeautifulSoup(data,"html.parser").get_text()
         clean = re.sub(r"[\s,]", "", content).lower()
+        clean = clean.replace("1만1000원", "11000원")
         missing = [s for s in tokens if s.lower().replace(",", "") not in clean]
         if missing:
             return name, "수동 검토 필요 · 미검출 " + ", ".join(missing)
@@ -85,7 +86,7 @@ def check(i):
     except Exception as exc:
         return name, "접속 또는 분석 실패 · " + type(exc).__name__
 
-with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+with concurrent.futures.ThreadPoolExecutor(max_workers=7) as pool:
     results=list(pool.map(check,range(len(checks))))
 report = "## 학생·통신사 공식 자료 점검\n\n문구 존재만 확인합니다. 실제 혜택 변경 여부는 원문 대조가 필요합니다.\n\n"
 for i,(name,status) in enumerate(results):
