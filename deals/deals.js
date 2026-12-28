@@ -173,7 +173,7 @@ function card(d){
  const value=benefit(d);
  if(value)add(box,'div',value,'value');
  const summary=localize(s);
- window.dealSaves?.attach(box,{key:'feed:'+(d.id||d.vendor+'|'+s),title:d.vendor+' · '+summary,end:d.ends,url:d.sources[0].url});
+ window.dealSaves?.attach(head,{key:'feed:'+(d.id||d.vendor+'|'+s),title:d.vendor+' · '+summary,end:d.ends,url:d.sources[0].url});
  if(summary===s&&!/[가-힣]/.test(s))add(box,'small',d.type+' · 금액과 조건은 영문 기준');
  add(box,'h3',summary);
  if(d.eligibility)add(box,'p','신청 대상 · '+localize(d.eligibility));
