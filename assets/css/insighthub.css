@@ -118,3 +118,97 @@
 @media(max-width:1000px){.guide-layout{grid-template-columns:minmax(0,1fr) 205px;gap:17px}.guide-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.guide-layout{grid-template-columns:minmax(0,1fr)}.guide-sidebar{display:none}.guide-mobile-toc{display:block}}
 @media(max-width:650px){.guide-hero .category-hero-inner{padding:19px 18px 24px}.guide-hero h1{font-size:30px;letter-spacing:-.8px}.guide-hero p{font-size:14px}.guide-card-grid,.home-guide-grid{grid-template-columns:1fr;gap:10px}.guide-card{padding:17px}.guide-card h3{font-size:18px}.guide-searchbar{grid-template-columns:1fr auto;gap:9px;padding:12px}.guide-searchbar label:first-child{grid-column:1/-1}.guide-article .panel{padding:17px}.guide-article h2{font-size:20px}.guide-article p{font-size:14px}.guide-summary ul{font-size:14px}.guide-steps li{padding-left:45px}.guide-table table{min-width:510px}.guide-table th,.guide-table td{padding:10px}.prompt-box{padding:12px}.guide-sidebar .sidebar-panel{display:none}.guide-related-panel h2{font-size:19px}}
+
+/* Topic colors shared by discovery, directory and offers */
+.category-item:has([data-category="chat"]),.category-filter[data-category="chat"],.tags [data-topic="chat"],.tags a[href="/ai-chatbot/"]{--tone:#1D4ED8;--wash:#DBEAFE}
+.category-item:has([data-category="code"]),.category-filter[data-category="code"],.tags [data-topic="code"],.tags a[href="/coding-ai/"]{--tone:#6D28D9;--wash:#EDE9FE}
+.category-item:has([data-category="image"]),.category-filter[data-category="image"],.tags [data-topic="image"],.tags a[href="/image-ai/"]{--tone:#BE185D;--wash:#FCE7F3}
+.category-item:has([data-category="video"]),.category-filter[data-category="video"],.tags [data-topic="video"],.tags a[href="/video-ai/"]{--tone:#B91C1C;--wash:#FEE2E2}
+.category-item:has([data-category="writing"]),.category-filter[data-category="writing"],.tags [data-topic="writing"],.tags a[href="/writing-ai/"]{--tone:#9A3412;--wash:#FFEDD5}
+.category-item:has([data-category="search"]),.category-filter[data-category="search"],.tags [data-topic="search"],.tags a[href="/ai-search/"]{--tone:#0E7490;--wash:#CFFAFE}
+.category-item:has([data-category="voice"]),.category-filter[data-category="voice"],.tags [data-topic="voice"],.tags a[href="/voice-ai/"]{--tone:#4338CA;--wash:#E0E7FF}
+.category-item:has([data-category="work"]),.category-filter[data-category="work"],.tags [data-topic="work"],.tags a[href="/ai-automation/"]{--tone:#115E59;--wash:#CCFBF1}
+.category-item:has([data-category="free"]),.category-filter[data-category="free"],.tags [data-topic="free"],.tags a[href="/free-ai/"]{--tone:#166534;--wash:#DCFCE7}
+.deals .categories a[href="/deals/coupons/"]{--tone:#9A3412;--wash:#FFEDD5}
+.deals .categories a[href="/deals/free-credits/"]{--tone:#166534;--wash:#DCFCE7}
+.deals .categories a[href="/deals/limited-free/"]{--tone:#B91C1C;--wash:#FEE2E2}
+.deals .categories a[href="/deals/free-trials/"]{--tone:#0E7490;--wash:#CFFAFE}
+.deals .categories a[href="/deals/api-credits/"]{--tone:#115E59;--wash:#CCFBF1}
+.deals .categories a[href="/deals/cards/"]{--tone:#6D28D9;--wash:#EDE9FE}
+.deals .categories a[href="/deals/students/"]{--tone:#1D4ED8;--wash:#DBEAFE}
+.deals .categories a[href="/deals/telecom/"]{--tone:#4338CA;--wash:#E0E7FF}
+.deals .categories a[href="/deals/ending-soon/"]{--tone:#B91C1C;--wash:#FEE2E2}
+
+:root{--ink:#0f172a;--muted:#475569;--blue:#1d4ed8;--bg:white;--border:#dce5f2}
+.hero,.category-hero,.deals .intro{background:linear-gradient(115deg,#1244b9,#244fcd 48%,#6429be)}
+.hero .hero-kicker,.hero p,.hero h1 em{color:#fff}
+.header-cta,.search-form button,.benchmark-action{background:#1d4ed8;color:white;border-radius:10px;font-size:15px;min-height:44px}
+.header-cta:hover,.search-form button:hover{background:#143b8a;text-decoration:none}
+.ranking-section,.guide-section{background:#f0f7ff}
+.directory-section,.guide-section{padding:22px;border-radius:18px}
+.directory-section{background:#f6f4ff}
+.ranking-section .benchmark-action.secondary{margin:0;background:white;border-color:#1d4ed8;color:#1d4ed8}
+.ranking-section .benchmark-action.secondary:hover{background:#dbeafe}
+.ranking-section .benchmark-action[href*="model-compare"]{background:#6d28d9;color:white;border:0;margin-top:16px}
+.ranking-section .benchmark-action[href*="model-compare"]:hover{background:#531da9}
+.benchmark-preview a:nth-child(1){background:#fffbeb;border-color:#fbbf24}
+.benchmark-preview a:nth-child(2){background:#f1f5f9;border-color:#94a3b8}
+.benchmark-preview a:nth-child(3){background:#fff1e8;border-color:#f59e63}
+.benchmark-preview a:hover{box-shadow:0 0 0 2px #1d4ed8}
+.benchmark-preview .preview-rank{color:#334155;text-align:center;white-space:nowrap}
+.preview-rank:before{display:block;font-size:22px;line-height:1.25}
+a:nth-child(1)>.preview-rank:before{content:"🥇"}
+a:nth-child(2)>.preview-rank:before{content:"🥈"}
+a:nth-child(3)>.preview-rank:before{content:"🥉"}
+.benchmark-preview strong{font-size:clamp(14px,1.38vw,17px);overflow-wrap:anywhere}
+.benchmark-preview small,.tool-foot,.company{font-size:13px}
+.benchmark-preview b{color:var(--ink);font-size:clamp(20px,2vw,26px)}
+.category-item .cat-icon,.tags :is(span,a),.directory-filters .category-filter,.deals .categories a{background:var(--wash,#edf3ff);color:var(--tone,#173b78)}
+.category-item .cat-icon{width:48px;height:48px;border-radius:14px}
+.category strong{font-size:17px}
+.category small{font-size:14px}
+.category-item:hover,.category-item:focus-within,.category-item:has([aria-pressed=true]){border-color:var(--tone)}
+.category-item .category:hover,.category-item .category-filter:hover{background:var(--wash);color:var(--tone)}
+.category-item .category-filter{font-size:13px;color:var(--tone);background:white}
+.category-item button.category-filter[aria-pressed=true],.directory-filters button.category-filter[aria-pressed=true],.deals .categories a[aria-current]{background:var(--tone,#173b78);color:white}
+.category-filter[aria-pressed=true]:before{content:"✓ "}
+.tags :is(span,a),.plan-free,.plan-paid{display:inline-block;font-size:13px;font-weight:650;padding:4px 9px;border-radius:6px}
+.tags a:hover,.deals .categories a:hover,.directory-filters .category-filter:hover{box-shadow:inset 0 0 0 1px currentColor}
+.tool-card p,.tool-foot>span{color:#1e293b}
+.tool-card:hover,.guide-card:hover{box-shadow:0 6px 20px #27387414;border-color:#93b4f9}
+.plan-free{background:#dcfce7;color:#166534}
+.plan-paid{background:#ede9fe;color:#6d28d9}
+.tool-foot{flex-wrap:wrap}
+.tool-foot a{margin-left:auto}
+.table-wrap{max-height:72vh}
+table thead th{background:#173b78;color:white;font-weight:700}
+.table-wrap thead th{position:sticky;top:0;z-index:2}
+table thead th small,.benchmark-table thead th small{color:white}
+table tbody tr:nth-child(even){background:#f5f9ff}
+table tbody tr:hover{background:#e0edff}
+.compare-section th .tool-icon{float:left;margin-right:9px;width:32px;height:32px;font-size:13px}
+.compare-section td:last-child a{display:inline-block;background:white;border:1px solid #94b7ef;padding:6px 10px;border-radius:8px;white-space:nowrap}
+body:has(main.deals){background:#fffbf2}
+.deals .entry h3{font-size:21px;color:#9a3412}
+.deals .entry .end a{background:#b33c06;color:white;border-radius:9px;padding:9px 12px}
+.deals .entry .end{flex-wrap:wrap}
+.deals .entry .end a:hover{background:#862d05}
+@media(max-width:1100px){
+.header-cta{font-size:13px}
+.benchmark-preview{grid-template-columns:1fr}
+.category-item .cat-icon{width:38px;height:38px}
+.category strong{font-size:15px}.category small{font-size:13px}}
+@media(max-width:720px){
+.directory-section,.guide-section{padding:14px 10px;margin-inline:-10px}
+.category-item .category-filter{min-height:40px}
+.category-item .cat-icon{width:34px;height:34px;border-radius:10px}
+.cat-icon svg{width:22px}
+.benchmark-action{font-size:14px}
+.tool-card .tags>*{padding:4px 7px}
+.compare-section th .tool-icon{display:none}}
+@media(max-width:520px){
+.category-item .category{flex-direction:column;align-items:flex-start;gap:6px}
+.category-item .cat-arrow{display:none}
+.category-item .cat-icon{width:40px;height:40px}
+.tools-grid{grid-template-columns:1fr}
+.benchmark-preview small{font-size:12px}}
