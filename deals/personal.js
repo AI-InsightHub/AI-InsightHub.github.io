@@ -22,14 +22,14 @@
  }
  function paint(button){
   const on=entries.some(x=>x.key===button.dataset.savedKey);
-  button.textContent=on?'★ 저장됨':'☆ 저장';
+  button.textContent=button.classList.contains('saveStar')?(on?'★':'☆'):(on?'★ 저장됨':'☆ 저장');
   button.setAttribute('aria-pressed',String(on));
  }
  function attach(box,item){
   if(!valid(item.url))return;
   if(!/^\d{4}-\d\d-\d\d$/.test(item.end)||item.end==='9999-12-31')item.end='';
   const button=addNode(box,'button','');
-  button.type='button';button.className='saveDeal';button.dataset.savedKey=item.key;
+  button.type='button';button.className=box.matches('.entry header')?'saveDeal saveStar':'saveDeal';button.dataset.savedKey=item.key;
   button.setAttribute('aria-label',item.title+' 즐겨찾기');
   paint(button);
   button.onclick=()=>{
