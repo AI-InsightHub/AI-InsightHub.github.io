@@ -28,3 +28,10 @@
 @media(max-width:850px){.calc-grid{grid-template-columns:1fr}}
 @media(max-width:560px){#costs,.calc-summary,.saved-panel{padding:16px}#costs{gap:14px 10px}#costs label{font-size:13px}.calc-summary dl{font-size:14px}.personal>a,.personal summary{padding:9px 10px}}
 @media(max-width:365px){#costs{grid-template-columns:1fr}}
+/* Compact feed-card favorite control */
+.deals .entry header{gap:8px;flex-wrap:wrap}
+.deals .entry header span{margin-left:auto}
+.deals .entry header .saveStar,.deals .entry header .saveStar[aria-pressed=true]{background:transparent;border:0;box-shadow:none;padding:0;margin:0;align-self:center;flex:0 0 32px;min-height:36px;font-size:28px;line-height:1;color:#64748b}
+.deals .entry header .saveStar[aria-pressed=true]{color:#b77900}
+.deals .entry header .saveStar:hover{color:#1d4ed8}
+.deals .entry header .saveStar:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
