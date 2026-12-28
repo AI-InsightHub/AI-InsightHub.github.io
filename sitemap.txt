@@ -1,223 +1,55 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ai-insighthub.github.io/ai-automation/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/ai-chatbot/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/ai-model-compare/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/ai-ranking/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/ai-search/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/coding-ai/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/api-credits/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/calculator/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/cards/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/chatgpt/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/claude/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/coupons/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/cursor/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/ending-soon/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/free-credits/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/free-trials/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/gemini/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/kling-ai/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/limited-free/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/perplexity/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/students/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/deals/telecom/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/free-ai/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/guides/ai-automation-workflow/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/guides/ai-coding-workflow/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/guides/ai-image-prompt/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/guides/ai-meeting-notes/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/guides/ai-pdf-summary/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/guides/ai-prompt-writing/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/guides/ai-research-verification/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/guides/ai-video-prompt/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/guides/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/image-ai/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/adobe-firefly/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/chatgpt/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/claude/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/cursor/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/elevenlabs/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/gemini/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/github-copilot/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/google-cloud-text-to-speech/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/make/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/midjourney/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/murf-ai/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/notion-ai/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/perplexity/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/pika/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/runway/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/tools/zapier/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/video-ai/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/voice-ai/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-insighthub.github.io/writing-ai/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-</urlset>
+https://ai-insighthub.github.io/ai-automation/
+https://ai-insighthub.github.io/ai-chatbot/
+https://ai-insighthub.github.io/ai-model-compare/
+https://ai-insighthub.github.io/ai-ranking/
+https://ai-insighthub.github.io/ai-search/
+https://ai-insighthub.github.io/coding-ai/
+https://ai-insighthub.github.io/deals/api-credits/
+https://ai-insighthub.github.io/deals/calculator/
+https://ai-insighthub.github.io/deals/cards/
+https://ai-insighthub.github.io/deals/chatgpt/
+https://ai-insighthub.github.io/deals/claude/
+https://ai-insighthub.github.io/deals/coupons/
+https://ai-insighthub.github.io/deals/cursor/
+https://ai-insighthub.github.io/deals/ending-soon/
+https://ai-insighthub.github.io/deals/free-credits/
+https://ai-insighthub.github.io/deals/free-trials/
+https://ai-insighthub.github.io/deals/gemini/
+https://ai-insighthub.github.io/deals/
+https://ai-insighthub.github.io/deals/kling-ai/
+https://ai-insighthub.github.io/deals/limited-free/
+https://ai-insighthub.github.io/deals/perplexity/
+https://ai-insighthub.github.io/deals/students/
+https://ai-insighthub.github.io/deals/telecom/
+https://ai-insighthub.github.io/free-ai/
+https://ai-insighthub.github.io/guides/ai-automation-workflow/
+https://ai-insighthub.github.io/guides/ai-coding-workflow/
+https://ai-insighthub.github.io/guides/ai-image-prompt/
+https://ai-insighthub.github.io/guides/ai-meeting-notes/
+https://ai-insighthub.github.io/guides/ai-pdf-summary/
+https://ai-insighthub.github.io/guides/ai-prompt-writing/
+https://ai-insighthub.github.io/guides/ai-research-verification/
+https://ai-insighthub.github.io/guides/ai-video-prompt/
+https://ai-insighthub.github.io/guides/
+https://ai-insighthub.github.io/image-ai/
+https://ai-insighthub.github.io/
+https://ai-insighthub.github.io/tools/adobe-firefly/
+https://ai-insighthub.github.io/tools/chatgpt/
+https://ai-insighthub.github.io/tools/claude/
+https://ai-insighthub.github.io/tools/cursor/
+https://ai-insighthub.github.io/tools/elevenlabs/
+https://ai-insighthub.github.io/tools/gemini/
+https://ai-insighthub.github.io/tools/github-copilot/
+https://ai-insighthub.github.io/tools/google-cloud-text-to-speech/
+https://ai-insighthub.github.io/tools/
+https://ai-insighthub.github.io/tools/make/
+https://ai-insighthub.github.io/tools/midjourney/
+https://ai-insighthub.github.io/tools/murf-ai/
+https://ai-insighthub.github.io/tools/notion-ai/
+https://ai-insighthub.github.io/tools/perplexity/
+https://ai-insighthub.github.io/tools/pika/
+https://ai-insighthub.github.io/tools/runway/
+https://ai-insighthub.github.io/tools/zapier/
+https://ai-insighthub.github.io/video-ai/
+https://ai-insighthub.github.io/voice-ai/
+https://ai-insighthub.github.io/writing-ai/
