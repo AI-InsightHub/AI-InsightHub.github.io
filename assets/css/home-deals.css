@@ -1,0 +1,15 @@
+#latest-deals{margin:34px 0}
+.deal-tabs,.deal-shortcuts{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0;font-size:14px}
+.deal-tabs button{border:1px solid var(--border);color:var(--ink);background:white;border-radius:24px;padding:8px 15px;font-weight:650}
+.deal-tabs button[aria-pressed=true]{background:#2058c8;color:white}
+#preview9{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#preview9 a{display:flex;flex-direction:column;align-items:flex-start;padding:20px;border:1px solid var(--border);border-radius:16px;background:white;color:var(--ink);overflow-wrap:anywhere;word-break:normal}
+#preview9 a:hover{border-color:#6897fc;text-decoration:none}
+#preview9 small{background:#eef4ff;color:#154cae;padding:4px 9px;border-radius:7px;font-weight:700}
+#preview9 b{margin:10px 0 3px;font-size:18px}
+#preview9 span{font-size:15px;margin-bottom:14px}
+#preview9 em{margin-top:auto;font-style:normal;font-size:13px;color:#56687e;width:100%}
+#preview9 em:after{content:'혜택 확인 →';float:right;color:#1652b0;font-weight:650}
+.deal-shortcuts small{margin-left:auto;color:#526883}
+@media(max-width:900px){#preview9{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){#preview9{grid-template-columns:1fr}.deal-tabs{gap:6px}.deal-tabs button{padding:7px 10px}.deal-shortcuts small{width:100%}}

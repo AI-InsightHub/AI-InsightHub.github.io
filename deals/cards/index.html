@@ -50,7 +50,7 @@
 <select name="spend" aria-label="전월 실적"><option value="">전월 실적 전체</option><option value="40">40만~50만원 미만</option><option value="50">50만~100만원 미만</option><option value="100">100만원 이상</option></select>
 <button type="reset">초기화</button></form>
 <p class="notice">일반 실적 기준입니다. 신규 발급 유예와 실적 제외 항목은 상품별로 다릅니다. 포인트 적립액은 현금 할인액과 다를 수 있습니다.</p>
-<div id="products"><article data-bank="하나카드" data-ai="ChatGPT, Claude, Perplexity" data-spend="50" data-kind="적립">
+<div id="products"><article id="benefit-1" data-bank="하나카드" data-ai="ChatGPT, Claude, Perplexity" data-spend="50" data-kind="적립">
 <div class="row"><div><small>하나카드</small><h2>MOVING카드 ONLINE모드</h2><span>ChatGPT, Claude, Perplexity</span></div>
 <div class="points"><strong>50%</strong>하나머니 적립</div>
 <div><small>월 한도</small><b>1만 하나머니</b>AI 구독 한도</div>
@@ -58,7 +58,7 @@
 <div><small>본인 연회비</small>20,000원</div></div>
 <div class="conditions"><details><summary>결제 조건과 제외 항목</summary><p>ONLINE 모드에서 영문 가맹점명에 GPT, Claude 또는 Perplexity가 포함돼야 합니다. 개발자용 API 종량제는 제외됩니다. 결제 대행사 이름으로 매입되면 적립되지 않을 수 있습니다.</p></details>
 <a target="_blank" rel="noopener" aria-label="MOVING카드 ONLINE모드 공식 상품 안내" href="https://www.hanacard.co.kr/OPI41000000D.web?CD_PD_SEQ=19150">공식 상품 안내 ↗</a></div></article>
-<article data-bank="우리카드" data-ai="ChatGPT" data-spend="50" data-kind="할인">
+<article id="benefit-2" data-bank="우리카드" data-ai="ChatGPT" data-spend="50" data-kind="할인">
 <div class="row"><div><small>우리카드</small><h2>카드의정석2 ROUTINE</h2><span>ChatGPT</span></div>
 <div class="discount"><strong>30%</strong>청구 할인</div>
 <div><small>월 한도</small><b>5천~1만원</b>디지털 구독 공유</div>
@@ -66,7 +66,7 @@
 <div><small>본인 연회비</small>실물 28,000원 · 모바일 22,000원</div></div>
 <div class="conditions"><details><summary>결제 조건과 제외 항목</summary><p>전월 50만원 이상이면 월 5천원, 100만원 이상이면 월 1만원입니다. 공식 웹·앱에서 카드로 직접 등록한 해외 USD 정기결제에 적용됩니다. 간편결제, 앱마켓, 일회성 결제와 업그레이드는 제외됩니다.</p></details>
 <a target="_blank" rel="noopener" aria-label="카드의정석2 ROUTINE 공식 상품 안내" href="https://m.wooricard.com/ai-data/cardDetail_standard25Routine.html">공식 상품 안내 ↗</a></div></article>
-<article data-bank="KB국민카드" data-ai="ChatGPT, Claude" data-spend="40" data-kind="할인">
+<article id="benefit-3" data-bank="KB국민카드" data-ai="ChatGPT, Claude" data-spend="40" data-kind="할인">
 <div class="row"><div><small>KB국민카드</small><h2>NEED Pay</h2><span>ChatGPT, Claude</span></div>
 <div class="discount"><strong>10%</strong>할인</div>
 <div><small>월 한도</small><b>3천원</b>인앱·해외와 공유</div>
@@ -74,7 +74,7 @@
 <div><small>본인 연회비</small>일반 19,000원 · 모바일 단독 13,000원</div></div>
 <div class="conditions"><details><summary>결제 조건과 제외 항목</summary><p>건당 2만원 이상인 공식 홈페이지 정기구독이 대상입니다. 카드사에 접수된 영문 가맹점명과 번호가 일치해야 합니다. 같은 거래에 AI 구독·인앱·해외 10% 할인이 중복되지 않습니다.</p></details>
 <a target="_blank" rel="noopener" aria-label="NEED Pay 공식 상품 안내" href="https://card.kbcard.com/CRD/DVIEW/HCAMCXPRICAC0076?cooperationcode=09800">공식 상품 안내 ↗</a></div></article>
-<article data-bank="우리카드" data-ai="ChatGPT, Claude, Grok" data-spend="50" data-kind="할인">
+<article id="benefit-4" data-bank="우리카드" data-ai="ChatGPT, Claude, Grok" data-spend="50" data-kind="할인">
 <div class="row"><div><small>우리카드</small><h2>the OPUS blue</h2><span>ChatGPT, Claude, Grok</span></div>
 <div class="discount"><strong>10%</strong>청구 할인</div>
 <div><small>월 한도</small><b>1만원</b>라이프 5개 영역 공유</div>
@@ -82,7 +82,7 @@
 <div><small>본인 연회비</small>300,000원</div></div>
 <div class="conditions"><details><summary>결제 조건과 제외 항목</summary><p>건당 1만원 이상 공식 웹·앱 결제 기준입니다. ChatGPT는 해외 USD 또는 국내 신용카드 일반결제, Claude와 Grok은 해외 USD만 해당합니다. 간편결제와 앱마켓 결제는 제외됩니다. 연회비는 상품 상단 본인카드 기준이며 하단 표기가 달라 신청 화면에서 재확인하세요.</p></details>
 <a target="_blank" rel="noopener" aria-label="the OPUS blue 공식 상품 안내" href="https://m.wooricard.com/ai-data/cardDetail_theOpusBlue.html">공식 상품 안내 ↗</a></div></article>
-<article data-bank="현대카드" data-ai="ChatGPT, Perplexity, Google One" data-spend="100" data-kind="적립">
+<article id="benefit-5" data-bank="현대카드" data-ai="ChatGPT, Perplexity, Google One" data-spend="100" data-kind="적립">
 <div class="row"><div><small>현대카드</small><h2>the Orange</h2><span>ChatGPT, Perplexity, Google One</span></div>
 <div class="points"><strong>10%</strong>M포인트 적립</div>
 <div><small>월 한도</small><b>1만 M포인트</b>테크 영역 가족 합산</div>
