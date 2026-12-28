@@ -1,0 +1,94 @@
+{
+  "source": "freefordev",
+  "count": 11,
+  "offers": [
+    {
+      "vendor": "Arize AX",
+      "category": "dev services",
+      "title": "Arize AX 무료 요금제 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free tier",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    },
+    {
+      "vendor": "Braintrust",
+      "category": "dev services",
+      "title": "Braintrust 무료 요금제 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free tier",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    },
+    {
+      "vendor": "Clair",
+      "category": "dev services",
+      "title": "Clair 무료 체험 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free-trial",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    },
+    {
+      "vendor": "Claix",
+      "category": "dev services",
+      "title": "Claix 무료 요금제 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free tier",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    },
+    {
+      "vendor": "Future AGI",
+      "category": "dev services",
+      "title": "Future AGI 무료 요금제 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free tier",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    },
+    {
+      "vendor": "LangWatch",
+      "category": "dev services",
+      "title": "LangWatch 무료 요금제 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free tier",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    },
+    {
+      "vendor": "Maxim",
+      "category": "dev services",
+      "title": "Maxim 무료 요금제 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free tier",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    },
+    {
+      "vendor": "Respan",
+      "category": "dev services",
+      "title": "Respan 무료 요금제 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free tier",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    },
+    {
+      "vendor": "telemetry.dev",
+      "category": "dev services",
+      "title": "telemetry.dev 무료 요금제 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free tier",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    },
+    {
+      "vendor": "Transcript LOL",
+      "category": "dev services",
+      "title": "Transcript LOL 무료 요금제 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free tier",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    },
+    {
+      "vendor": "Zenable",
+      "category": "dev services",
+      "title": "Zenable 무료 요금제 · 개발 도구",
+      "eligibility": "커뮤니티 목록 기준 · 가입 전 제공사에서 대상과 한도를 확인하세요.",
+      "offer_type": "free tier",
+      "source_url": "https://github.com/ripienaar/free-for-dev#generative-ai"
+    }
+  ]
+}

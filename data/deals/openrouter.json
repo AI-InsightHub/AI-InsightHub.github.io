@@ -1,0 +1,118 @@
+{
+  "source": "openrouter",
+  "count": 14,
+  "offers": [
+    {
+      "vendor": "OpenRouter",
+      "title": "prime-intellect/intellect-4:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/prime-intellect/intellect-4:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "~recursive/flint-latest:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/~recursive/flint-latest:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "recursive/flint-v1.1:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/recursive/flint-v1.1:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "scaledown/toolcall:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/scaledown/toolcall:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "liquid/lfm-3-1.7b:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "particle-ai/particle-1:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/particle-ai/particle-1:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "nvidia/nemotron-3.5-super-vl:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "~z-ai/glm-latest:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/~z-ai/glm-latest:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "z-ai/glm-5.3:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "nvidia/nemotron-3.5-lightning:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "nvidia/nemotron-3-ultra-550b-a55b:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "google/gemma-4-26b-a4b-it:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free"
+    },
+    {
+      "vendor": "OpenRouter",
+      "title": "google/gemma-4-31b-it:free · API 입력·출력 토큰 무료",
+      "category": "llm API",
+      "offer_type": "free tier",
+      "eligibility": "요청 제한과 추가 기능 비용은 모델 페이지에서 확인하세요.",
+      "source_url": "https://openrouter.ai/google/gemma-4-31b-it:free"
+    }
+  ]
+}

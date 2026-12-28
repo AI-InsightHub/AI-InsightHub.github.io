@@ -174,12 +174,12 @@ function card(d){
  if(value)add(box,'div',value,'value');
  const summary=localize(s);
  window.dealSaves?.attach(box,{key:'feed:'+(d.id||d.vendor+'|'+s),title:d.vendor+' · '+summary,end:d.ends,url:d.sources[0].url});
- if(summary===s)add(box,'small',d.type+' · 금액과 조건은 영문 기준');
+ if(summary===s&&!/[가-힣]/.test(s))add(box,'small',d.type+' · 금액과 조건은 영문 기준');
  add(box,'h3',summary);
  if(d.eligibility)add(box,'p','신청 대상 · '+localize(d.eligibility));
  const details=add(box,'details','');
- add(details,'summary','영문 조건 보기');
- add(details,'p',[s,d.eligibility].filter(Boolean).join(' · ')).lang='en';
+ add(details,'summary','원문 조건 보기');
+ add(details,'p',[s,d.eligibility].filter(Boolean).join(' · ')).lang=/[가-힣]/.test(s)?'ko':'en';
  if(d.code){
   const btn=add(box,'button','코드 복사 · '+d.code);
   btn.onclick=async()=>{try{await navigator.clipboard.writeText(d.code);btn.textContent='복사 완료 · '+d.code}
@@ -204,7 +204,7 @@ function render(reset=true){
  (a.ends||'9999').localeCompare(b.ends||'9999'):b.date.localeCompare(a.date));
  if(!section){
  $('stats').replaceChildren();
- for(const [name,n] of [['전체 혜택',rows.length],['무료 크레딧',rows.filter(d=>d.type==='무료 크레딧').length],['학생·교육',rows.filter(d=>d.type==='학생·교육').length],['두 출처 일치',rows.filter(d=>d.sources.length>1).length]]){
+ for(const [name,n] of [['전체 혜택',rows.length],['무료 크레딧',rows.filter(d=>d.type==='무료 크레딧').length],['학생·교육',rows.filter(d=>d.type==='학생·교육').length],['복수 출처 일치',rows.filter(d=>d.sources.length>1).length]]){
   const b=add($('stats'),'div',name);add(b,'strong',n+'건');
  }
  }
@@ -230,10 +230,13 @@ $('reset').onclick=()=>{
  $('focusAI').checked=false;$('region').checked=false;$('query').value='';type='전체';$('chips').scrollLeft=0;render();
 };
 $('more').onclick=()=>{limit+=12;render(false)};
+for(const name of ['OpenRouter','FreeForDev']){
+ if(!Array.from($('origin').options).some(o=>o.value===name))$('origin').add(new Option(name,name));
+}
 async function load(){
  const failed=[];
  const translations=fetch('/data/deals/ko.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>{failed.push('한국어 번역');return {}});
- const data=await Promise.all(['WitRatio','Perq'].map(async origin=>{
+ const data=await Promise.all(['WitRatio','Perq','OpenRouter','FreeForDev'].map(async origin=>{
   try{
    const r=await fetch('/data/deals/'+origin.toLowerCase()+'.json',{cache:'no-cache'});
    if(!r.ok)throw Error();

@@ -1,0 +1,35 @@
+name: Refresh Korean prices and discover AI apps
+on:
+  schedule:
+    - cron: '0 9,23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/refresh_catalog.py', '.github/workflows/refresh-catalog.yml']
+permissions:
+  contents: write
+  pages: write
+concurrency: refresh-catalog
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - run: python scripts/test_catalog.py
+      - run: python scripts/refresh_catalog.py
+      - name: Publish changed records only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/deals/{openrouter,freefordev,spaces}.json deals/{cards,students,telecom}/index.html
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update verified subscription prices, AI apps and free offers'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Pages 빌드 요청 실패 · 공개 페이지 확인 필요"
