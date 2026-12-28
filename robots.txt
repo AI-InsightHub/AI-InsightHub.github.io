@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ai-insighthub.github.io/sitemap.xml
+Sitemap: https://ai-insighthub.github.io/sitemap-index.xml
