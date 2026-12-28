@@ -1,86 +1,96 @@
 {
   "source": "spaces",
-  "count": 16,
+  "count": 18,
   "offers": [
+    {
+      "id": "suchyue/AI-Video-Object-Remover",
+      "created": "2026-12-28",
+      "likes": 19
+    },
+    {
+      "id": "Xelvi/AI-Face-Expression-Editor",
+      "created": "2026-12-28",
+      "likes": 19
+    },
+    {
+      "id": "Nichoo5/AI-Voice-Isolator",
+      "created": "2026-12-28",
+      "likes": 15
+    },
+    {
+      "id": "memaybeo/AI-360-Panorama-Generator",
+      "created": "2026-12-28",
+      "likes": 15
+    },
     {
       "id": "bgub/pokka-tts",
       "created": "2026-12-22",
-      "likes": 17
-    },
-    {
-      "id": "Zyphra/ZONOS3-Small",
-      "created": "2026-12-22",
-      "likes": 15
+      "likes": 18
     },
     {
       "id": "linoyts/gnm-face-expression-editor",
       "created": "2026-12-22",
-      "likes": 13
+      "likes": 18
+    },
+    {
+      "id": "Zyphra/ZONOS3-Small",
+      "created": "2026-12-22",
+      "likes": 17
+    },
+    {
+      "id": "speridlabs/iris-360",
+      "created": "2026-12-21",
+      "likes": 17
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "created": "2026-12-19",
-      "likes": 35
-    },
-    {
-      "id": "Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
-      "created": "2026-12-19",
-      "likes": 14
-    },
-    {
-      "id": "Raminhyong/qwen-image-21-aio-studio",
-      "created": "2026-12-18",
-      "likes": 29
+      "likes": 38
     },
     {
       "id": "hugging-apps/minimax-h3-image-pose-transfer",
       "created": "2026-12-18",
-      "likes": 15
-    },
-    {
-      "id": "townbox/FLiTo",
-      "created": "2026-12-15",
-      "likes": 60
+      "likes": 17
     },
     {
       "id": "Zenx122/Krea2T-Revamped",
       "created": "2026-12-15",
-      "likes": 56
+      "likes": 66
+    },
+    {
+      "id": "townbox/FLiTo",
+      "created": "2026-12-15",
+      "likes": 62
     },
     {
       "id": "Tbill7787/wan2-2-i2v-v3jm",
       "created": "2026-12-14",
-      "likes": 59
+      "likes": 64
     },
     {
       "id": "Poij3012/Myspace",
       "created": "2026-12-10",
-      "likes": 301
+      "likes": 335
     },
     {
       "id": "facebook/ActionMeshV2",
       "created": "2026-12-10",
-      "likes": 143
+      "likes": 148
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "created": "2026-12-09",
-      "likes": 161
+      "likes": 163
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "created": "2026-12-04",
-      "likes": 57
+      "likes": 68
     },
     {
       "id": "jerpelhan/GECO3",
       "created": "2026-12-03",
-      "likes": 15
-    },
-    {
-      "id": "baidu/Unlimited-SVG",
-      "created": "2026-11-30",
-      "likes": 350
+      "likes": 16
     }
   ]
 }
