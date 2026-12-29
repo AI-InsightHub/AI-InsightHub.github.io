@@ -1,96 +1,91 @@
 {
   "source": "spaces",
-  "count": 18,
+  "count": 17,
   "offers": [
-    {
-      "id": "Nichoo5/AI-Voice-Isolator",
-      "created": "2026-12-28",
-      "likes": 21
-    },
-    {
-      "id": "memaybeo/AI-360-Panorama-Generator",
-      "created": "2026-12-28",
-      "likes": 20
-    },
-    {
-      "id": "suchyue/AI-Video-Object-Remover",
-      "created": "2026-12-28",
-      "likes": 19
-    },
-    {
-      "id": "Xelvi/AI-Face-Expression-Editor",
-      "created": "2026-12-28",
-      "likes": 19
-    },
     {
       "id": "Zyphra/ZONOS3-Small",
       "created": "2026-12-22",
-      "likes": 21
+      "likes": 28
     },
     {
       "id": "linoyts/gnm-face-expression-editor",
       "created": "2026-12-22",
-      "likes": 21
+      "likes": 25
     },
     {
       "id": "bgub/pokka-tts",
       "created": "2026-12-22",
-      "likes": 18
+      "likes": 25
     },
     {
       "id": "speridlabs/iris-360",
       "created": "2026-12-21",
-      "likes": 20
+      "likes": 33
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "created": "2026-12-19",
-      "likes": 39
+      "likes": 52
+    },
+    {
+      "id": "Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
+      "created": "2026-12-19",
+      "likes": 30
     },
     {
       "id": "hugging-apps/minimax-h3-image-pose-transfer",
       "created": "2026-12-18",
-      "likes": 17
+      "likes": 21
     },
     {
       "id": "Zenx122/Krea2T-Revamped",
       "created": "2026-12-15",
-      "likes": 71
+      "likes": 85
     },
     {
       "id": "townbox/FLiTo",
       "created": "2026-12-15",
-      "likes": 62
+      "likes": 65
     },
     {
       "id": "Tbill7787/wan2-2-i2v-v3jm",
       "created": "2026-12-14",
-      "likes": 69
+      "likes": 86
     },
     {
       "id": "Poij3012/Myspace",
       "created": "2026-12-10",
-      "likes": 356
+      "likes": 389
     },
     {
       "id": "facebook/ActionMeshV2",
       "created": "2026-12-10",
-      "likes": 148
+      "likes": 158
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "created": "2026-12-09",
-      "likes": 163
+      "likes": 162
+    },
+    {
+      "id": "AlexSinHF/CodecOPSD-H3-Ref2VA-Pro",
+      "created": "2026-12-05",
+      "likes": 32
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "created": "2026-12-04",
-      "likes": 72
+      "likes": 85
     },
     {
       "id": "jerpelhan/GECO3",
       "created": "2026-12-03",
-      "likes": 16
+      "likes": 26
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "created": "2026-11-30",
+      "likes": 357
     }
   ]
 }
