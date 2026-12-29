@@ -227,7 +227,7 @@ def generated(pages):
         if n.get("@type")=="ItemList":
             order={v["url"]:v["position"] for v in n.get("itemListElement",[])}
     guides.sort(key=lambda g:(-date.fromisoformat(g["a"]["datePublished"]).toordinal(),order.get(g["url"],999999),g["url"]))
-    return {index:update_guide_index(guides,src), ROOT/"guides/feed.xml":feed_xml(guides), ROOT/"sitemap.xml":sitemap_xml(pages,guides)},guides
+    return {index:update_guide_index(guides,src), ROOT/"guides/feed.xml":feed_xml(guides), ROOT/"sitemap-pages.xml":sitemap_xml(pages,guides), ROOT/"sitemap.xml":sitemap_xml(pages,guides)},guides
 
 def validate(pages, files, guides, manifest):
     errors=[]; titles=Counter(); descriptions=Counter(); inbound=Counter()
@@ -235,6 +235,12 @@ def validate(pages, files, guides, manifest):
     for url,(path,src,p) in pages.items():
         if src.count(GTM_SNIPPET) != 1 or src.count("GTM-P4MHVR6Z") != 1:
             errors.append(f"{url}: missing or duplicate GTM container")
+        if url.startswith(BASE+"/deals/"):
+            for key in ("og:title","og:description","og:image","og:url","twitter:card"):
+                if src.count('"'+key+'"') != 1:
+                    errors.append(f"{url}: missing or repeated {key}")
+            if not any(n.get("@type")=="BreadcrumbList" for n in jsonld(src)):
+                errors.append(f"{url}: missing breadcrumb")
         if p.h1!=1: errors.append(f"{url}: H1 count {p.h1}")
         if p.lang!="ko": errors.append(f"{url}: missing Korean language")
         if not p.title.strip() or not p.meta.get("description"): errors.append(f"{url}: missing title/description")
