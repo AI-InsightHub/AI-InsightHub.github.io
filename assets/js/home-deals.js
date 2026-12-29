@@ -1,4 +1,12 @@
 (()=>{
+function validDealUrl(value){
+ if(typeof value!=='string'||!/^https:\/\/[^/?#]/i.test(value)||/[\s\\\x00-\x1f\x7f]/.test(value))return false;
+ try{
+  const u=new URL(value);
+  return !u.username&&!u.password&&!u.port&&u.hostname.includes('.')&&
+   !u.hostname.endsWith('.')&&!/^[\d.]+$/.test(u.hostname)&&!/\.(localhost|local)$/.test(u.hostname);
+ }catch{return false}
+}
 const reviewed={
  "Alibaba Cloud Model Studio: about 1M free tokens per model for new users": "Model Studio 신규 사용자에게 모델당 약 100만 토큰 무료 제공",
  "Claude API: free credits for new Console accounts": "Claude Console 신규 계정에 API 크레딧 제공",
@@ -96,7 +104,7 @@ async function start(){
   if(!res.ok)throw Error();
   if(remote)return (await res.json()).offers.flatMap(d=>{
    const cat=['discount','intro-price'].includes(d.offer_type)?'할인 이벤트':['signup credit','free-credits'].includes(d.offer_type)?'무료 크레딧':'';
-   if(!cat||!/^https:\/\//.test(d.source_url))return [];
+   if(!cat||!validDealUrl(d.source_url))return [];
    return [{cat,name:d.vendor,title:reviewed[d.title]||d.title||({'$1 in free credits to get started':'시작 크레딧 $1 제공','$1 starter credit':'시작 크레딧 $1 제공'})[d.credit_value]||d.credit_value,end:d.ends,date:(d.last_verified||'').slice(0,10),url:d.source_url}];
   });
   const doc=new DOMParser().parseFromString(await res.text(),'text/html');

@@ -1,3 +1,11 @@
+function validDealUrl(value){
+ if(typeof value!=='string'||!/^https:\/\/[^/?#]/i.test(value)||/[\s\\\x00-\x1f\x7f]/.test(value))return false;
+ try{
+  const u=new URL(value);
+  return !u.username&&!u.password&&!u.port&&u.hostname.includes('.')&&
+   !u.hostname.endsWith('.')&&!/^[\d.]+$/.test(u.hostname)&&!/\.(localhost|local)$/.test(u.hostname);
+ }catch{return false}
+}
 const $=id=>document.getElementById(id);
 const types={
  '무료 크레딧':['free-credits','signup credit'],
@@ -110,7 +118,7 @@ function merge(data){
  const index=new Map();
  for(const d of data.flat()){
   const s=d.title||d.credit_value;
-  if(!d.vendor||!s||!/^https?:\/\//i.test(d.source_url||d.page_url))continue;
+  if(!d.vendor||!s||!validDealUrl(d.source_url||d.page_url))continue;
   const key=pairs.find(([pattern,id])=>d.id===id||pattern.test(d.title||''))?.[1]||
     [d.vendor,s,d.eligibility||'',d.code||'',d.ends||''].join('|').toLowerCase().replace(/\s+/g,' ');
   const text=s+' '+(d.eligibility||'');

@@ -7,19 +7,22 @@ on:
         required: true
         type: string
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: prepare-approved-guide
   cancel-in-progress: false
 jobs:
   prepare:
+    permissions:
+      contents: write
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
-          ref: main
+          ref: ${{ github.sha }}
+          persist-credentials: false
       - name: Generate the guide, list, RSS, sitemap and validate
         env:
           GUIDE_SLUG: ${{ inputs.slug }}
@@ -31,6 +34,7 @@ jobs:
       - name: Push review branch (does not publish)
         env:
           GUIDE_SLUG: ${{ inputs.slug }}
+          PUSH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           branch="guide-review-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
@@ -39,5 +43,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- "guides/$GUIDE_SLUG/index.html" guides/index.html guides/feed.xml sitemap.xml
           git commit -m "Prepare reviewed AI guide: $GUIDE_SLUG"
-          git push origin "HEAD:refs/heads/$branch"
+          auth=$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          export GIT_AUTH_HEADER="AUTHORIZATION: basic $auth"
+          git --config-env=http.https://github.com/.extraheader=GIT_AUTH_HEADER push origin "HEAD:refs/heads/$branch"
           printf 'Review and merge to main: https://github.com/%s/compare/main...%s?expand=1\n' "$GITHUB_REPOSITORY" "$branch" >> "$GITHUB_STEP_SUMMARY"
