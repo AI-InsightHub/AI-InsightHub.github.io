@@ -1,7 +1,7 @@
 {
   "source": "perq",
   "attribution": "https://perq.sh/",
-  "count": 498,
+  "count": 504,
   "offers": [
     {
       "id": "devzero-inference-free",
@@ -1276,6 +1276,18 @@
       "page_url": "https://perq.sh/offers/firecrawl-free"
     },
     {
+      "id": "farlook-free",
+      "vendor": "Farlook",
+      "category": "agents/automation",
+      "offer_type": "free tier",
+      "credit_value": "1,000 credits/month",
+      "eligibility": "Start plan in the original workspace",
+      "code": null,
+      "source_url": "https://farlook.dev/pricing",
+      "last_verified": "2026-12-28",
+      "page_url": "https://perq.sh/offers/farlook-free"
+    },
+    {
       "id": "scrapfly-free",
       "vendor": "Scrapfly",
       "category": "agents/automation",
@@ -1432,6 +1444,18 @@
       "page_url": "https://perq.sh/offers/valyu-free"
     },
     {
+      "id": "ateve-free",
+      "vendor": "Ateve",
+      "category": "agents/automation",
+      "offer_type": "free tier",
+      "credit_value": "2,000 requests/day",
+      "eligibility": "Anyone on the Free plan",
+      "code": null,
+      "source_url": "https://ateve.ai/pricing",
+      "last_verified": "2026-12-28",
+      "page_url": "https://perq.sh/offers/ateve-free"
+    },
+    {
       "id": "serper-free",
       "vendor": "Serper",
       "category": "agents/automation",
@@ -1490,6 +1514,18 @@
       "source_url": "https://www.hyperbrowser.ai/pricing",
       "last_verified": "2026-12-28T06:35:01-05:00",
       "page_url": "https://perq.sh/offers/hyperbrowser-free-credits"
+    },
+    {
+      "id": "pullfeed-credits",
+      "vendor": "Pullfeed",
+      "category": "agents/automation",
+      "offer_type": "signup credit",
+      "credit_value": "50 one-time credits",
+      "eligibility": "New Free plan accounts",
+      "code": null,
+      "source_url": "https://pullfeed.dev/pricing",
+      "last_verified": "2026-12-28",
+      "page_url": "https://perq.sh/offers/pullfeed-credits"
     },
     {
       "id": "iproyal-web-scraping-free-credits",
@@ -4600,6 +4636,30 @@
       "page_url": "https://perq.sh/offers/runway-free"
     },
     {
+      "id": "tastelabs-credits",
+      "vendor": "Taste Labs",
+      "category": "image/video",
+      "offer_type": "signup credit",
+      "credit_value": "200 free credits",
+      "eligibility": "New Taste Engine accounts",
+      "code": null,
+      "source_url": "https://tastelabs.com/llms.txt",
+      "last_verified": "2026-12-28",
+      "page_url": "https://perq.sh/offers/tastelabs-credits"
+    },
+    {
+      "id": "unklip-credits",
+      "vendor": "Unklip",
+      "category": "image/video",
+      "offer_type": "signup credit",
+      "credit_value": "25 credits valid for 30 days",
+      "eligibility": "New accounts with verified email",
+      "code": null,
+      "source_url": "https://unklip.app/api/",
+      "last_verified": "2026-12-28",
+      "page_url": "https://perq.sh/offers/unklip-credits"
+    },
+    {
       "id": "stability-25-credits",
       "vendor": "Stability AI",
       "category": "image/video",
@@ -4802,6 +4862,18 @@
       "source_url": "https://newrelic.com/pricing",
       "last_verified": "2026-12-28T06:35:01-05:00",
       "page_url": "https://perq.sh/offers/new-relic-free-tier"
+    },
+    {
+      "id": "agentrail-free",
+      "vendor": "Agentrail",
+      "category": "observability",
+      "offer_type": "free tier",
+      "credit_value": "1M events, 5,000 journeys and 10 managed evals/month",
+      "eligibility": "Anyone on the cloud free tier",
+      "code": null,
+      "source_url": "https://www.agentrail.co/pricing",
+      "last_verified": "2026-12-28",
+      "page_url": "https://perq.sh/offers/agentrail-free"
     },
     {
       "id": "pagerduty-startups",
