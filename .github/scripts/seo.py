@@ -82,10 +82,15 @@ def article(path, src):
         raise ValueError(f"{path}: expected visible guide article")
     return {"url":url, "path":url.removeprefix(BASE), "a":a, "src":src}
 
-CSP_META = """<meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; form-action 'self'; upgrade-insecure-requests">"""
+CSP_META = """<meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; form-action 'self'; upgrade-insecure-requests; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com 'sha256-jYHg7tXSuuVUqjy+JeRT8vyG97+Spkw5IFHdQEBbmrw='; script-src-attr 'none'">"""
 
 
 def check_policy(src, path):
+    import base64, hashlib
+    for code in re.findall(r"<script\s*>(.*?)</script\s*>", src, re.S | re.I):
+        digest = base64.b64encode(hashlib.sha256(code.encode()).digest()).decode()
+        if f"'sha256-{digest}'" not in CSP_META:
+            raise ValueError(f"{path}: unexpected inline script, use a local JS file")
     head = re.search(r"<head\b[^>]*>(.*?)</head\s*>", src, re.I | re.S)
     if not head or src.count(CSP_META) != 1 or not re.match(
         r'\s*(?:<meta\s+charset=["\x27]utf-8["\x27]\s*/?>\s*)?' + re.escape(CSP_META),

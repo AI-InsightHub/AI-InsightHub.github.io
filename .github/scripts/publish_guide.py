@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import sys
 from urllib.parse import urlsplit
-from seo import ROOT, BASE, CATEGORIES, KST, valid_date, plain_json, GTM_SNIPPET
+from seo import ROOT, BASE, CATEGORIES, KST, valid_date, plain_json, GTM_SNIPPET, CSP_META
 
 def require(value,label):
     if not isinstance(value,str) or not value.strip() or "[작성" in value:
@@ -65,7 +65,7 @@ def render(d):
     fulltitle=title+" | AI InsightHub"; image=BASE+"/images/og-ai-insighthub.png"
     head=f'''<!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; form-action 'self'; upgrade-insecure-requests">
+{CSP_META}
 {GTM_SNIPPET}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(fulltitle)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="{url}"><meta name="theme-color" content="#10244a">
