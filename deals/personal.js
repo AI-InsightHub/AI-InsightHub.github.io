@@ -2,7 +2,15 @@
  const el=id=>document.getElementById(id), key='insight.saved.v1';
  const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date());
  const left=d=>d?(Date.parse(d)-Date.parse(today()))/86400000:Infinity;
- const valid=url=>/^https?:\/\//i.test(url);
+function validDealUrl(value){
+ if(typeof value!=='string'||!/^https:\/\/[^/?#]/i.test(value)||/[\s\\\x00-\x1f\x7f]/.test(value))return false;
+ try{
+  const u=new URL(value);
+  return !u.username&&!u.password&&!u.port&&u.hostname.includes('.')&&
+   !u.hostname.endsWith('.')&&!/^[\d.]+$/.test(u.hostname)&&!/\.(localhost|local)$/.test(u.hostname);
+ }catch{return false}
+}
+ const valid=validDealUrl;
  const addNode=(parent,tag,text)=>{
   const node=document.createElement(tag);node.textContent=text;parent.append(node);return node;
  };
