@@ -82,6 +82,18 @@ def article(path, src):
         raise ValueError(f"{path}: expected visible guide article")
     return {"url":url, "path":url.removeprefix(BASE), "a":a, "src":src}
 
+CSP_META = """<meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; form-action 'self'; upgrade-insecure-requests">"""
+
+
+def check_policy(src, path):
+    head = re.search(r"<head\b[^>]*>(.*?)</head\s*>", src, re.I | re.S)
+    if not head or src.count(CSP_META) != 1 or not re.match(
+        r'\s*(?:<meta\s+charset=["\x27]utf-8["\x27]\s*/?>\s*)?' + re.escape(CSP_META),
+        head.group(1), re.I
+    ):
+        raise ValueError(f"{path}: place the baseline CSP immediately after head or charset")
+
+
 def discover():
     found = {}
     for path in sorted(ROOT.rglob("*.html")):
@@ -89,6 +101,7 @@ def discover():
         src = path.read_text(encoding="utf-8")
         p = Page(src)
         if "noindex" in p.meta.get("robots","").lower(): continue
+        check_policy(src, path)
         expected = page_url(path)
         if p.canonicals != [expected]: raise ValueError(f"{path}: canonical must be {expected}")
         if expected in found: raise ValueError(f"Duplicate canonical {expected}")
