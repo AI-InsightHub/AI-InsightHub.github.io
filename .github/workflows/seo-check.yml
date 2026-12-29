@@ -17,3 +17,5 @@ jobs:
           persist-credentials: false
       - name: Validate crawlability and discovery files
         run: python3 .github/scripts/seo.py
+      - name: Check CSP in headless Chrome with an offline fixture
+        run: python3 .github/scripts/check_csp.py
