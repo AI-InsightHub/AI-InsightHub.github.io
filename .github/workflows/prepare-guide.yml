@@ -13,8 +13,6 @@ concurrency:
   cancel-in-progress: false
 jobs:
   prepare:
-    permissions:
-      contents: write
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -31,12 +29,43 @@ jobs:
           python3 .github/scripts/publish_guide.py "$GUIDE_SLUG"
           python3 .github/scripts/seo.py --write
           python3 .github/scripts/seo.py
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: reviewed-guide
+          retention-days: 1
+          if-no-files-found: error
+          path: |
+            guides/${{ inputs.slug }}/index.html
+            guides/index.html
+            guides/feed.xml
+            sitemap.xml
+  review:
+    needs: prepare
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: reviewed-guide
+          path: ${{ runner.temp }}/guide
       - name: Push review branch (does not publish)
         env:
           GUIDE_SLUG: ${{ inputs.slug }}
           PUSH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          [[ "$GUIDE_SLUG" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ && ${#GUIDE_SLUG} -le 80 ]]
+          for file in "guides/$GUIDE_SLUG/index.html" guides/index.html guides/feed.xml sitemap.xml; do
+            test -s "$RUNNER_TEMP/guide/$file"
+            install -Dm644 "$RUNNER_TEMP/guide/$file" "$file"
+          done
           branch="guide-review-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git switch -c "$branch"
           git config user.name "github-actions[bot]"
