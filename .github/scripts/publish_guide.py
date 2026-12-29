@@ -65,6 +65,7 @@ def render(d):
     fulltitle=title+" | AI InsightHub"; image=BASE+"/images/og-ai-insighthub.png"
     head=f'''<!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; form-action 'self'; upgrade-insecure-requests">
 {GTM_SNIPPET}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(fulltitle)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="{url}"><meta name="theme-color" content="#10244a">
