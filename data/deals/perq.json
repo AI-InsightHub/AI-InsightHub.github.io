@@ -1,7 +1,7 @@
 {
   "source": "perq",
   "attribution": "https://perq.sh/",
-  "count": 504,
+  "count": 503,
   "offers": [
     {
       "id": "devzero-inference-free",
@@ -12,7 +12,7 @@
       "eligibility": "Anyone on the Free inference plan. No card required.",
       "code": null,
       "source_url": "https://www.devzero.io/pricing/inference",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/devzero-inference-free"
     },
     {
@@ -24,7 +24,7 @@
       "eligibility": "New accounts; no minimum commitment",
       "code": null,
       "source_url": "https://www.siliconflow.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/siliconflow-free-credit"
     },
     {
@@ -36,7 +36,7 @@
       "eligibility": "New Fireworks accounts",
       "code": null,
       "source_url": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/fireworks-starter-credit"
     },
     {
@@ -48,7 +48,7 @@
       "eligibility": "Startups backed by YC, 20VC, Tapestry or TinyVC, or a comparable fund",
       "code": null,
       "source_url": "https://www.requesty.ai/startup",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/requesty-startup-program"
     },
     {
@@ -60,7 +60,7 @@
       "eligibility": "AI-native startups with a continuous inference or agent workload in production: typically $1M+ venture- or accelerator-backed (or a validated production workload), with at least one machine learning engineer; application",
       "code": null,
       "source_url": "https://flex.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/flexai-startup-program"
     },
     {
@@ -72,7 +72,7 @@
       "eligibility": "NVIDIA Inception members whose startup was founded in the last 5 years and has raised between $250K and $10M USD; most countries; application",
       "code": null,
       "source_url": "https://deepinfra.com/nvidia-inception",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/deepinfra-nvidia-inception"
     },
     {
@@ -84,7 +84,7 @@
       "eligibility": "Prioritizes venture-backed startups where AI is core to the product, usage is growing quickly and evals are ready to run",
       "code": null,
       "source_url": "https://www.wafer.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/wafer-startups"
     },
     {
@@ -96,7 +96,7 @@
       "eligibility": "Google Developer Program members who link a Google AI Pro or Ultra plan",
       "code": null,
       "source_url": "https://developers.google.com/program/plans-and-pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/google-developer-program-credits"
     },
     {
@@ -108,7 +108,7 @@
       "eligibility": "New AI21 accounts",
       "code": null,
       "source_url": "https://www.ai21.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ai21-free-trial"
     },
     {
@@ -120,7 +120,7 @@
       "eligibility": "New Entrim users",
       "code": null,
       "source_url": "https://entrim.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/entrim-free-credit"
     },
     {
@@ -132,7 +132,7 @@
       "eligibility": "New Isaacus API users",
       "code": null,
       "source_url": "https://isaacus.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/isaacus-free-credits"
     },
     {
@@ -144,7 +144,7 @@
       "eligibility": "New organizations on Liquid Console",
       "code": null,
       "source_url": "https://www.liquid.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/liquid-api-free-credit"
     },
     {
@@ -156,7 +156,7 @@
       "eligibility": "New Nscale Console accounts",
       "code": null,
       "source_url": "https://www.nscale.com/blog/what-is-serverless-inference",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/nscale-free-credit"
     },
     {
@@ -168,7 +168,7 @@
       "eligibility": "New accounts",
       "code": null,
       "source_url": "https://mixroute.ai/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mixroute-free-credit"
     },
     {
@@ -180,7 +180,7 @@
       "eligibility": "New Hanzo accounts",
       "code": null,
       "source_url": "https://docs.hanzo.ai/docs/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/hanzo-free-trial"
     },
     {
@@ -192,7 +192,7 @@
       "eligibility": "Build: bootstrapped or raised under $500K with a live product and users; Launch: raised $500K-$5M, paying $10K+/month for inference, or in a partner accelerator; Scale: raised over $5M or paying $25K+/month; Partner: invite only",
       "code": null,
       "source_url": "https://logits.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/logits-startup-program"
     },
     {
@@ -204,7 +204,7 @@
       "eligibility": "Every Vercel team",
       "code": null,
       "source_url": "https://vercel.com/docs/ai-gateway/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/vercel-ai-gateway-free"
     },
     {
@@ -216,7 +216,7 @@
       "eligibility": "No credit card or subscription required",
       "code": null,
       "source_url": "https://articul8.ai/bivia/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/articul8-bivia-launch"
     },
     {
@@ -228,7 +228,7 @@
       "eligibility": "New Qianfan platform users (first activation); China-based platform, Chinese-language console",
       "code": null,
       "source_url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/baidu-qianfan-free-tokens"
     },
     {
@@ -240,7 +240,7 @@
       "eligibility": "Anyone on Workers Free or Paid",
       "code": null,
       "source_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudflare-workers-ai-free"
     },
     {
@@ -252,7 +252,7 @@
       "eligibility": "Anyone who creates a new Inception API key",
       "code": null,
       "source_url": "https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/inception-mercury-free-tokens"
     },
     {
@@ -264,7 +264,7 @@
       "eligibility": "Free API keys for non-commercial use (CC-BY-NC)",
       "code": null,
       "source_url": "https://jina.ai/reader/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/jina-free-tokens"
     },
     {
@@ -276,7 +276,7 @@
       "eligibility": "Startups (EUrouter account required; the offer applies to one organisation); application",
       "code": null,
       "source_url": "https://www.eurouter.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/eurouter-startup-program"
     },
     {
@@ -288,7 +288,7 @@
       "eligibility": "Startups qualifying through one of six categories, e.g. accelerator-backed (YC, Techstars, Antler etc.), $250K+ venture-funded, 100+ MAU / 1,000+ registered users, or $1K+ MRR; proof required",
       "code": null,
       "source_url": "https://www.singularityapi.dev/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/singularityapi-startups"
     },
     {
@@ -300,7 +300,7 @@
       "eligibility": "New users; no credit card required",
       "code": null,
       "source_url": "https://regolo.ai/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/regolo-free-trial"
     },
     {
@@ -312,7 +312,7 @@
       "eligibility": "New accounts; a card check is required (nothing charged)",
       "code": null,
       "source_url": "https://axforge.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/axforge-free-tokens"
     },
     {
@@ -324,7 +324,7 @@
       "eligibility": "Anyone who signs up; no sales call needed",
       "code": null,
       "source_url": "https://scaledown.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/scaledown-free-december"
     },
     {
@@ -336,7 +336,7 @@
       "eligibility": "Startups building on the Sarvam stack; application required",
       "code": null,
       "source_url": "https://www.sarvam.ai/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sarvam-startup-program"
     },
     {
@@ -348,7 +348,7 @@
       "eligibility": "Startups backed by eligible OpenAI VC partners",
       "code": null,
       "source_url": "https://openai.com/business/why-openai/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/openai-startups-vc"
     },
     {
@@ -360,7 +360,7 @@
       "eligibility": "Startups in an accelerator or at an early stage; credits go to a Morph organization, and orgs with a billing method get approved first",
       "code": null,
       "source_url": "https://www.morphllm.com/startups",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/morph-startups"
     },
     {
@@ -372,7 +372,7 @@
       "eligibility": "Private for-profit, founded within 5 years, VC-backed >$500k, not Series D+",
       "code": null,
       "source_url": "https://fireworks.ai/blog/fireworks-startup-program-credits",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/fireworks-startups"
     },
     {
@@ -384,7 +384,7 @@
       "eligibility": "Every Voyage account",
       "code": null,
       "source_url": "https://docs.voyageai.com/docs/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/voyage-free-tokens"
     },
     {
@@ -396,7 +396,7 @@
       "eligibility": "Eligible U.S. college students 18+",
       "code": null,
       "source_url": "https://gemini.google/us/students/?hl=en",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/google-ai-pro-students"
     },
     {
@@ -408,7 +408,7 @@
       "eligibility": "Any OpenRouter account",
       "code": null,
       "source_url": "https://openrouter.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/openrouter-free-models"
     },
     {
@@ -420,7 +420,7 @@
       "eligibility": "Anyone who joins the free Nebius AI Builder Program",
       "code": null,
       "source_url": "https://dev.nebius.com/builders",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/nebius-ai-builder-program"
     },
     {
@@ -432,7 +432,7 @@
       "eligibility": "Approved dearCC members; dearCC is a free program for new college graduates",
       "code": null,
       "source_url": "https://ai.dearcc.org",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/dearcc-ai-credits"
     },
     {
@@ -444,7 +444,7 @@
       "eligibility": "Anyone with a GroqCloud account",
       "code": null,
       "source_url": "https://console.groq.com/docs/rate-limits",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/groq-free-plan"
     },
     {
@@ -456,7 +456,7 @@
       "eligibility": "All new Cohere accounts",
       "code": null,
       "source_url": "https://cohere.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cohere-trial-keys"
     },
     {
@@ -468,7 +468,7 @@
       "eligibility": "Eligible API orgs that enable data sharing (offer shown in settings)",
       "code": null,
       "source_url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/openai-data-sharing-free-tokens"
     },
     {
@@ -480,7 +480,7 @@
       "eligibility": "Any Mistral Studio account",
       "code": null,
       "source_url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mistral-free-mode"
     },
     {
@@ -492,7 +492,7 @@
       "eligibility": "Nous Portal users",
       "code": null,
       "source_url": "https://portal.nousresearch.com/models",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/nous-portal-free-models"
     },
     {
@@ -504,7 +504,7 @@
       "eligibility": "Anyone with an AI Studio API key (free tier project)",
       "code": null,
       "source_url": "https://aistudio.google.com/docs/pricing",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/gemini-api-free-tier"
     },
     {
@@ -516,7 +516,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://www.requesty.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/requesty-free"
     },
     {
@@ -528,7 +528,7 @@
       "eligibility": "Anyone with an NVIDIA developer account",
       "code": null,
       "source_url": "https://build.nvidia.com/api/runtime/content/help-center-faq.yaml",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/nvidia-build-free-endpoints"
     },
     {
@@ -540,7 +540,7 @@
       "eligibility": "Anyone with a Scaleway account",
       "code": null,
       "source_url": "https://www.scaleway.com/en/pricing/model-as-a-service/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/scaleway-generative-apis-free"
     },
     {
@@ -552,7 +552,7 @@
       "eligibility": "New Alibaba Cloud Model Studio users (Singapore region, International scope) with completed account information",
       "code": null,
       "source_url": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/alibaba-model-studio-free-quota"
     },
     {
@@ -564,7 +564,7 @@
       "eligibility": "Anyone with a Z.ai API account",
       "code": null,
       "source_url": "https://docs.z.ai/guides/overview/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zai-glm-flash-free"
     },
     {
@@ -576,7 +576,7 @@
       "eligibility": "Eligible new Google Cloud users with a @gmail.com Google Account",
       "code": null,
       "source_url": "https://docs.cloud.google.com/gemini/platform/models/start/express-mode",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/gemini-express-mode-free"
     },
     {
@@ -588,7 +588,7 @@
       "eligibility": "Anyone who gets an API key on the EXAONE API Platform",
       "code": null,
       "source_url": "https://docs.exaone.ai/en/docs/changelog",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/exaone-k-exaone-free"
     },
     {
@@ -600,7 +600,7 @@
       "eligibility": "OpenCode users. Some models are region-restricted.",
       "code": null,
       "source_url": "https://opencode.ai/docs/console/models/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/opencode-zen-free-models"
     },
     {
@@ -612,7 +612,7 @@
       "eligibility": "Active Claude Max, Ultra or Team plan (including discounted Nonprofit and Scientists Team plans) in good standing; new subscribers can claim after 7 days. Free, Pro and Enterprise plans aren't eligible.",
       "code": null,
       "source_url": "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/claude-max-team-api-credits"
     },
     {
@@ -624,7 +624,7 @@
       "eligibility": "New AI Services users; a credit card is required",
       "code": null,
       "source_url": "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/infomaniak-ai-free-credits"
     },
     {
@@ -636,7 +636,7 @@
       "eligibility": "Accounts that add a valid payment method",
       "code": null,
       "source_url": "https://www.cerebras.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cerebras-promo-credit"
     },
     {
@@ -648,7 +648,7 @@
       "eligibility": "SambaNova Cloud developers",
       "code": null,
       "source_url": "https://cloud.sambanova.ai/plans",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/sambanova-community-credits"
     },
     {
@@ -660,20 +660,8 @@
       "eligibility": "Anyone who applies; access is by email invitation to the console",
       "code": null,
       "source_url": "https://raon-mini.krafton.ai/en",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/krafton-raon-mini-free"
-    },
-    {
-      "id": "sambanova-free-tier",
-      "vendor": "SambaNova",
-      "category": "LLM API",
-      "offer_type": "free tier",
-      "credit_value": "SambaCloud Free Tier: rate-limited API access with daily token limits, no payment method needed",
-      "eligibility": "Anyone with a SambaCloud account and no payment method linked",
-      "code": null,
-      "source_url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
-      "last_verified": "2026-12-28T06:35:01-05:00",
-      "page_url": "https://perq.sh/offers/sambanova-free-tier"
     },
     {
       "id": "grok-for-startups",
@@ -684,7 +672,7 @@
       "eligibility": "Funded startups; SpaceXSI verifies the company and its funding and sizes credits by funding, revenue and current AI spend. Requires a SpaceXSI team ID tied to the email you apply with. Employees of SpaceXSI and affiliated companies are not eligible.",
       "code": null,
       "source_url": "https://x.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/grok-for-startups"
     },
     {
@@ -696,7 +684,7 @@
       "eligibility": "Anyone with a Together AI API key",
       "code": null,
       "source_url": "https://www.together.ai/models/prism-ml-ternary-bonsai-27b",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/together-bonsai-free"
     },
     {
@@ -708,7 +696,7 @@
       "eligibility": "Anyone who signs up for the Trial plan (1 user, standard rate limits, community support)",
       "code": null,
       "source_url": "https://berget.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/berget-ai-trial"
     },
     {
@@ -720,7 +708,7 @@
       "eligibility": "Researchers (esp. with limited resources); reviewed quarterly",
       "code": null,
       "source_url": "https://openai.com/form/researcher-access-program/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/openai-researcher-access"
     },
     {
@@ -732,7 +720,7 @@
       "eligibility": "Startups building AI agents, coding tools or other products on sandbox infrastructure; priority for venture funding or traction and a clear sandbox use case",
       "code": null,
       "source_url": "https://novita.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/novita-startup-program"
     },
     {
@@ -744,7 +732,7 @@
       "eligibility": "Bootstrapped and funded startups building with Sail; applications reviewed individually",
       "code": null,
       "source_url": "https://www.sailresearch.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sail-startups"
     },
     {
@@ -756,7 +744,7 @@
       "eligibility": "Startups backed by a VC in Anthropic's partner network",
       "code": null,
       "source_url": "https://claude.com/programs/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/claude-startups-vc-credits"
     },
     {
@@ -768,7 +756,7 @@
       "eligibility": "Venture-backed startups with tier-1 VC or accelerator backing, building on Hanzo Cloud, with an account in good standing",
       "code": null,
       "source_url": "https://docs.hanzo.ai/docs/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/hanzo-startups"
     },
     {
@@ -780,7 +768,7 @@
       "eligibility": "Researchers in academia and nonprofit organizations applying AI to high-priority scientific research, with a particular focus on biology and life sciences.",
       "code": null,
       "source_url": "https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/anthropic-ai-for-science"
     },
     {
@@ -792,7 +780,7 @@
       "eligibility": "Researchers and research teams across the natural sciences, engineering, and related interdisciplinary fields; application and review (the first-cohort deadline, Dec 8, has passed; the page says more cohorts will open soon)",
       "code": null,
       "source_url": "https://www.kimi.ai/news/kimi-for-science-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/kimi-for-science"
     },
     {
@@ -804,7 +792,7 @@
       "eligibility": "Pre-Series B, AI-native startups building full-time, with a referral from an approved OpenRouter partner (VC/accelerator), a public company website, a work email on the company domain, under $500 lifetime OpenRouter spend, first-time recipients",
       "code": null,
       "source_url": "https://openrouter.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/openrouter-startups"
     },
     {
@@ -816,7 +804,7 @@
       "eligibility": "AI-native startups with live users or a launch in the next 90 days, running or forecasting 100M+ tokens a day; amount confirmed on approval",
       "code": null,
       "source_url": "https://www.parasail.io/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/parasail-startup-program"
     },
     {
@@ -828,7 +816,7 @@
       "eligibility": "Owner of a paid ChatGPT Pro or Business subscription at least 7 days old (no free trials or complimentary plans); must also own the receiving API organization",
       "code": null,
       "source_url": "https://developers.openai.com/api/docs/guides/chatgpt-api-credits",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/openai-chatgpt-api-credits"
     },
     {
@@ -840,7 +828,7 @@
       "eligibility": "Selected AI startups, funding-gated tiers",
       "code": null,
       "source_url": "https://www.together.ai/startup-accelerator",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/together-startup-accelerator"
     },
     {
@@ -852,7 +840,7 @@
       "eligibility": "Eligible Antler portfolio companies; approval at Sakana AI's discretion; companies operating in the EU, UK and Switzerland are not currently eligible",
       "code": null,
       "source_url": "https://sakana.ai/startup-program/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sakana-startup-program"
     },
     {
@@ -864,7 +852,7 @@
       "eligibility": "Newly registered Baichuan platform users; China-based platform, Chinese-language console",
       "code": null,
       "source_url": "https://platform.baichuan-ai.com/prices",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/baichuan-signup-credit"
     },
     {
@@ -876,7 +864,7 @@
       "eligibility": "New developer accounts on Infercom's SambaNova Cloud service",
       "code": null,
       "source_url": "https://cloud.infercom.ai/plans",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/infercom-free-credit"
     },
     {
@@ -888,7 +876,7 @@
       "eligibility": "New accounts",
       "code": null,
       "source_url": "https://www.sarvam.ai/api-pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sarvam-free-credits"
     },
     {
@@ -900,7 +888,7 @@
       "eligibility": "Perplexity API users",
       "code": null,
       "source_url": "https://docs.perplexity.ai/docs/getting-started/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/perplexity-decider-free-output"
     },
     {
@@ -912,7 +900,7 @@
       "eligibility": "Startups that raised $250K-$10M USD, founded in the last 2 years, with a business email (no generic domains such as gmail.com) and a working website",
       "code": null,
       "source_url": "https://deepinfra.com/deepstart",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/deepinfra-deepstart"
     },
     {
@@ -924,7 +912,7 @@
       "eligibility": "Accepted speedrun companies",
       "code": null,
       "source_url": "https://speedrun.a16z.com/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/a16z-speedrun"
     },
     {
@@ -936,7 +924,7 @@
       "eligibility": "Pre-idea, pre-seed and seed founders accepted into Greylock Edge",
       "code": null,
       "source_url": "https://greylock.com/edge/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/greylock-edge"
     },
     {
@@ -948,7 +936,7 @@
       "eligibility": "Eligible Google, GitHub or Microsoft signups",
       "code": null,
       "source_url": "https://browser-use.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/browser-use-free-credit"
     },
     {
@@ -960,7 +948,7 @@
       "eligibility": "New Enhanced Radar API accounts",
       "code": null,
       "source_url": "https://enhancedradar.com/api",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/enhanced-radar-api-free-credits"
     },
     {
@@ -972,7 +960,7 @@
       "eligibility": "New accounts; no card needed",
       "code": null,
       "source_url": "https://www.notte.cc/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/notte-free"
     },
     {
@@ -984,7 +972,7 @@
       "eligibility": "Anyone; the MCP tier needs no account or card",
       "code": null,
       "source_url": "https://you.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/youcom-search-api-free"
     },
     {
@@ -996,7 +984,7 @@
       "eligibility": "New VLM Run accounts",
       "code": null,
       "source_url": "https://vlm.run/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/vlm-run-signup-credit"
     },
     {
@@ -1008,7 +996,7 @@
       "eligibility": "Anyone signing up for Oya",
       "code": null,
       "source_url": "https://getoya.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/oya-signup-credits"
     },
     {
@@ -1020,7 +1008,7 @@
       "eligibility": "Anyone with an Epochal account",
       "code": null,
       "source_url": "https://epochal.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/epochal-free"
     },
     {
@@ -1032,7 +1020,7 @@
       "eligibility": "College or university students and researchers with a qualifying school email.",
       "code": null,
       "source_url": "https://epochal.com/education",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/epochal-education"
     },
     {
@@ -1044,7 +1032,7 @@
       "eligibility": "Students (apply on the Exa for Startups form)",
       "code": null,
       "source_url": "https://exa.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/exa-students"
     },
     {
@@ -1056,7 +1044,7 @@
       "eligibility": "New Firmable developer API accounts",
       "code": null,
       "source_url": "https://developer.firmable.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/firmable-api-free-credits"
     },
     {
@@ -1068,8 +1056,20 @@
       "eligibility": "New E2B accounts",
       "code": null,
       "source_url": "https://e2b.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/e2b-hobby-credit"
+    },
+    {
+      "id": "daytona-startup-grid",
+      "vendor": "Daytona",
+      "category": "agents/automation",
+      "offer_type": "startup program",
+      "credit_value": "$10K initially, up to $100K in Daytona credits",
+      "eligibility": "Startups accepted to Startup Grid",
+      "code": null,
+      "source_url": "https://www.daytona.com/startups",
+      "last_verified": "2026-12-30",
+      "page_url": "https://perq.sh/offers/daytona-startup-grid"
     },
     {
       "id": "unstructured-free-pages",
@@ -1080,7 +1080,7 @@
       "eligibility": "New accounts",
       "code": null,
       "source_url": "https://unstructured.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/unstructured-free-pages"
     },
     {
@@ -1092,20 +1092,8 @@
       "eligibility": "Anyone; Standard plan is pitched at early-stage teams",
       "code": null,
       "source_url": "https://reducto.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/reducto-standard-free"
-    },
-    {
-      "id": "daytona-free-compute",
-      "vendor": "Daytona",
-      "category": "agents/automation",
-      "offer_type": "signup credit",
-      "credit_value": "$200 in free compute included",
-      "eligibility": "New Daytona accounts",
-      "code": null,
-      "source_url": "https://www.daytona.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
-      "page_url": "https://perq.sh/offers/daytona-free-compute"
     },
     {
       "id": "contextual-ai-free-credits",
@@ -1128,7 +1116,7 @@
       "eligibility": "Anyone (new Steel account)",
       "code": null,
       "source_url": "https://steel.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/steel-30-credit"
     },
     {
@@ -1140,7 +1128,7 @@
       "eligibility": "Any currently enrolled student, any school or country, signing up with an eligible academic email address",
       "code": null,
       "source_url": "https://www.tinyfish.ai/students",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tinyfish-students"
     },
     {
@@ -1152,7 +1140,7 @@
       "eligibility": "New Zyte API users",
       "code": null,
       "source_url": "https://www.zyte.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zyte-api-free-credit"
     },
     {
@@ -1164,7 +1152,7 @@
       "eligibility": "Anyone with a Brave Search API account (prepaid credits; card on file)",
       "code": null,
       "source_url": "https://brave.com/search/api/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/brave-search-api-free-credits"
     },
     {
@@ -1176,7 +1164,7 @@
       "eligibility": "New Hindsight Cloud accounts that sign up with GitHub",
       "code": null,
       "source_url": "https://hindsight.vectorize.io/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/hindsight-signup-credit"
     },
     {
@@ -1188,7 +1176,7 @@
       "eligibility": "Startups backed by Accel or Conviction; AI teams building something ambitious with less than $50M in funding; or friends and partners of Keenable (application)",
       "code": null,
       "source_url": "https://keenable.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/keenable-ai-startups"
     },
     {
@@ -1200,7 +1188,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://trigger.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/trigger-dev-free"
     },
     {
@@ -1212,7 +1200,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://apify.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/apify-free"
     },
     {
@@ -1224,7 +1212,7 @@
       "eligibility": "New users; one-time per teammate",
       "code": null,
       "source_url": "https://www.lindy.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/lindy-free-credits"
     },
     {
@@ -1236,7 +1224,7 @@
       "eligibility": "Companies founded within the last 10 years with a live website for a software product",
       "code": null,
       "source_url": "https://onkeiki.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/keiki-startups"
     },
     {
@@ -1248,7 +1236,7 @@
       "eligibility": "Developers who build and publish their own Actors (the plan limits access to Actors in Apify Store)",
       "code": null,
       "source_url": "https://apify.com/pricing/creator-plan",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/apify-creator-plan"
     },
     {
@@ -1260,7 +1248,7 @@
       "eligibility": "Funded startups that have raised $30M or less",
       "code": null,
       "source_url": "https://temporal.io/startup",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/temporal-startups"
     },
     {
@@ -1272,7 +1260,7 @@
       "eligibility": "Anyone; no card",
       "code": null,
       "source_url": "https://www.firecrawl.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/firecrawl-free"
     },
     {
@@ -1284,7 +1272,7 @@
       "eligibility": "Start plan in the original workspace",
       "code": null,
       "source_url": "https://farlook.dev/pricing",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/farlook-free"
     },
     {
@@ -1296,7 +1284,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://scrapfly.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/scrapfly-free"
     },
     {
@@ -1308,7 +1296,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.tavily.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tavily-free"
     },
     {
@@ -1320,7 +1308,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://www.scrapingbee.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/scrapingbee-free-credits"
     },
     {
@@ -1332,7 +1320,7 @@
       "eligibility": "New Landbase accounts; no credit card required",
       "code": null,
       "source_url": "https://www.landbase.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/landbase-free-credits"
     },
     {
@@ -1344,7 +1332,7 @@
       "eligibility": "New accounts (Explore plan, for developers validating and prototyping)",
       "code": null,
       "source_url": "https://www.landing.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/landingai-ade-free-credits"
     },
     {
@@ -1356,7 +1344,7 @@
       "eligibility": "Every verified NeevCloud account (new and existing)",
       "code": null,
       "source_url": "https://docs.ai.neevcloud.com/release-notes/nov-2026-release",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/neevcloud-sandbox-free"
     },
     {
@@ -1368,7 +1356,7 @@
       "eligibility": "Anyone creating a new Tabstack account",
       "code": null,
       "source_url": "https://tabstack.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tabstack-free-credits"
     },
     {
@@ -1380,7 +1368,7 @@
       "eligibility": "New users; no credit card required",
       "code": null,
       "source_url": "https://www.searchapi.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/searchapi-free"
     },
     {
@@ -1392,7 +1380,7 @@
       "eligibility": "Every Keenable organization",
       "code": null,
       "source_url": "https://keenable.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/keenable-free"
     },
     {
@@ -1404,7 +1392,7 @@
       "eligibility": "Startups",
       "code": null,
       "source_url": "https://www.tavily.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tavily-startups"
     },
     {
@@ -1416,7 +1404,7 @@
       "eligibility": "New self-serve accounts",
       "code": null,
       "source_url": "https://www.skyvern.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/skyvern-trial"
     },
     {
@@ -1428,7 +1416,7 @@
       "eligibility": "Anyone; without a card on file the limits are 2,000 runs and 2,000 events a day",
       "code": null,
       "source_url": "https://hatchet.run/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/hatchet-free"
     },
     {
@@ -1440,7 +1428,7 @@
       "eligibility": "Anyone; the monthly amount depends on signing up with a work email",
       "code": null,
       "source_url": "https://www.valyu.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/valyu-free"
     },
     {
@@ -1452,7 +1440,7 @@
       "eligibility": "Anyone on the Free plan",
       "code": null,
       "source_url": "https://ateve.ai/pricing",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ateve-free"
     },
     {
@@ -1464,7 +1452,7 @@
       "eligibility": "New accounts",
       "code": null,
       "source_url": "https://serper.dev/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/serper-free"
     },
     {
@@ -1476,7 +1464,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://serpapi.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/serpapi-free"
     },
     {
@@ -1488,7 +1476,7 @@
       "eligibility": "Startups under $10M raised, fewer than 50 people, founded less than 5 years ago; annual plans only (existing customers too). YC companies use the YC deal instead.",
       "code": null,
       "source_url": "https://www.firecrawl.dev/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/firecrawl-startups"
     },
     {
@@ -1500,7 +1488,7 @@
       "eligibility": "New Searlo accounts",
       "code": null,
       "source_url": "https://searlo.tech",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/searlo-free-credits"
     },
     {
@@ -1512,7 +1500,7 @@
       "eligibility": "Anyone (free account)",
       "code": null,
       "source_url": "https://www.hyperbrowser.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/hyperbrowser-free-credits"
     },
     {
@@ -1524,7 +1512,7 @@
       "eligibility": "New Free plan accounts",
       "code": null,
       "source_url": "https://pullfeed.dev/pricing",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/pullfeed-credits"
     },
     {
@@ -1536,7 +1524,7 @@
       "eligibility": "IPRoyal accounts; claim in the dashboard until December 31, 2026",
       "code": null,
       "source_url": "https://iproyal.com/web-scraping-api/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/iproyal-web-scraping-free-credits"
     },
     {
@@ -1548,7 +1536,7 @@
       "eligibility": "Every Cloudflare account, including Workers Free.",
       "code": null,
       "source_url": "https://developers.cloudflare.com/ai-search/platform/limits-pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudflare-ai-search-free"
     },
     {
@@ -1560,7 +1548,7 @@
       "eligibility": "Anyone (new accounts)",
       "code": null,
       "source_url": "https://www.scraperapi.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/scraperapi-trial"
     },
     {
@@ -1572,7 +1560,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.crewai.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/crewai-basic-free"
     },
     {
@@ -1584,7 +1572,7 @@
       "eligibility": "Startups and education projects",
       "code": null,
       "source_url": "https://exa.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/exa-grants"
     },
     {
@@ -1596,7 +1584,7 @@
       "eligibility": "Anyone; no card required",
       "code": null,
       "source_url": "https://www.browserless.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/browserless-free"
     },
     {
@@ -1608,7 +1596,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.nango.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/nango-free"
     },
     {
@@ -1620,7 +1608,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://www.arcade.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/arcade-free"
     },
     {
@@ -1632,7 +1620,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://www.agentmail.to/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/agentmail-free"
     },
     {
@@ -1644,7 +1632,7 @@
       "eligibility": "Anyone; no payment method",
       "code": null,
       "source_url": "https://exa.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/exa-free"
     },
     {
@@ -1656,7 +1644,7 @@
       "eligibility": "Anyone; no card required",
       "code": null,
       "source_url": "https://www.cognee.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cognee-free"
     },
     {
@@ -1668,7 +1656,7 @@
       "eligibility": "Qualifying startups (application; criteria not published on the page)",
       "code": null,
       "source_url": "https://reducto.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/reducto-startups"
     },
     {
@@ -1680,7 +1668,7 @@
       "eligibility": "Students, subject to eligibility confirmation by Tavily",
       "code": null,
       "source_url": "https://docs.tavily.com/faq/faq",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tavily-students"
     },
     {
@@ -1692,7 +1680,7 @@
       "eligibility": "Anyone; no card required",
       "code": null,
       "source_url": "https://www.activepieces.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/activepieces-free"
     },
     {
@@ -1704,7 +1692,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://www.kernel.sh/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/kernel-free"
     },
     {
@@ -1716,7 +1704,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://www.inngest.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/inngest-free"
     },
     {
@@ -1728,7 +1716,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.browserbase.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/browserbase-free"
     },
     {
@@ -1740,7 +1728,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.olostep.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/olostep-free"
     },
     {
@@ -1752,7 +1740,7 @@
       "eligibility": "Anyone who signs up; Free plan has limited historical access and self-service support",
       "code": null,
       "source_url": "https://webz.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/webzio-free"
     },
     {
@@ -1764,7 +1752,7 @@
       "eligibility": "Anyone signing in with a work email or SSO; no credit card",
       "code": null,
       "source_url": "https://www.workato.com/free",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/workato-free"
     },
     {
@@ -1776,7 +1764,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://supermemory.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/supermemory-free"
     },
     {
@@ -1788,7 +1776,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://botpress.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/botpress-free"
     },
     {
@@ -1800,7 +1788,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.zenrows.com/pricing",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zenrows-free"
     },
     {
@@ -1824,7 +1812,7 @@
       "eligibility": "Anyone; you must include the JigsawStack badge in your website footer",
       "code": null,
       "source_url": "https://jigsawstack.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/jigsawstack-free"
     },
     {
@@ -1836,7 +1824,7 @@
       "eligibility": "Anyone; email verification required",
       "code": null,
       "source_url": "https://crawl4ai.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/crawl4ai-cloud-free"
     },
     {
@@ -1848,7 +1836,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.make.com/en/pricing",
-      "last_verified": "2026-12-21T06:37:06-05:00",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/make-free"
     },
     {
@@ -1860,7 +1848,7 @@
       "eligibility": "Anyone who signs up (Free Tier: 2 concurrent requests, 10 requests per minute)",
       "code": null,
       "source_url": "https://www.context.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/context-dev-free"
     },
     {
@@ -1872,7 +1860,7 @@
       "eligibility": "Anyone; a card check unlocks the credits, with no charge",
       "code": null,
       "source_url": "https://ristria.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ristria-free"
     },
     {
@@ -1884,7 +1872,7 @@
       "eligibility": "Individuals and small teams (up to 3 members); no credit card required",
       "code": null,
       "source_url": "https://composio.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/composio-free"
     },
     {
@@ -1896,7 +1884,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://sandscale.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sandscale-free"
     },
     {
@@ -1908,7 +1896,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://anchorbrowser.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/anchor-browser-free"
     },
     {
@@ -1920,7 +1908,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://scrapegraphai.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/scrapegraph-free"
     },
     {
@@ -1932,7 +1920,7 @@
       "eligibility": "Anyone; teams up to 100 people on the Business self-serve plans",
       "code": null,
       "source_url": "https://dust.tt/home/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/dust-free"
     },
     {
@@ -1944,7 +1932,7 @@
       "eligibility": "Developers building and testing with Mem0",
       "code": null,
       "source_url": "https://mem0.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mem0-free"
     },
     {
@@ -1956,7 +1944,7 @@
       "eligibility": "New Bright Data MCP users",
       "code": null,
       "source_url": "https://brightdata.com/pricing/mcp-server",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/brightdata-mcp-free"
     },
     {
@@ -1968,7 +1956,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://pipedream.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/pipedream-free"
     },
     {
@@ -1980,7 +1968,7 @@
       "eligibility": "Anyone (limits apply)",
       "code": null,
       "source_url": "https://www.getzep.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zep-free"
     },
     {
@@ -1992,7 +1980,7 @@
       "eligibility": "Individuals trying Agenta (cloud-hosted agent workspace)",
       "code": null,
       "source_url": "https://agenta.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/agenta-hobby-free"
     },
     {
@@ -2004,7 +1992,7 @@
       "eligibility": "Anyone; no card required",
       "code": null,
       "source_url": "https://www.tinyfish.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tinyfish-free"
     },
     {
@@ -2016,7 +2004,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://mastra.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mastra-starter-free"
     },
     {
@@ -2028,7 +2016,7 @@
       "eligibility": "Startups raised <$5M, <3 years old, first-time E2B users",
       "code": null,
       "source_url": "https://e2b.dev/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/e2b-startups"
     },
     {
@@ -2040,7 +2028,7 @@
       "eligibility": "New sbx+ subscribers only, one per user and account",
       "code": null,
       "source_url": "https://www.docker.com/c/sbx-promo/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/docker-sandboxes-250-credit"
     },
     {
@@ -2052,7 +2040,7 @@
       "eligibility": "Raised less than $5M in total funding or bootstrapped; live product or website (or launching within 3 months); not already paying for Helpnest; one application per company with a work email. Pilot limited to 50 startups.",
       "code": null,
       "source_url": "https://www.helpnest.app/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/helpnest-startups"
     },
     {
@@ -2064,7 +2052,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.llamaindex.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/llamacloud-free"
     },
     {
@@ -2076,7 +2064,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://upstash.com/pricing/qstash",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/upstash-qstash-free"
     },
     {
@@ -2088,7 +2076,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://dify.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/dify-sandbox-free"
     },
     {
@@ -2100,7 +2088,7 @@
       "eligibility": "Qualifying early-stage startups and academic research teams",
       "code": null,
       "source_url": "https://supermemory.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/supermemory-startups"
     },
     {
@@ -2112,7 +2100,7 @@
       "eligibility": "Accepted startups (application asks funding stage; FAQ covers eligibility)",
       "code": null,
       "source_url": "https://composio.dev/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/composio-startups"
     },
     {
@@ -2124,7 +2112,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.agentql.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/agentql-starter-free"
     },
     {
@@ -2136,7 +2124,7 @@
       "eligibility": "Startups that raised <USD 5M where Apify data is core",
       "code": null,
       "source_url": "https://apify.com/resources/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/apify-startups"
     },
     {
@@ -2148,7 +2136,7 @@
       "eligibility": "Individuals prototyping AI applications",
       "code": null,
       "source_url": "https://www.deepset.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/deepset-studio-free"
     },
     {
@@ -2160,20 +2148,8 @@
       "eligibility": "Startups with fewer than 25 employees, pre-seed through Series A, building AI products that need real-time web data; corporate email required",
       "code": null,
       "source_url": "https://you.com/startup-grant",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/youcom-startup-grant"
-    },
-    {
-      "id": "daytona-startup-grid",
-      "vendor": "Daytona",
-      "category": "agents/automation",
-      "offer_type": "startup program",
-      "credit_value": "Up to $100k in Daytona credits",
-      "eligibility": "Startups",
-      "code": null,
-      "source_url": "https://www.daytona.io/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
-      "page_url": "https://perq.sh/offers/daytona-startup-grid"
     },
     {
       "id": "tinyfish-startups",
@@ -2184,7 +2160,7 @@
       "eligibility": "Tier 1: independent, pre-production teams not in an accelerator or investor-backed. Tier 2: startups backed by an accelerator, VC or angels (proof required).",
       "code": null,
       "source_url": "https://www.tinyfish.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tinyfish-startups"
     },
     {
@@ -2196,7 +2172,7 @@
       "eligibility": "Startups from pre-seed through Series A building with AI and new to Exa's paid plans; one per company",
       "code": null,
       "source_url": "https://exa.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/exa-startups"
     },
     {
@@ -2208,8 +2184,20 @@
       "eligibility": "Startups and ambitious projects with a Linkup account; application (team replies within the week if a good fit)",
       "code": null,
       "source_url": "https://www.linkup.so/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/linkup-startups"
+    },
+    {
+      "id": "daytona-free-compute",
+      "vendor": "Daytona",
+      "category": "agents/automation",
+      "offer_type": "signup credit",
+      "credit_value": "Up to $200 in compute credits ($100 for a card and $100 for email verification)",
+      "eligibility": "Personal organizations",
+      "code": null,
+      "source_url": "https://www.daytona.com/pricing",
+      "last_verified": "2026-12-30",
+      "page_url": "https://perq.sh/offers/daytona-free-compute"
     },
     {
       "id": "blaxel-free-credits",
@@ -2220,7 +2208,7 @@
       "eligibility": "New Blaxel accounts on the Pay-as-you-go plan",
       "code": null,
       "source_url": "https://blaxel.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/blaxel-free-credits"
     },
     {
@@ -2232,7 +2220,7 @@
       "eligibility": "Qualified startups (application)",
       "code": null,
       "source_url": "https://parallel.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/parallel-startups"
     },
     {
@@ -2244,7 +2232,7 @@
       "eligibility": "Anyone who signs up for the developer platform",
       "code": null,
       "source_url": "https://parallel.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/parallel-signup-credits"
     },
     {
@@ -2256,7 +2244,7 @@
       "eligibility": "Anyone with a Zapier account",
       "code": null,
       "source_url": "https://help.zapier.com/hc/en-us/articles/26559132765325-How-is-Zapier-Agents-usage-measured",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zapier-agents-free"
     },
     {
@@ -2268,7 +2256,7 @@
       "eligibility": "Zapier users connecting an AI client through Zapier MCP (runs on your existing Zapier plan)",
       "code": null,
       "source_url": "https://docs.zapier.com/mcp/overview/usage",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zapier-mcp-free-tool-calls"
     },
     {
@@ -2280,7 +2268,7 @@
       "eligibility": "New PowerVS users per IBM terms",
       "code": "POWERVS2500",
       "source_url": "https://www.ibm.com/products/offers-and-discounts",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ibm-cloud-powervs2500"
     },
     {
@@ -2292,7 +2280,7 @@
       "eligibility": "New IBM Cloud users provisioning COS",
       "code": "TRYCOS",
       "source_url": "https://www.ibm.com/products/cloud/free",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ibm-cloud-trycos"
     },
     {
@@ -2304,7 +2292,7 @@
       "eligibility": "Net-new IBM Cloud accounts",
       "code": "VPC1000",
       "source_url": "https://www.ibm.com/products/cloud/free",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ibm-cloud-vpc1000"
     },
     {
@@ -2316,7 +2304,7 @@
       "eligibility": "New accounts on the Free plan, personal organization only.",
       "code": null,
       "source_url": "https://docs.fly.io/about/free-plan",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/flyio-free"
     },
     {
@@ -2328,7 +2316,7 @@
       "eligibility": "AI startups, R&D teams and AI-driven businesses registered in and operating from the US, Canada or the UK; eligibility review and business verification",
       "code": null,
       "source_url": "https://www.denvr.com/ai-ascend",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/denvr-ai-ascend"
     },
     {
@@ -2340,7 +2328,7 @@
       "eligibility": "Anyone who joins the free AMD AI Developer Program with an AMD account.",
       "code": null,
       "source_url": "https://developer.amd.com/cloud-credit/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/amd-ai-developer-program"
     },
     {
@@ -2352,7 +2340,7 @@
       "eligibility": "New Anyscale accounts",
       "code": null,
       "source_url": "https://www.anyscale.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/anyscale-100-credit"
     },
     {
@@ -2364,7 +2352,7 @@
       "eligibility": "Full-time university students (school email)",
       "code": null,
       "source_url": "https://azure.microsoft.com/en-us/free/students",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/azure-for-students"
     },
     {
@@ -2376,7 +2364,7 @@
       "eligibility": "VC-backed startups with production workloads",
       "code": null,
       "source_url": "https://www.runpod.io/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/runpod-growth-tier"
     },
     {
@@ -2388,7 +2376,7 @@
       "eligibility": "Earlier-stage startups with real AI workloads",
       "code": null,
       "source_url": "https://www.runpod.io/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/runpod-starter-tier"
     },
     {
@@ -2400,7 +2388,7 @@
       "eligibility": "New Sevalla users",
       "code": null,
       "source_url": "https://sevalla.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sevalla-signup-credits"
     },
     {
@@ -2412,7 +2400,7 @@
       "eligibility": "New Azure customers",
       "code": null,
       "source_url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/azure-free-account"
     },
     {
@@ -2424,7 +2412,7 @@
       "eligibility": "New UpCloud users",
       "code": null,
       "source_url": "https://upcloud.com/global/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/upcloud-signup-credits"
     },
     {
@@ -2436,7 +2424,7 @@
       "eligibility": "New Ultralytics Platform accounts; $25 needs a company-domain email, personal email gets $5; no card needed",
       "code": null,
       "source_url": "https://docs.ultralytics.com/platform/quickstart/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ultralytics-platform-signup-credits"
     },
     {
@@ -2448,7 +2436,7 @@
       "eligibility": "New Civo customers",
       "code": null,
       "source_url": "https://www.civo.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/civo-signup-credit"
     },
     {
@@ -2460,7 +2448,7 @@
       "eligibility": "Anyone on Modal Starter",
       "code": null,
       "source_url": "https://modal.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/modal-starter-30"
     },
     {
@@ -2472,7 +2460,7 @@
       "eligibility": "New Google Cloud customers",
       "code": null,
       "source_url": "https://cloud.google.com/free",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/gcp-free-trial-300"
     },
     {
@@ -2484,7 +2472,7 @@
       "eligibility": "Pre-seed to Series A teams building AI on sensitive data (health, financial, legal, personal data or proprietary models), new to Super credits; application",
       "code": null,
       "source_url": "https://superprotocol.com/developers/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/super-protocol-startups"
     },
     {
@@ -2496,7 +2484,7 @@
       "eligibility": "New customer; seed funding (min $25K); less than 4 years in operation; raised less than $50M, Series A or earlier. Higher tiers require applying through an enrolled accelerator or VC partner.",
       "code": null,
       "source_url": "https://render.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/render-startups"
     },
     {
@@ -2508,7 +2496,7 @@
       "eligibility": "Portfolio companies of verified VCs (a16z and Neo today), raised under $5M",
       "code": null,
       "source_url": "https://www.runpod.io/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/runpod-venture-tier"
     },
     {
@@ -2520,7 +2508,7 @@
       "eligibility": "New CloudFerro Cloud accounts that apply for the trial; approval terms aren't stated on the page",
       "code": null,
       "source_url": "https://cloudferro.com/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudferro-free-trial"
     },
     {
@@ -2532,7 +2520,7 @@
       "eligibility": "New accounts; no credit card required",
       "code": null,
       "source_url": "https://railway.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/railway-trial"
     },
     {
@@ -2544,7 +2532,7 @@
       "eligibility": "Early-stage startups accepted into the Civo Startup Program (the page doesn't list detailed criteria).",
       "code": null,
       "source_url": "https://www.civo.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/civo-startups"
     },
     {
@@ -2556,7 +2544,7 @@
       "eligibility": "Builders of community Spaces",
       "code": null,
       "source_url": "https://huggingface.co/docs/hub/spaces-gpus",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/hf-community-gpu-grants"
     },
     {
@@ -2568,7 +2556,7 @@
       "eligibility": "GitHub Student Pack members",
       "code": null,
       "source_url": "https://education.github.com/pack",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/github-pack-camber"
     },
     {
@@ -2580,7 +2568,7 @@
       "eligibility": "Free account holders",
       "code": null,
       "source_url": "https://www.paperspace.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/paperspace-free-gpu"
     },
     {
@@ -2592,7 +2580,7 @@
       "eligibility": "Anyone; a valid payment method is required (to prevent abuse)",
       "code": null,
       "source_url": "https://northflank.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/northflank-sandbox-free"
     },
     {
@@ -2604,7 +2592,7 @@
       "eligibility": "Anyone with a Hugging Face account can use ZeroGPU Spaces; hosting needs an account in good standing (verified email, older than 30 days)",
       "code": null,
       "source_url": "https://huggingface.co/docs/hub/en/spaces-zerogpu",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/hf-zerogpu-spaces-free"
     },
     {
@@ -2616,7 +2604,7 @@
       "eligibility": "Kaggle users (phone-verified)",
       "code": null,
       "source_url": "https://www.kaggle.com/docs/efficient-gpu-usage.md",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/kaggle-free-gpu"
     },
     {
@@ -2628,7 +2616,7 @@
       "eligibility": "AI startups",
       "code": null,
       "source_url": "https://www.nvidia.com/en-us/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/nvidia-inception"
     },
     {
@@ -2640,7 +2628,7 @@
       "eligibility": "New Baseten accounts",
       "code": null,
       "source_url": "https://docs.baseten.co/organization/billing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/baseten-signup-credits"
     },
     {
@@ -2652,7 +2640,7 @@
       "eligibility": "Incorporated startups independent of CloudFerro with a technical team, a working product or prototype and a defined cloud workload; focus on Europe (especially Poland and CEE), others case by case; space/EO, AI, energy, logistics, finance and other data-intensive sectors",
       "code": null,
       "source_url": "https://www.cloudferro.com/cloudferro-launch-programme/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudferro-launch"
     },
     {
@@ -2664,7 +2652,7 @@
       "eligibility": "Anyone with a Google account",
       "code": null,
       "source_url": "https://research.google.com/colaboratory/faq.html",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/google-colab-free"
     },
     {
@@ -2676,7 +2664,7 @@
       "eligibility": "Anyone; phone number required to prevent abuse; no credit card",
       "code": null,
       "source_url": "https://lightning.ai/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/lightning-ai-free-tier"
     },
     {
@@ -2688,7 +2676,7 @@
       "eligibility": "Individuals building personal projects and prototypes",
       "code": null,
       "source_url": "https://render.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/render-hobby-free"
     },
     {
@@ -2700,7 +2688,7 @@
       "eligibility": "Raised VC from Modal partner network or >$1m from any fund",
       "code": null,
       "source_url": "https://modal.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/modal-startups"
     },
     {
@@ -2712,7 +2700,7 @@
       "eligibility": "New customers who have not signed up for a free trial. A valid payment method is required.",
       "code": null,
       "source_url": "https://www.akamai.com/lp/free-credit-100",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/akamai-100-credit"
     },
     {
@@ -2724,7 +2712,7 @@
       "eligibility": "Small-to-midsize businesses; availability is limited and each application is reviewed",
       "code": null,
       "source_url": "https://www.oracle.com/artificial-intelligence/smb-bundle/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/oracle-ai-smb-bundle"
     },
     {
@@ -2736,7 +2724,7 @@
       "eligibility": "New OVHcloud Public Cloud customers; one voucher per first Public Cloud project; payment method required",
       "code": null,
       "source_url": "https://www.ovhcloud.com/en/public-cloud/free-trial/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ovhcloud-public-cloud-free-trial"
     },
     {
@@ -2748,7 +2736,7 @@
       "eligibility": "New Oracle Cloud accounts in select countries",
       "code": null,
       "source_url": "https://www.oracle.com/cloud/free/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/oracle-free-tier"
     },
     {
@@ -2760,7 +2748,7 @@
       "eligibility": "Bootstrapped: self-funded companies registered as a business with an EIN or local equivalent (up to $1,000). Venture-backed: pre-seed, seed or Series A from a VC firm or a qualifying accelerator (up to $25,000). Top-tier VC or accelerator: backed by a qualifying top-tier VC or enrolled in a qualifying accelerator (up to $100,000).",
       "code": null,
       "source_url": "https://fly.io/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/flyio-startups"
     },
     {
@@ -2772,7 +2760,7 @@
       "eligibility": "Graduate students, labs, researchers",
       "code": null,
       "source_url": "https://modal.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/modal-academic-grants"
     },
     {
@@ -2784,7 +2772,7 @@
       "eligibility": "Startups (Microsoft for Startups)",
       "code": null,
       "source_url": "https://www.microsoft.com/en-us/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ms-for-startups"
     },
     {
@@ -2796,7 +2784,7 @@
       "eligibility": "New AWS customers (Free plan)",
       "code": null,
       "source_url": "https://aws.amazon.com/free/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/aws-free-tier-credits"
     },
     {
@@ -2808,7 +2796,7 @@
       "eligibility": "Pre-Series B, founded in last 10 years, AWS account on Paid Tier plan",
       "code": null,
       "source_url": "https://aws.amazon.com/startups/credits/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/aws-activate-credits"
     },
     {
@@ -2820,7 +2808,7 @@
       "eligibility": "Eligible startups",
       "code": null,
       "source_url": "https://www.baseten.co/talk-to-us/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/baseten-startups"
     },
     {
@@ -2832,7 +2820,7 @@
       "eligibility": "Startups founded within the last 24 months, registered in the EU, EEA, UK, UA or CH, with a valid VAT ID. Tier 1 needs an UpCloud ecosystem VC/incubator/accelerator and more than €10M raised",
       "code": null,
       "source_url": "https://upcloud.com/global/upcloud-startup-program/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/upcloud-startup-program"
     },
     {
@@ -2844,7 +2832,7 @@
       "eligibility": "Early-stage startups",
       "code": null,
       "source_url": "https://www.koyeb.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/koyeb-startups"
     },
     {
@@ -2856,7 +2844,7 @@
       "eligibility": "AI startups using Gemini; Pre-Seed/Seed within 5 yrs or Series A within 12 months; founded within 5 years; not >$5,000 GCP credits before",
       "code": null,
       "source_url": "https://cloud.google.com/startup/ai",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/gcp-startup-ai-tier"
     },
     {
@@ -2868,7 +2856,7 @@
       "eligibility": "Startups; tiers by stage (see page)",
       "code": null,
       "source_url": "https://cloud.google.com/startup",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/gcp-startup-program"
     },
     {
@@ -2880,7 +2868,7 @@
       "eligibility": "Early-stage companies; Tier 3 needs no minimum funding",
       "code": null,
       "source_url": "https://www.cloudflare.com/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudflare-startups"
     },
     {
@@ -2892,7 +2880,7 @@
       "eligibility": "AI-native startup teams accepted into SCALE Cohort 03 (Spring 2027, Mar-May); equity-free; application review",
       "code": null,
       "source_url": "https://www.gmicloud.ai/en/company/scale",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/gmi-cloud-scale-program"
     },
     {
@@ -2904,7 +2892,7 @@
       "eligibility": "Self-funded startups",
       "code": null,
       "source_url": "https://aws.amazon.com/startups/credits/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/aws-activate-founders"
     },
     {
@@ -2916,7 +2904,7 @@
       "eligibility": "Qualifying researchers",
       "code": null,
       "source_url": "https://lambda.ai/research",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/lambda-research-grant"
     },
     {
@@ -2924,11 +2912,11 @@
       "vendor": "Oumi",
       "category": "cloud/GPU",
       "offer_type": "signup credit",
-      "credit_value": "Up to $50 in credits for 3 months ($50 with a corporate email, $25 with a personal email)",
-      "eligibility": "Anyone; amount depends on signup email type",
+      "credit_value": "Up to $50 in credits for 3 months",
+      "eligibility": "Free plan users",
       "code": null,
       "source_url": "https://oumi.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/oumi-free"
     },
     {
@@ -2940,7 +2928,7 @@
       "eligibility": "Companies that have raised $5M or more from an approved Nebius venture partner (both conditions apply)",
       "code": null,
       "source_url": "https://nebius.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/nebius-startups"
     },
     {
@@ -2952,7 +2940,7 @@
       "eligibility": "Startups from pre-seed to Series A (tiered)",
       "code": null,
       "source_url": "https://www.scaleway.com/en/startup-program/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/scaleway-startup-program"
     },
     {
@@ -2964,7 +2952,7 @@
       "eligibility": "Startups / scaleups",
       "code": null,
       "source_url": "https://startup.ovhcloud.com/en/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ovhcloud-startup-program"
     },
     {
@@ -2976,7 +2964,7 @@
       "eligibility": "New AceCloud users; no credit card required",
       "code": null,
       "source_url": "https://acecloud.ai/faqs/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/acecloud-signup-credits"
     },
     {
@@ -2988,7 +2976,7 @@
       "eligibility": "New ClickHouse Cloud organizations",
       "code": null,
       "source_url": "https://clickhouse.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/clickhouse-cloud-trial"
     },
     {
@@ -3000,7 +2988,7 @@
       "eligibility": "New CockroachDB Cloud organizations; no credit card needed for the Standard tier",
       "code": null,
       "source_url": "https://www.cockroachlabs.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cockroachdb-cloud-trial"
     },
     {
@@ -3012,7 +3000,7 @@
       "eligibility": "Early-stage companies funded from seed to Series A, building on SurrealDB (application)",
       "code": null,
       "source_url": "https://surrealdb.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/surrealdb-startups"
     },
     {
@@ -3024,7 +3012,7 @@
       "eligibility": "GitHub Student Pack members",
       "code": null,
       "source_url": "https://education.github.com/pack",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/github-pack-mongodb"
     },
     {
@@ -3036,7 +3024,7 @@
       "eligibility": "New SingleStore Helios cloud users; no credit card needed to sign up",
       "code": null,
       "source_url": "https://www.singlestore.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/singlestore-free-credits"
     },
     {
@@ -3048,7 +3036,7 @@
       "eligibility": "Workers Free accounts.",
       "code": null,
       "source_url": "https://developers.cloudflare.com/kv/platform/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudflare-kv-free"
     },
     {
@@ -3060,7 +3048,7 @@
       "eligibility": "New Snowflake accounts",
       "code": null,
       "source_url": "https://signup.snowflake.com/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/snowflake-trial"
     },
     {
@@ -3072,7 +3060,7 @@
       "eligibility": "Cloudflare Workers Free accounts.",
       "code": null,
       "source_url": "https://developers.cloudflare.com/d1/platform/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudflare-d1-free"
     },
     {
@@ -3084,7 +3072,7 @@
       "eligibility": "Open-source projects on a public git provider with activity in the last 30 days and at least 25 GitHub stars (application)",
       "code": null,
       "source_url": "https://www.tinybird.co/open-source-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tinybird-oss-program"
     },
     {
@@ -3096,7 +3084,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://neo4j.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/neo4j-auradb-free"
     },
     {
@@ -3108,7 +3096,7 @@
       "eligibility": "Anyone (forum support)",
       "code": null,
       "source_url": "https://www.couchbase.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/couchbase-capella-free"
     },
     {
@@ -3120,7 +3108,7 @@
       "eligibility": "Pre-seed, seed or Series A startups that raised venture funding in the last 12 months and were founded in the last 5 years, or bootstrapped startups with at least 5k MRR for the last 6 months; two full-time team members and an active website.",
       "code": null,
       "source_url": "https://www.prisma.io/programs/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/prisma-startups"
     },
     {
@@ -3132,7 +3120,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://turso.tech/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/turso-free"
     },
     {
@@ -3144,7 +3132,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://neon.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/neon-free"
     },
     {
@@ -3156,7 +3144,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://redis.io/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/redis-cloud-free"
     },
     {
@@ -3168,7 +3156,7 @@
       "eligibility": "Anyone; a database can also be created without signing up",
       "code": null,
       "source_url": "https://upstash.com/pricing/redis",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/upstash-redis-free"
     },
     {
@@ -3180,7 +3168,7 @@
       "eligibility": "Anyone (prototyping or side projects)",
       "code": null,
       "source_url": "https://www.thenile.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/nile-free"
     },
     {
@@ -3192,7 +3180,7 @@
       "eligibility": "Anyone (personal projects and prototypes; 1-6 developers)",
       "code": null,
       "source_url": "https://www.convex.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/convex-free"
     },
     {
@@ -3204,7 +3192,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.tinybird.co/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tinybird-free"
     },
     {
@@ -3216,7 +3204,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://supabase.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/supabase-free"
     },
     {
@@ -3228,7 +3216,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.aiven.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/aiven-free"
     },
     {
@@ -3240,7 +3228,7 @@
       "eligibility": "Every account; no card to start",
       "code": null,
       "source_url": "https://www.tigrisdata.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tigris-free"
     },
     {
@@ -3252,7 +3240,7 @@
       "eligibility": "Solo practitioners",
       "code": null,
       "source_url": "https://motherduck.com/product/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/motherduck-lite"
     },
     {
@@ -3264,7 +3252,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.mongodb.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mongodb-atlas-free"
     },
     {
@@ -3276,7 +3264,7 @@
       "eligibility": "Any Cloudflare account (Standard storage only)",
       "code": null,
       "source_url": "https://developers.cloudflare.com/r2/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudflare-r2-free"
     },
     {
@@ -3288,7 +3276,7 @@
       "eligibility": "Anyone with a Google account",
       "code": null,
       "source_url": "https://firebase.google.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/firebase-spark-free"
     },
     {
@@ -3300,7 +3288,7 @@
       "eligibility": "Anyone; limit of 1 project",
       "code": null,
       "source_url": "https://nhost.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/nhost-free"
     },
     {
@@ -3312,7 +3300,7 @@
       "eligibility": "AI startups at the pre-seed to Series B stage (agents, agentic SaaS, RAG, coding agents, AI infrastructure); qualification decided by PingCAP",
       "code": null,
       "source_url": "https://www.pingcap.com/tidb-ai-startup-program/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tidb-ai-startup-program"
     },
     {
@@ -3324,7 +3312,7 @@
       "eligibility": "Bootstrapped through VC-backed startups",
       "code": null,
       "source_url": "https://www.mongodb.com/solutions/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mongodb-for-startups"
     },
     {
@@ -3336,7 +3324,7 @@
       "eligibility": "Self-funded (<$1M) or VC-backed (≥$1M / recognized accelerator)",
       "code": null,
       "source_url": "https://neon.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/neon-startups"
     },
     {
@@ -3348,7 +3336,7 @@
       "eligibility": "Startups at Series B or earlier building a single product for many customers (dev shops, consultants and agencies aren't eligible), with a live website and a company LinkedIn profile associated with the applicant. New and existing AuraDB users can apply.",
       "code": null,
       "source_url": "https://neo4j.com/startup-program/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/neo4j-startup-program"
     },
     {
@@ -3360,7 +3348,7 @@
       "eligibility": "Agent and app-generation platforms that provision databases for their users (application)",
       "code": null,
       "source_url": "https://neon.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/neon-agent-plan"
     },
     {
@@ -3372,7 +3360,7 @@
       "eligibility": "New Databricks trial accounts",
       "code": null,
       "source_url": "https://www.databricks.com/try-databricks",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/databricks-trial"
     },
     {
@@ -3384,7 +3372,7 @@
       "eligibility": "Pre-seed to Series A companies that have raised less than $3 million, with a live website or MVP; must be on at least the Convex Starter plan with a card on file",
       "code": null,
       "source_url": "https://www.convex.dev/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/convex-startups"
     },
     {
@@ -3396,7 +3384,7 @@
       "eligibility": "Early-stage startups accepted into Confluent for Startups.",
       "code": null,
       "source_url": "https://www.confluent.io/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/confluent-startups"
     },
     {
@@ -3408,7 +3396,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://kilo.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/kilo-code-free"
     },
     {
@@ -3420,7 +3408,7 @@
       "eligibility": "Startups backed by one of Unkey's partners (pricing page: raised less than $5M); startups that raised more than $5M qualify for 50% off their bill for 12 months",
       "code": null,
       "source_url": "https://www.unkey.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/unkey-startups"
     },
     {
@@ -3432,7 +3420,7 @@
       "eligibility": "Indie game developers who apply and describe the game they are building. Larger awards (up to $65K) need one of: 10,000 Steam wishlists or Discord members, 100,000 downloads, or $100,000 in game revenue.",
       "code": null,
       "source_url": "https://devin.ai/gaming-credits",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/devin-indie-game-credits"
     },
     {
@@ -3444,7 +3432,7 @@
       "eligibility": "New Embedding Studio workspaces",
       "code": null,
       "source_url": "https://studio.embedding.in/docs/credits",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/embedding-studio-free-credit"
     },
     {
@@ -3456,7 +3444,7 @@
       "eligibility": "Startups less than 7 years old with less than $15M in total funding raised; new Algolia customers only (not a previous or existing paid subscriber)",
       "code": null,
       "source_url": "https://www.algolia.com/industries/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/algolia-startups"
     },
     {
@@ -3468,7 +3456,7 @@
       "eligibility": "Current students at degree-granting universities in the United States or Canada, residing there when claiming; verified through SheerID; one offer per student. Requires a ChatGPT Free, Go, Plus or Pro account.",
       "code": null,
       "source_url": "https://developers.openai.com/community/students",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/codex-for-students"
     },
     {
@@ -3480,7 +3468,7 @@
       "eligibility": "GitHub Student Pack members",
       "code": null,
       "source_url": "https://education.github.com/pack",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/github-pack-heroku"
     },
     {
@@ -3492,7 +3480,7 @@
       "eligibility": "Early-stage startups; applications are reviewed on a rolling basis.",
       "code": null,
       "source_url": "https://devin.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/devin-startups"
     },
     {
@@ -3504,7 +3492,7 @@
       "eligibility": "Anyone who signs up with GitHub (or connects GitHub to an email account); one CCode account per GitHub account",
       "code": null,
       "source_url": "https://ccode.si",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ccode-free"
     },
     {
@@ -3516,7 +3504,7 @@
       "eligibility": "Fewer than 20 employees, raised less than $5M in total funding, not a currently paying Sanity customer, and a portfolio company of a listed partner (e.g. Sequoia, Accel, Y Combinator, Antler, TinySeed).",
       "code": null,
       "source_url": "https://www.sanity.io/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sanity-startups"
     },
     {
@@ -3528,7 +3516,7 @@
       "eligibility": "Students who verify their status at an active (listed) school",
       "code": null,
       "source_url": "https://v0.app/students",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/v0-for-students"
     },
     {
@@ -3540,7 +3528,7 @@
       "eligibility": "Students 18 or older at a participating (listed) university; status verified through SheerID with a university email (the Kiro account itself doesn't need to use it).",
       "code": null,
       "source_url": "https://kiro.dev/students/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/kiro-for-students"
     },
     {
@@ -3552,7 +3540,7 @@
       "eligibility": "New individual or team workspaces, including private repositories.",
       "code": null,
       "source_url": "https://heydeer.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/heydeer-free"
     },
     {
@@ -3564,7 +3552,7 @@
       "eligibility": "New Greptile accounts (Pro and Core plans both start with the free credits)",
       "code": null,
       "source_url": "https://www.greptile.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/greptile-starter-free"
     },
     {
@@ -3576,7 +3564,7 @@
       "eligibility": "Eligible startups",
       "code": null,
       "source_url": "https://retool.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/retool-startups"
     },
     {
@@ -3588,7 +3576,7 @@
       "eligibility": "Any GitHub personal account (organization and enterprise plans get no free quota)",
       "code": null,
       "source_url": "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/github-codespaces-free"
     },
     {
@@ -3600,7 +3588,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://zed.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zed-pro-trial"
     },
     {
@@ -3612,7 +3600,7 @@
       "eligibility": "Anyone (no credit card required to try)",
       "code": null,
       "source_url": "https://www.blacksmith.sh/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/blacksmith-free"
     },
     {
@@ -3624,7 +3612,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://rork.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/rork-free"
     },
     {
@@ -3636,7 +3624,7 @@
       "eligibility": "Privately owned companies established within the last five years with a website or other online presence",
       "code": null,
       "source_url": "https://www.jetbrains.com/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/jetbrains-startups"
     },
     {
@@ -3648,7 +3636,7 @@
       "eligibility": "Students (and teachers) who verify with a school email and confirm they're enrolled.",
       "code": null,
       "source_url": "https://lovable.dev/students",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/lovable-students"
     },
     {
@@ -3660,7 +3648,7 @@
       "eligibility": "Startups founded in the past 2 years that have raised under $2M. Current Y Combinator batch gets 12 months free; YC alumni get 50% off for 12 months.",
       "code": null,
       "source_url": "https://www.mintlify.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mintlify-startups"
     },
     {
@@ -3672,7 +3660,7 @@
       "eligibility": "Companies that haven't raised a Series A, made less than $2M in revenue in the past 12 months, and have 20 or fewer employees",
       "code": null,
       "source_url": "https://www.greptile.com/pricing/startup-discount",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/greptile-startups"
     },
     {
@@ -3684,7 +3672,7 @@
       "eligibility": "Eligible researchers; join the waitlist (the first 10,000 scientists already received access in the initial cohort)",
       "code": null,
       "source_url": "https://antigravity.google/use-cases/science/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/antigravity-for-science"
     },
     {
@@ -3696,7 +3684,7 @@
       "eligibility": "Anyone signed in with an AWS Builder ID (IDE) or an IAM user",
       "code": null,
       "source_url": "https://aws.amazon.com/q/developer/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/amazon-q-developer-free"
     },
     {
@@ -3708,7 +3696,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://workos.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/workos-authkit-free"
     },
     {
@@ -3720,7 +3708,7 @@
       "eligibility": "Teams of up to 10 contributing developers (10 private repos, up to 250K lines, plus all public repos)",
       "code": null,
       "source_url": "https://www.codeant.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/codeant-free"
     },
     {
@@ -3732,7 +3720,7 @@
       "eligibility": "Anyone with a public repository; no application",
       "code": null,
       "source_url": "https://www.coderabbit.ai/oss",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/coderabbit-oss-free"
     },
     {
@@ -3744,7 +3732,7 @@
       "eligibility": "Anyone with a ChatGPT Free account (desktop app, subject to rollout)",
       "code": null,
       "source_url": "https://learn.chatgpt.com/docs/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/codex-chatgpt-free"
     },
     {
@@ -3756,7 +3744,7 @@
       "eligibility": "Anyone (Community is the default plan)",
       "code": null,
       "source_url": "https://platform.lakera.ai/pricing",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/lakera-guard-community-free"
     },
     {
@@ -3768,7 +3756,7 @@
       "eligibility": "Any GitHub user",
       "code": null,
       "source_url": "https://github.com/features/copilot/plans",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/github-copilot-free"
     },
     {
@@ -3780,7 +3768,7 @@
       "eligibility": "Verified teachers / popular OSS maintainers",
       "code": null,
       "source_url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/copilot-pro-teachers-oss"
     },
     {
@@ -3792,7 +3780,7 @@
       "eligibility": "Personal use and smaller projects",
       "code": null,
       "source_url": "https://deno.com/deploy/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/deno-deploy-free"
     },
     {
@@ -3804,7 +3792,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.doppler.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/doppler-free"
     },
     {
@@ -3816,7 +3804,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://hookdeck.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/hookdeck-free"
     },
     {
@@ -3828,7 +3816,7 @@
       "eligibility": "Anyone; 1 free member",
       "code": null,
       "source_url": "https://www.netlify.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/netlify-free"
     },
     {
@@ -3840,7 +3828,7 @@
       "eligibility": "Individual developers and small teams",
       "code": null,
       "source_url": "https://snyk.io/plans/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/snyk-free"
     },
     {
@@ -3852,7 +3840,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.unkey.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/unkey-free"
     },
     {
@@ -3864,7 +3852,7 @@
       "eligibility": "Anyone (hobbyists, tinkerers and solo builders)",
       "code": null,
       "source_url": "https://www.descope.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/descope-free"
     },
     {
@@ -3876,7 +3864,7 @@
       "eligibility": "Qualified open source projects (apply to the Qodo for Open Source program)",
       "code": null,
       "source_url": "https://www.qodo.ai/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/qodo-open-source-free"
     },
     {
@@ -3888,7 +3876,7 @@
       "eligibility": "Verified students",
       "code": null,
       "source_url": "https://www.jetbrains.com/academy/student-pack/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/jetbrains-student-pack"
     },
     {
@@ -3900,7 +3888,7 @@
       "eligibility": "Students 18+ currently enrolled at an accredited university (worldwide); GitHub sign-in; verified via JetBrains' university-domain list",
       "code": null,
       "source_url": "https://zed.dev/education",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zed-for-students"
     },
     {
@@ -3912,7 +3900,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://postmarkapp.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/postmark-free"
     },
     {
@@ -3924,7 +3912,7 @@
       "eligibility": "Public, OSI-licensed repositories",
       "code": null,
       "source_url": "https://www.sonarsource.com/plans-and-pricing/sonarcloud/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sonarqube-oss-free"
     },
     {
@@ -3936,7 +3924,7 @@
       "eligibility": "Individuals and teams starting out",
       "code": null,
       "source_url": "https://infisical.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/infisical-free"
     },
     {
@@ -3948,7 +3936,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.mailgun.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mailgun-free"
     },
     {
@@ -3960,7 +3948,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.val.town/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/val-town-free"
     },
     {
@@ -3972,7 +3960,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://windsurf.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/windsurf-free"
     },
     {
@@ -3984,7 +3972,7 @@
       "eligibility": "Individuals and organizations with 10 or fewer employees (for bring-your-own AI inference)",
       "code": null,
       "source_url": "https://www.warp.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/warp-free"
     },
     {
@@ -3996,7 +3984,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://ably.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ably-free"
     },
     {
@@ -4008,7 +3996,7 @@
       "eligibility": "Anyone; 1 team member on the Free plan",
       "code": null,
       "source_url": "https://ngrok.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ngrok-free"
     },
     {
@@ -4020,7 +4008,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://emergent.sh/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/emergent-free"
     },
     {
@@ -4032,7 +4020,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://codegpt.co/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/codegpt-free"
     },
     {
@@ -4044,7 +4032,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://novu.co/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/novu-free"
     },
     {
@@ -4056,7 +4044,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://kinde.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/kinde-free"
     },
     {
@@ -4068,7 +4056,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://www.algolia.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/algolia-free"
     },
     {
@@ -4080,7 +4068,7 @@
       "eligibility": "Anyone with a Google account",
       "code": null,
       "source_url": "https://jules.google/docs/usage-limits/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/jules-free"
     },
     {
@@ -4092,7 +4080,7 @@
       "eligibility": "Anyone; no credit card",
       "code": null,
       "source_url": "https://bolt.new/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/bolt-free"
     },
     {
@@ -4104,7 +4092,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://base44.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/base44-free"
     },
     {
@@ -4116,7 +4104,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://resend.com/docs/knowledge-base/account-quotas-and-limits",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/resend-free"
     },
     {
@@ -4128,7 +4116,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://circleci.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/circleci-free"
     },
     {
@@ -4140,7 +4128,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://lovable.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/lovable-free"
     },
     {
@@ -4152,7 +4140,7 @@
       "eligibility": "Anyone with a Vercel account",
       "code": null,
       "source_url": "https://v0.app/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/v0-free"
     },
     {
@@ -4164,7 +4152,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://devin.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/devin-free"
     },
     {
@@ -4176,7 +4164,7 @@
       "eligibility": "New users signing in to the Qoder client for the first time (latest version; not on virtual machines)",
       "code": null,
       "source_url": "https://docs.qoder.com/account/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/qoder-free-trial"
     },
     {
@@ -4188,7 +4176,7 @@
       "eligibility": "Anyone, once Brevo approves the account for sending",
       "code": null,
       "source_url": "https://www.brevo.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/brevo-free"
     },
     {
@@ -4200,7 +4188,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://knock.app/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/knock-free"
     },
     {
@@ -4212,7 +4200,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.deepnote.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/deepnote-free"
     },
     {
@@ -4224,7 +4212,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://logto.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/logto-free"
     },
     {
@@ -4236,7 +4224,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.svix.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/svix-free"
     },
     {
@@ -4248,7 +4236,7 @@
       "eligibility": "Developers; no card, no expiry",
       "code": null,
       "source_url": "https://www.sonarsource.com/plans-and-pricing/sonarcloud/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sonarqube-free"
     },
     {
@@ -4260,7 +4248,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://stytch.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/stytch-free"
     },
     {
@@ -4272,7 +4260,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://loops.so/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/loops-free"
     },
     {
@@ -4284,7 +4272,7 @@
       "eligibility": "New GitLab customers. Seed stage: pre-seed or seed with up to $5M in external funding (free Ultimate year one, 50% off year two). Early stage: Series A or B with up to $20M (50% off year one, 25% off year two). Up to 20 users.",
       "code": null,
       "source_url": "https://about.gitlab.com/solutions/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/gitlab-startups"
     },
     {
@@ -4296,7 +4284,7 @@
       "eligibility": "Developers and open source maintainers building with Grok; application required",
       "code": null,
       "source_url": "https://grok.com/builders",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/grok-for-builders"
     },
     {
@@ -4308,7 +4296,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://vercel.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/vercel-hobby-free"
     },
     {
@@ -4320,7 +4308,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://clerk.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/clerk-free"
     },
     {
@@ -4328,11 +4316,11 @@
       "vendor": "JetBrains",
       "category": "dev tools",
       "offer_type": "free tier",
-      "credit_value": "Junie Lite: free baseline model tier for the Junie coding agent (no published quota; available until 31 December 2026)",
+      "credit_value": "Junie Lite: free baseline model tier for the Junie coding agent (no published quota; no end date)",
       "eligibility": "Anyone with a JetBrains account (free accounts and AI Pro / AI Ultimate holders) using JetBrains Air or Junie CLI; not Junie API-key auth, Central CLI, AI Seats or AI Assistant",
       "code": null,
       "source_url": "https://junie.jetbrains.com/docs/junie-lite.html",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:42:27-05:00",
       "page_url": "https://perq.sh/offers/jetbrains-junie-lite-free"
     },
     {
@@ -4344,7 +4332,7 @@
       "eligibility": "Anyone (new users)",
       "code": null,
       "source_url": "https://kiro.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/kiro-free"
     },
     {
@@ -4356,7 +4344,7 @@
       "eligibility": "Students and teachers",
       "code": null,
       "source_url": "https://ampcode.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/amp-education-discount"
     },
     {
@@ -4368,7 +4356,7 @@
       "eligibility": "Open-source projects (application); tier depends on project size: Premier, Growth or Seed",
       "code": null,
       "source_url": "https://kilo.ai/oss",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/kilo-code-oss-sponsorship"
     },
     {
@@ -4380,7 +4368,7 @@
       "eligibility": "Eligible startups",
       "code": null,
       "source_url": "https://auth0.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/auth0-startups"
     },
     {
@@ -4392,7 +4380,7 @@
       "eligibility": "Open-source projects (GitHub or GitLab)",
       "code": null,
       "source_url": "https://www.sourcery.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sourcery-open-source-free"
     },
     {
@@ -4404,7 +4392,7 @@
       "eligibility": "Institutionally funded AI-native startups founded after 2020, headquartered in the US or Canada, new to Postman as a paying customer; one grant per company",
       "code": null,
       "source_url": "https://www.postman.com/postman-for-ai-native-startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/postman-ai-native-startups"
     },
     {
@@ -4416,7 +4404,7 @@
       "eligibility": "Early-stage startups (application, Hello World Startup Plan)",
       "code": null,
       "source_url": "https://www.descope.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/descope-startups"
     },
     {
@@ -4428,7 +4416,7 @@
       "eligibility": "Core maintainers of public open-source projects (or projects important to the ecosystem); needs a ChatGPT account and a public GitHub profile and repository. Selection is at OpenAI's discretion, reviewed on a rolling basis.",
       "code": null,
       "source_url": "https://developers.openai.com/community/codex-for-oss",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/codex-for-open-source"
     },
     {
@@ -4440,7 +4428,7 @@
       "eligibility": "Anyone; individual plan, no credit card",
       "code": null,
       "source_url": "https://www.perchai.app/docs/plans/starter",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/perch-ai-starter-free"
     },
     {
@@ -4452,7 +4440,7 @@
       "eligibility": "Up to 1 year after launch, up to $5M venture funding",
       "code": null,
       "source_url": "https://clerk.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/clerk-startups"
     },
     {
@@ -4464,7 +4452,7 @@
       "eligibility": "Companies founded less than 5 years ago with less than $50 million in funding; best for startups with over 25K MAU",
       "code": null,
       "source_url": "https://www.statsig.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/statsig-startups"
     },
     {
@@ -4476,7 +4464,7 @@
       "eligibility": "Verified students 13+ (Azure offer 18+)",
       "code": null,
       "source_url": "https://education.github.com/pack",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/github-student-pack"
     },
     {
@@ -4488,7 +4476,7 @@
       "eligibility": "Maintainers or core contributors of at least one active, well-established open-source project; the amount depends on the degree of your open-source contributions",
       "code": null,
       "source_url": "https://ona.com/open-source",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ona-open-source"
     },
     {
@@ -4500,7 +4488,7 @@
       "eligibility": "Eligible startups",
       "code": null,
       "source_url": "https://vercel.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/vercel-startups"
     },
     {
@@ -4512,7 +4500,7 @@
       "eligibility": "Early-stage to Series A startups with a business email on the startup's domain, in most countries where AWS billing is available (excludes, among others, Argentina, Brazil, France, Germany, Italy, Mexico, Poland, Spain); startups with active AWS Activate credits are not eligible; limited time; application",
       "code": null,
       "source_url": "https://kiro.dev/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/kiro-startup-credits"
     },
     {
@@ -4524,7 +4512,7 @@
       "eligibility": "Anyone with a Google account on the free plan or Google AI Plus (not Google AI Pro or Ultra)",
       "code": null,
       "source_url": "https://antigravity.google/docs/plans",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/antigravity-free-plan"
     },
     {
@@ -4536,7 +4524,7 @@
       "eligibility": "Students in the US, 18+, with a verified .edu billing email address",
       "code": null,
       "source_url": "https://www.cloudflare.com/students/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudflare-for-students"
     },
     {
@@ -4548,7 +4536,7 @@
       "eligibility": "Teams based in Europe & Asia with a proven track record (real users, meaningful traction, or revenue) or institutional VC backing. One application per company every 3 months.",
       "code": null,
       "source_url": "https://fal.ai/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/fal-startup-program"
     },
     {
@@ -4560,7 +4548,7 @@
       "eligibility": "New users; no subscription or credit card required",
       "code": null,
       "source_url": "https://vmodel.ai/docs/api/pricing.html",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/vmodel-free-credits"
     },
     {
@@ -4572,7 +4560,7 @@
       "eligibility": "New Chunkify accounts (Pay as you go); no card required",
       "code": null,
       "source_url": "https://chunkify.dev/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/chunkify-welcome-credit"
     },
     {
@@ -4584,7 +4572,7 @@
       "eligibility": "New users who sign up with a business email",
       "code": null,
       "source_url": "https://runware.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/runware-free-credits"
     },
     {
@@ -4596,7 +4584,7 @@
       "eligibility": "New accounts that verify a card through Stripe (not charged)",
       "code": null,
       "source_url": "https://deapi.ai/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/deapi-free-credits"
     },
     {
@@ -4608,7 +4596,7 @@
       "eligibility": "Free personal workspace, one seat.",
       "code": null,
       "source_url": "https://moondream.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/moondream-cloud-free"
     },
     {
@@ -4620,7 +4608,7 @@
       "eligibility": "Startups that are not existing Mux customers and haven't received Mux credits before.",
       "code": null,
       "source_url": "https://www.mux.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mux-startups"
     },
     {
@@ -4632,7 +4620,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://runway.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/runway-free"
     },
     {
@@ -4644,7 +4632,7 @@
       "eligibility": "New Taste Engine accounts",
       "code": null,
       "source_url": "https://tastelabs.com/llms.txt",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tastelabs-credits"
     },
     {
@@ -4656,7 +4644,7 @@
       "eligibility": "New accounts with verified email",
       "code": null,
       "source_url": "https://unklip.app/api/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/unklip-credits"
     },
     {
@@ -4668,7 +4656,7 @@
       "eligibility": "New platform accounts",
       "code": null,
       "source_url": "https://platform.stability.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/stability-25-credits"
     },
     {
@@ -4680,7 +4668,7 @@
       "eligibility": "Anyone (individual Basic plan)",
       "code": null,
       "source_url": "https://www.synthesia.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/synthesia-free"
     },
     {
@@ -4692,7 +4680,7 @@
       "eligibility": "Anyone (developer API Basic plan)",
       "code": null,
       "source_url": "https://www.tavus.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/tavus-developer-free"
     },
     {
@@ -4704,7 +4692,7 @@
       "eligibility": "Individuals and startups",
       "code": null,
       "source_url": "https://roboflow.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/roboflow-free"
     },
     {
@@ -4716,7 +4704,7 @@
       "eligibility": "Anyone with an OpusClip account",
       "code": null,
       "source_url": "https://www.opus.pro/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/opusclip-free"
     },
     {
@@ -4728,7 +4716,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://cloudinary.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudinary-free"
     },
     {
@@ -4739,8 +4727,8 @@
       "credit_value": "Free plan: $0/month, 200 monthly credits (about 13 3D models)",
       "eligibility": "Anyone",
       "code": null,
-      "source_url": "https://www.tripo3d.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "source_url": "https://www.tripo3d.ai/product-doc/studio/getting-started/pricing-credits",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/tripo-free"
     },
     {
@@ -4752,7 +4740,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://www.krea.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/krea-free"
     },
     {
@@ -4764,7 +4752,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://www.mux.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mux-free"
     },
     {
@@ -4776,7 +4764,7 @@
       "eligibility": "Researchers and students (apply)",
       "code": null,
       "source_url": "https://roboflow.com/research",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/roboflow-research-credits"
     },
     {
@@ -4788,7 +4776,7 @@
       "eligibility": "Anyone currently enrolled in higher education (undergraduate, master's or PhD) anywhere; the Wiro account must use a school-issued email",
       "code": null,
       "source_url": "https://wiro.ai/student",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/wiro-students"
     },
     {
@@ -4800,7 +4788,7 @@
       "eligibility": "Registered startups with a live product. Wiro reviews stage, funding and monthly AI spend.",
       "code": null,
       "source_url": "https://wiro.ai/startups",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/wiro-startups"
     },
     {
@@ -4812,7 +4800,7 @@
       "eligibility": "Early-stage startups backed by LangChain premier VC partners",
       "code": null,
       "source_url": "https://www.langchain.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/langsmith-startups"
     },
     {
@@ -4824,7 +4812,7 @@
       "eligibility": "Anyone; the Personal plan is free with no credit card",
       "code": null,
       "source_url": "https://pydantic.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/pydantic-logfire-free"
     },
     {
@@ -4836,7 +4824,7 @@
       "eligibility": "Early-stage teams",
       "code": null,
       "source_url": "https://posthog.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/posthog-startups"
     },
     {
@@ -4848,7 +4836,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.helicone.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/helicone-hobby"
     },
     {
@@ -4860,7 +4848,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://newrelic.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/new-relic-free-tier"
     },
     {
@@ -4872,7 +4860,7 @@
       "eligibility": "Anyone on the cloud free tier",
       "code": null,
       "source_url": "https://www.agentrail.co/pricing",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/agentrail-free"
     },
     {
@@ -4884,7 +4872,7 @@
       "eligibility": "New PagerDuty customers at Seed, Series A, or Series B funding stage",
       "code": null,
       "source_url": "https://www.pagerduty.com/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/pagerduty-startups"
     },
     {
@@ -4896,7 +4884,7 @@
       "eligibility": "Early-stage companies",
       "code": null,
       "source_url": "https://www.datadoghq.com/partner/datadog-for-startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/datadog-startups"
     },
     {
@@ -4908,7 +4896,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://arize.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/arize-ax-free"
     },
     {
@@ -4920,7 +4908,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://grafana.com/pricing/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-30",
       "page_url": "https://perq.sh/offers/grafana-cloud-free"
     },
     {
@@ -4932,7 +4920,7 @@
       "eligibility": "Teams up to 3 (individuals, researchers, academia, small teams)",
       "code": null,
       "source_url": "https://clear.ml/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/clearml-community-free"
     },
     {
@@ -4944,7 +4932,7 @@
       "eligibility": "Solo users",
       "code": null,
       "source_url": "https://www.langchain.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/langsmith-developer-free"
     },
     {
@@ -4956,7 +4944,7 @@
       "eligibility": "Solo developers (limited to one user)",
       "code": null,
       "source_url": "https://sentry.io/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sentry-developer-free"
     },
     {
@@ -4968,7 +4956,7 @@
       "eligibility": "Anyone; no credit card required",
       "code": null,
       "source_url": "https://www.honeyhive.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/honeyhive-free"
     },
     {
@@ -4980,7 +4968,7 @@
       "eligibility": "Students with the GitHub Student Developer Pack (the page also mentions teachers and university researchers)",
       "code": null,
       "source_url": "https://sentry.io/for/education/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/sentry-for-education"
     },
     {
@@ -4992,7 +4980,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.confident-ai.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/confident-ai-free"
     },
     {
@@ -5004,7 +4992,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.comet.com/site/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/opik-free"
     },
     {
@@ -5016,7 +5004,7 @@
       "eligibility": "Early AI startups building with LLMs or AI agents, with a live product or a working prototype (solo founders and small teams can apply; no credit card needed)",
       "code": null,
       "source_url": "https://futureagi.com/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/futureagi-startups"
     },
     {
@@ -5028,7 +5016,7 @@
       "eligibility": "Eligible startups",
       "code": null,
       "source_url": "https://mixpanel.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mixpanel-startups"
     },
     {
@@ -5040,7 +5028,7 @@
       "eligibility": "Students, educators, academic researchers",
       "code": null,
       "source_url": "https://wandb.ai/site/research/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/wandb-academic"
     },
     {
@@ -5052,7 +5040,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.traceloop.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/traceloop-free"
     },
     {
@@ -5064,7 +5052,7 @@
       "eligibility": "Personal projects",
       "code": null,
       "source_url": "https://betterstack.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/betterstack-free"
     },
     {
@@ -5076,7 +5064,7 @@
       "eligibility": "Anyone (personal development of AI applications and models)",
       "code": null,
       "source_url": "https://wandb.ai/site/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/wandb-free"
     },
     {
@@ -5088,7 +5076,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.honeycomb.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/honeycomb-free"
     },
     {
@@ -5100,7 +5088,7 @@
       "eligibility": "Current college, university or technical school students (and select bootcamp students) verified through a New Relic education partner: GitHub Education (Student Developer Pack) or Platzi",
       "code": null,
       "source_url": "https://newrelic.com/students",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/new-relic-for-students"
     },
     {
@@ -5112,7 +5100,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://laminar.sh/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/laminar-free"
     },
     {
@@ -5124,7 +5112,7 @@
       "eligibility": "Startups with fewer than 20 employees and less than $10M raised",
       "code": null,
       "source_url": "https://amplitude.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/amplitude-startups"
     },
     {
@@ -5136,7 +5124,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://langfuse.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/langfuse-hobby-free"
     },
     {
@@ -5148,7 +5136,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.checklyhq.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/checkly-hobby-free"
     },
     {
@@ -5160,7 +5148,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://posthog.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/posthog-free"
     },
     {
@@ -5172,7 +5160,7 @@
       "eligibility": "Individual developers and small projects; no credit card required",
       "code": null,
       "source_url": "https://axiom.co/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/axiom-personal-free"
     },
     {
@@ -5184,7 +5172,7 @@
       "eligibility": "Qualifying startups",
       "code": null,
       "source_url": "https://www.braintrust.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/braintrust-startups"
     },
     {
@@ -5196,7 +5184,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.braintrust.dev/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/braintrust-starter"
     },
     {
@@ -5208,7 +5196,7 @@
       "eligibility": "Early-stage startups: bootstrapped or ≤ USD 5 million in total venture funding, incorporated ≤ 5 years ago, privately held and independent; new or existing Langfuse Cloud customers",
       "code": null,
       "source_url": "https://langfuse.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/langfuse-startups"
     },
     {
@@ -5220,7 +5208,7 @@
       "eligibility": "Enrolled at, employed by or formally affiliated with an accredited academic or research institution, or work intended for peer-review publication (self-certified: researcher, academic, student, teacher)",
       "code": null,
       "source_url": "https://langfuse.com/research",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/langfuse-research-grant"
     },
     {
@@ -5232,7 +5220,7 @@
       "eligibility": "Companies incorporated via Stripe Atlas ($500)",
       "code": null,
       "source_url": "https://stripe.com/atlas",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/stripe-atlas-perks"
     },
     {
@@ -5244,7 +5232,7 @@
       "eligibility": "Mercury business banking customers",
       "code": null,
       "source_url": "https://mercury.com/perks",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mercury-perks-aws"
     },
     {
@@ -5256,7 +5244,7 @@
       "eligibility": "Free Secret account",
       "code": null,
       "source_url": "https://www.joinsecret.com/openai",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/joinsecret-marketplace"
     },
     {
@@ -5268,7 +5256,7 @@
       "eligibility": "Mercury customers",
       "code": null,
       "source_url": "https://mercury.com/perks",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mercury-perks-granola"
     },
     {
@@ -5280,7 +5268,7 @@
       "eligibility": "Mercury customers",
       "code": null,
       "source_url": "https://mercury.com/perks",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mercury-perks-lovable"
     },
     {
@@ -5292,7 +5280,7 @@
       "eligibility": "Ramp customers",
       "code": null,
       "source_url": "https://ramp.com/rewards",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ramp-perks-openai"
     },
     {
@@ -5304,7 +5292,7 @@
       "eligibility": "Brex customers",
       "code": null,
       "source_url": "https://www.brex.com/solutions/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/brex-perks"
     },
     {
@@ -5316,7 +5304,7 @@
       "eligibility": "Mercury customers",
       "code": null,
       "source_url": "https://mercury.com/perks",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mercury-perks-supabase"
     },
     {
@@ -5328,7 +5316,7 @@
       "eligibility": "Not a paying Miro customer, fewer than 100 employees, company-domain email",
       "code": null,
       "source_url": "https://miro.com/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/miro-startups"
     },
     {
@@ -5340,7 +5328,7 @@
       "eligibility": "Startups incorporated within the last 3 years, pre-seed or seed, under 50 people, company domain email, not an existing paying customer (also open to registered nonprofits)",
       "code": null,
       "source_url": "https://beket.ai/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/beket-ai-startups"
     },
     {
@@ -5352,7 +5340,7 @@
       "eligibility": "Venture-backed startups (or affiliated with an Attio startup partner) that signed up within the last 90 days and were incorporated less than 10 years ago.",
       "code": null,
       "source_url": "https://attio.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/attio-startups"
     },
     {
@@ -5364,7 +5352,7 @@
       "eligibility": "Early-stage startups with fewer than 15 employees that are not current Intercom customers",
       "code": null,
       "source_url": "https://www.intercom.com/early-stage",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/intercom-early-stage"
     },
     {
@@ -5376,7 +5364,7 @@
       "eligibility": "Not an existing Atlassian paid customer; VC funded or associated with a partner accelerator or incubator; raised no more than US$10 million in external funding. One 12-month period per startup.",
       "code": null,
       "source_url": "https://www.atlassian.com/software/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/atlassian-startups"
     },
     {
@@ -5388,7 +5376,7 @@
       "eligibility": "Startups affiliated with an official Linear partner; non-paying Linear users with fewer than 50 employees",
       "code": null,
       "source_url": "https://linear.app/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/linear-startups"
     },
     {
@@ -5400,7 +5388,7 @@
       "eligibility": "Anyone (individual Free plan); paid plans start at $20/user/month",
       "code": null,
       "source_url": "https://aws.amazon.com/quick/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/aws-quick-free"
     },
     {
@@ -5412,7 +5400,7 @@
       "eligibility": "Anyone who signs up (Free plan, 1 brand)",
       "code": null,
       "source_url": "https://www.brainpercent.app/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/brainpercent-free"
     },
     {
@@ -5424,7 +5412,7 @@
       "eligibility": "Eligible startups",
       "code": null,
       "source_url": "https://www.notion.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/notion-startups"
     },
     {
@@ -5436,7 +5424,7 @@
       "eligibility": "New Zendesk customers with outside funding (Angel through Series B), under 10 years old, fewer than 250 employees (50-249 must be referred by a partner). 1- and 2-year terms are tied to VC and accelerator partners.",
       "code": null,
       "source_url": "https://www.zendesk.com/business/startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zendesk-startups"
     },
     {
@@ -5448,7 +5436,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.mixedbread.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mixedbread-starter-free"
     },
     {
@@ -5460,7 +5448,7 @@
       "eligibility": "New Standard-plan trial users",
       "code": null,
       "source_url": "https://www.pinecone.io/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/pinecone-standard-trial"
     },
     {
@@ -5472,7 +5460,7 @@
       "eligibility": "Cloudflare Workers Free accounts.",
       "code": null,
       "source_url": "https://developers.cloudflare.com/vectorize/platform/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cloudflare-vectorize-free"
     },
     {
@@ -5484,7 +5472,7 @@
       "eligibility": "Pre-seed/Seed/Series A, <5 years old, <$5M funding",
       "code": null,
       "source_url": "https://qdrant.tech/qdrant-for-startups/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/qdrant-for-startups"
     },
     {
@@ -5496,7 +5484,7 @@
       "eligibility": "1 cluster per user",
       "code": null,
       "source_url": "https://weaviate.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/weaviate-free-forever"
     },
     {
@@ -5508,7 +5496,7 @@
       "eligibility": "<100 employees, Series A or earlier",
       "code": null,
       "source_url": "https://www.pinecone.io/startup-program/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/pinecone-startups"
     },
     {
@@ -5520,7 +5508,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://qdrant.tech/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/qdrant-free-tier"
     },
     {
@@ -5532,7 +5520,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://zilliz.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zilliz-free"
     },
     {
@@ -5544,7 +5532,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://upstash.com/pricing/vector",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/upstash-vector-free"
     },
     {
@@ -5556,7 +5544,7 @@
       "eligibility": "Anyone who signs up for the Starter plan (for trying out and small applications)",
       "code": null,
       "source_url": "https://www.pinecone.io/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/pinecone-starter-free"
     },
     {
@@ -5568,7 +5556,7 @@
       "eligibility": "Existing paying Mixedbread users that raised from institutional VC firms, up to $20M in venture funding",
       "code": null,
       "source_url": "https://www.mixedbread.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/mixedbread-startups"
     },
     {
@@ -5580,7 +5568,7 @@
       "eligibility": "Anyone; pay as you go beyond the included TTS",
       "code": null,
       "source_url": "https://www.inworld.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/inworld-on-demand-free"
     },
     {
@@ -5592,7 +5580,7 @@
       "eligibility": "New Plivo accounts; no credit card required",
       "code": null,
       "source_url": "https://www.plivo.com/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/plivo-free-credits"
     },
     {
@@ -5604,7 +5592,7 @@
       "eligibility": "New accounts (pay-as-you-go)",
       "code": null,
       "source_url": "https://www.retellai.com/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/retell-free-credits"
     },
     {
@@ -5616,7 +5604,7 @@
       "eligibility": "New accounts",
       "code": null,
       "source_url": "https://www.speechmatics.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/speechmatics-100"
     },
     {
@@ -5628,7 +5616,7 @@
       "eligibility": "Startups under 2 years since incorporation, with fewer than 10 employees, a working website and a valid Murf API use case; no API resellers",
       "code": null,
       "source_url": "https://murf.ai/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/murf-startup-program"
     },
     {
@@ -5640,7 +5628,7 @@
       "eligibility": "Founders building voice products (application required)",
       "code": null,
       "source_url": "https://gradium.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/gradium-startups"
     },
     {
@@ -5652,7 +5640,7 @@
       "eligibility": "New pay-as-you-go accounts (the page says to add your card and pay as you go)",
       "code": null,
       "source_url": "https://poly.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/polyai-dialog-signup-credit"
     },
     {
@@ -5664,7 +5652,7 @@
       "eligibility": "Early-stage startups with a working voice AI agent at the center of the product, $500k+ raised (or revenue from production users) and a live product or clear path to launch; application",
       "code": null,
       "source_url": "https://telnyx.com/startups-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/telnyx-startups-program"
     },
     {
@@ -5676,7 +5664,7 @@
       "eligibility": "New Deepgram accounts",
       "code": null,
       "source_url": "https://deepgram.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/deepgram-200-credit"
     },
     {
@@ -5688,7 +5676,7 @@
       "eligibility": "Early-stage startups where voice, video, or physical AI is core to the product; fewer than 50 employees; under $5M raised and pre-Series A ($5M+ reviewed case-by-case); live website with a publicly identifiable founding team; in production or launching within 6 months",
       "code": null,
       "source_url": "https://livekit.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/livekit-startups"
     },
     {
@@ -5700,7 +5688,7 @@
       "eligibility": "New developers signing up for a Telnyx Pretrial account",
       "code": null,
       "source_url": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/telnyx-pretrial-ai-credits"
     },
     {
@@ -5712,7 +5700,7 @@
       "eligibility": "Under 25 employees, self-funded, incubated, accelerated or funded through Series A. Requires a working product or prototype, live website and company email. Existing monthly subscribers excluded.",
       "code": null,
       "source_url": "https://callin.io/startup-grant",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/callin-startups"
     },
     {
@@ -5724,7 +5712,7 @@
       "eligibility": "New accounts (pay-as-you-go, no Success Package)",
       "code": null,
       "source_url": "https://vapi.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/vapi-free-credits"
     },
     {
@@ -5736,7 +5724,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.rime.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/rime-free"
     },
     {
@@ -5760,7 +5748,7 @@
       "eligibility": "New users of Conversational Agents (Dialogflow CX) on Google Cloud",
       "code": null,
       "source_url": "https://cloud.google.com/products/conversational-agents/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/google-conversational-agents-trial-credits"
     },
     {
@@ -5772,7 +5760,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.daily.co/pricing/video-sdk/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/daily-video-free"
     },
     {
@@ -5784,7 +5772,7 @@
       "eligibility": "Startups building with ElevenLabs",
       "code": null,
       "source_url": "https://elevenlabs.io/startup-grants",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/elevenlabs-startup-grants"
     },
     {
@@ -5796,7 +5784,7 @@
       "eligibility": "Startups building with voice/audio, launching within 6 months",
       "code": null,
       "source_url": "https://www.assemblyai.com/contact/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/assemblyai-startups"
     },
     {
@@ -5808,7 +5796,7 @@
       "eligibility": "Accepted startups",
       "code": null,
       "source_url": "https://www.cartesia.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cartesia-startup-grant"
     },
     {
@@ -5820,7 +5808,7 @@
       "eligibility": "New accounts",
       "code": null,
       "source_url": "https://www.gladia.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/gladia-50eur"
     },
     {
@@ -5832,7 +5820,7 @@
       "eligibility": "Startups of up to 20 people building voice AI agents; business email; one application per company",
       "code": null,
       "source_url": "https://talking-avatar.dev/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/talking-avatar-startup-program"
     },
     {
@@ -5844,7 +5832,7 @@
       "eligibility": "Verified university students aged 18+ in the US, Canada, EU27, Australia and UK",
       "code": null,
       "source_url": "https://elevenlabs.io/students",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/elevenlabs-students"
     },
     {
@@ -5856,7 +5844,7 @@
       "eligibility": "Anyone with an Agora account",
       "code": null,
       "source_url": "https://www.agora.io/en/pricing/",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/agora-free-minutes"
     },
     {
@@ -5868,7 +5856,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.ultravox.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/ultravox-free"
     },
     {
@@ -5880,7 +5868,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://livekit.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/livekit-cloud-free"
     },
     {
@@ -5892,7 +5880,7 @@
       "eligibility": "New Pay As You Go accounts",
       "code": null,
       "source_url": "https://www.rev.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/rev-ai-free-credits"
     },
     {
@@ -5904,7 +5892,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://elevenlabs.io/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/elevenlabs-free"
     },
     {
@@ -5916,7 +5904,7 @@
       "eligibility": "Anyone who signs up",
       "code": null,
       "source_url": "https://gradium.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/gradium-free"
     },
     {
@@ -5928,7 +5916,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://suno.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/suno-free"
     },
     {
@@ -5940,7 +5928,7 @@
       "eligibility": "Anyone",
       "code": null,
       "source_url": "https://www.cartesia.ai/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/cartesia-free"
     },
     {
@@ -5952,7 +5940,7 @@
       "eligibility": "New accounts",
       "code": null,
       "source_url": "https://www.assemblyai.com/pricing",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/assemblyai-free"
     },
     {
@@ -5964,7 +5952,7 @@
       "eligibility": "Anyone with a MiMo open platform API key (pay-as-you-go)",
       "code": null,
       "source_url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/xiaomi-mimo-tts-free"
     },
     {
@@ -5976,7 +5964,7 @@
       "eligibility": "Fish Audio API users; development and testing",
       "code": null,
       "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/fish-audio-s2-pro-free"
     },
     {
@@ -5988,7 +5976,7 @@
       "eligibility": "Companies (or teams incorporating within 90 days) building a product on PyAI that is live or launching within six months, with under US $10,000,000 raised in total, incorporated fewer than seven years ago and a working website; not current PyAI annual or enterprise customers; one award per company; application, PyAI picks the tier",
       "code": null,
       "source_url": "https://pyai.com/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/pyai-startups"
     },
     {
@@ -6000,7 +5988,7 @@
       "eligibility": "AI builders / early-stage startups in or near production",
       "code": null,
       "source_url": "https://deepgram.com/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/deepgram-startups"
     },
     {
@@ -6012,7 +6000,7 @@
       "eligibility": "Early- to growth-stage startups building AI-first products (speech, language or conversational AI at the core) with a working prototype, production product or clear technical roadmap; application and review",
       "code": null,
       "source_url": "https://zoom.ai/ai-launchpad",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/zoom-ai-launchpad"
     },
     {
@@ -6024,7 +6012,7 @@
       "eligibility": "Early-stage startups whose product depends on understanding conversations (application)",
       "code": null,
       "source_url": "https://www.pyannote.ai/startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/pyannoteai-startup-program"
     },
     {
@@ -6036,7 +6024,7 @@
       "eligibility": "Companies under 50 employees, or larger companies building a new product with Resemble detection, watermarking or identity verification built in; not an existing paid Resemble customer (free-tier users may apply); one application per company",
       "code": null,
       "source_url": "https://www.resemble.ai/start/builders-grant-startup-program",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/resemble-builders-grant"
     },
     {
@@ -6048,7 +6036,7 @@
       "eligibility": "Startups building on Corti (healthcare/regulated AI); rolling review, answer within two weeks",
       "code": null,
       "source_url": "https://corti.ai/startups",
-      "last_verified": "2026-12-28T06:35:01-05:00",
+      "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/corti-startups"
     }
   ]
