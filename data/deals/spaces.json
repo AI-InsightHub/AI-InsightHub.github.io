@@ -1,86 +1,76 @@
 {
   "source": "spaces",
-  "count": 16,
+  "count": 14,
   "offers": [
-    {
-      "id": "Xelvi/AI-Face-Expression-Editor",
-      "created": "2026-12-28",
-      "likes": 19
-    },
     {
       "id": "linoyts/gnm-face-expression-editor",
       "created": "2026-12-22",
-      "likes": 36
+      "likes": 44
     },
     {
       "id": "Zyphra/ZONOS3-Small",
       "created": "2026-12-22",
-      "likes": 32
+      "likes": 34
     },
     {
       "id": "bgub/pokka-tts",
       "created": "2026-12-22",
-      "likes": 25
+      "likes": 26
     },
     {
       "id": "speridlabs/iris-360",
       "created": "2026-12-21",
-      "likes": 37
+      "likes": 42
     },
     {
       "id": "glebmang/wan2-2-fp8da-aoti-preview-2c-finishing",
       "created": "2026-12-20",
-      "likes": 14
+      "likes": 17
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "created": "2026-12-19",
-      "likes": 53
+      "likes": 57
     },
     {
       "id": "Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
       "created": "2026-12-19",
-      "likes": 43
-    },
-    {
-      "id": "hugging-apps/minimax-h3-image-pose-transfer",
-      "created": "2026-12-18",
-      "likes": 22
+      "likes": 53
     },
     {
       "id": "Zenx122/Krea2T-Revamped",
       "created": "2026-12-15",
-      "likes": 101
+      "likes": 104
     },
     {
       "id": "townbox/FLiTo",
       "created": "2026-12-15",
-      "likes": 66
+      "likes": 71
     },
     {
       "id": "Tbill7787/wan2-2-i2v-v3jm",
       "created": "2026-12-14",
-      "likes": 91
+      "likes": 103
     },
     {
       "id": "Poij3012/Myspace",
       "created": "2026-12-10",
-      "likes": 431
+      "likes": 458
     },
     {
       "id": "facebook/ActionMeshV2",
       "created": "2026-12-10",
-      "likes": 163
+      "likes": 170
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "created": "2026-12-09",
-      "likes": 166
+      "likes": 170
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "created": "2026-12-04",
-      "likes": 119
+      "likes": 129
     }
   ]
 }
