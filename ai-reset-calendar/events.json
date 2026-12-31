@@ -1,0 +1,10 @@
+{
+ "checked":"2026-12-31",
+ "events":[
+ {"app":"Claude","type":"사용량 확대","at":"2026-12-22T04:00","end":"2027-01-04T09:00","note":"대상 Pro·Max·Ultra·Team·좌석제 Enterprise의 5시간 및 주간 한도 차감량이 절반으로 줄어듭니다. 12월 22일 03시 이전 생성 계정 또는 조직 기준이며 제외 조건이 있습니다.","url":"https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"},
+ {"app":"Claude","type":"리셋권 지급","at":"2026-12-22T04:00","note":"연말 행사 시작 기준입니다. 12월 22일 03시 이전 시작한 대상 플랜 및 기존 좌석에 수동 리셋권 1회 제공. 실제 반영 시각은 계정별로 다를 수 있습니다.","url":"https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"},
+ {"app":"Claude","type":"리셋권 만료","at":"2026-12-25T16:59","note":"연말 행사 리셋권 사용 마감. 사용량 확대 종료 시각과 다릅니다.","url":"https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"},
+ {"app":"Claude","type":"확대 종료","at":"2027-01-04T09:00","note":"연말 사용량 2배 혜택이 끝나고 정상 차감됩니다.","url":"https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"}
+ ],
+ "monthly":[{"app":"Copilot","type":"정기 초기화","at":"2026-12-01T09:00","note":"GitHub Copilot 개인용 월간 포함 크레딧이 매월 1일 오전 9시에 초기화됩니다. 잔여분은 이월되지 않습니다.","url":"https://docs.github.com/ko/copilot/concepts/billing-and-usage/individuals/billing"}]
+}

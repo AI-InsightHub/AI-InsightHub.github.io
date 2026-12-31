@@ -212,3 +212,5 @@ body:has(main.deals){background:#fffbf2}
 .category-item .cat-icon{width:40px;height:40px}
 .tools-grid{grid-template-columns:1fr}
 .benchmark-preview small{font-size:12px}}
+
+.header-inner .nav{gap:15px;overflow-x:auto;min-width:0}.header-inner .brand,.header-cta{flex-shrink:0}
