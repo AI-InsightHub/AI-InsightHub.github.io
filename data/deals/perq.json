@@ -1,7 +1,7 @@
 {
   "source": "perq",
   "attribution": "https://perq.sh/",
-  "count": 503,
+  "count": 508,
   "offers": [
     {
       "id": "devzero-inference-free",
@@ -290,6 +290,18 @@
       "source_url": "https://www.singularityapi.dev/startups",
       "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/singularityapi-startups"
+    },
+    {
+      "id": "experiential-free",
+      "vendor": "Experiential Labs",
+      "category": "LLM API",
+      "offer_type": "free tier",
+      "credit_value": "1M free tokens a day",
+      "eligibility": "Free plan users",
+      "code": null,
+      "source_url": "https://www.experientiallabs.ai/pricing",
+      "last_verified": "2026-12-30",
+      "page_url": "https://perq.sh/offers/experiential-free"
     },
     {
       "id": "regolo-free-trial",
@@ -2176,6 +2188,18 @@
       "page_url": "https://perq.sh/offers/exa-startups"
     },
     {
+      "id": "nimble-startups",
+      "vendor": "Nimble",
+      "category": "agents/automation",
+      "offer_type": "startup program",
+      "credit_value": "Up to $20,000 in usage credits",
+      "eligibility": "Bootstrapped through Series A teams building AI products that need fresh web data",
+      "code": null,
+      "source_url": "https://www.nimbleway.com/startups",
+      "last_verified": "2026-12-30",
+      "page_url": "https://perq.sh/offers/nimble-startups"
+    },
+    {
       "id": "linkup-startups",
       "vendor": "Linkup",
       "category": "agents/automation",
@@ -2740,6 +2764,18 @@
       "page_url": "https://perq.sh/offers/oracle-free-tier"
     },
     {
+      "id": "byteplus-startups",
+      "vendor": "BytePlus",
+      "category": "cloud/GPU",
+      "offer_type": "startup program",
+      "credit_value": "Up to $100,000 in cloud coupons",
+      "eligibility": "Innovative startups through Series D with broad market potential in focus industries including AI and enterprise services",
+      "code": null,
+      "source_url": "https://www.byteplus.com/en/contact-us/vstart",
+      "last_verified": "2026-12-30",
+      "page_url": "https://perq.sh/offers/byteplus-startups"
+    },
+    {
       "id": "flyio-startups",
       "vendor": "Fly.io",
       "category": "cloud/GPU",
@@ -2930,6 +2966,18 @@
       "source_url": "https://nebius.com/startups",
       "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/nebius-startups"
+    },
+    {
+      "id": "daytona-research",
+      "vendor": "Daytona",
+      "category": "cloud/GPU",
+      "offer_type": "student/education",
+      "credit_value": "Up to $50,000 in lab credits",
+      "eligibility": "University and nonprofit labs running agents, evaluations or reinforcement learning environments",
+      "code": null,
+      "source_url": "https://www.daytona.com/grants",
+      "last_verified": "2026-12-30",
+      "page_url": "https://perq.sh/offers/daytona-research"
     },
     {
       "id": "scaleway-startup-program",
@@ -4790,6 +4838,18 @@
       "source_url": "https://wiro.ai/startups",
       "last_verified": "2026-12-30T06:27:35-05:00",
       "page_url": "https://perq.sh/offers/wiro-startups"
+    },
+    {
+      "id": "finetunedb-basic",
+      "vendor": "FinetuneDB",
+      "category": "observability",
+      "offer_type": "free tier",
+      "credit_value": "$10 free credit",
+      "eligibility": "Basic plan users",
+      "code": null,
+      "source_url": "https://finetunedb.com/pricing/",
+      "last_verified": "2026-12-30",
+      "page_url": "https://perq.sh/offers/finetunedb-basic"
     },
     {
       "id": "langsmith-startups",

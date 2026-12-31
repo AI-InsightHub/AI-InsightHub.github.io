@@ -1,7 +1,7 @@
 {
   "source": "witratio",
   "attribution": "https://witratio.com/en/deals/",
-  "count": 64,
+  "count": 58,
   "offers": [
     {
       "vendor": "Alibaba Cloud",
@@ -113,24 +113,6 @@
     },
     {
       "vendor": "Deepgram",
-      "title": "Deepgram matches Flux TTS spend with credits, up to $500",
-      "source_url": "https://deepgram.com/pricing",
-      "category": "audio",
-      "offer_type": "free-credits",
-      "ends": "2026-12-31",
-      "last_verified": "2026-11-28"
-    },
-    {
-      "vendor": "Google",
-      "title": "Gemini 3.8 Flash TTS at half price until 31 Dec",
-      "source_url": "https://aistudio.google.com/",
-      "category": "audio",
-      "offer_type": "intro-price",
-      "ends": "2026-12-31",
-      "last_verified": "2026-11-28"
-    },
-    {
-      "vendor": "Deepgram",
       "title": "Deepgram Nova-3 streaming speech-to-text at promo pricing",
       "source_url": "https://deepgram.com/pricing",
       "category": "audio",
@@ -238,15 +220,6 @@
       "last_verified": "2026-11-28"
     },
     {
-      "vendor": "GitHub",
-      "title": "GitHub Copilot Fusion model costs 30% off until 31 Dec",
-      "source_url": "https://github.com/features/copilot",
-      "category": "coding-agent,coding-plan",
-      "offer_type": "discount",
-      "ends": "2026-12-31",
-      "last_verified": "2026-11-28"
-    },
-    {
       "vendor": "Alibaba",
       "title": "Qoder: up to 6,000 bonus credits on your first subscription",
       "source_url": "https://qoder.com/pricing",
@@ -334,15 +307,6 @@
       "category": "coding-plan",
       "offer_type": "free-credits",
       "ends": "9999-12-31",
-      "last_verified": "2026-11-28"
-    },
-    {
-      "vendor": "Google",
-      "title": "Google AI Pro free for one year for US college students",
-      "source_url": "https://gemini.google/students/",
-      "category": "coding-plan,ai-assistant,ai-search,coding-agent",
-      "offer_type": "student",
-      "ends": "2026-12-31",
       "last_verified": "2026-11-28"
     },
     {
@@ -442,24 +406,6 @@
       "category": "image",
       "offer_type": "student",
       "ends": "9999-12-31",
-      "last_verified": "2026-11-28"
-    },
-    {
-      "vendor": "Tencent",
-      "title": "Hunyuan Hy4 API 50% off until 31 Dec",
-      "source_url": "https://cloud.tencent.com/act/pro/tokenplan",
-      "category": "llm",
-      "offer_type": "intro-price",
-      "ends": "2026-12-31",
-      "last_verified": "2026-11-28"
-    },
-    {
-      "vendor": "Tencent",
-      "title": "Hunyuan Hy4 API 50% off on Tencent Cloud International until 31 Dec",
-      "source_url": "https://www.tencentcloud.com/document/product/1300/78937",
-      "category": "llm",
-      "offer_type": "intro-price",
-      "ends": "2026-12-31",
       "last_verified": "2026-11-28"
     },
     {
