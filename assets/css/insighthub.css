@@ -214,3 +214,5 @@ body:has(main.deals){background:#fffbf2}
 .benchmark-preview small{font-size:12px}}
 
 .header-inner .nav{gap:15px;overflow-x:auto;min-width:0}.header-inner .brand,.header-cta{flex-shrink:0}
+
+.header-inner > a.header-cta:is([href="#recommend"],[href="/#recommend"],[href="/tools/"]){display:none!important}
