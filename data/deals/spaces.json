@@ -1,36 +1,31 @@
 {
   "source": "spaces",
-  "count": 14,
+  "count": 13,
   "offers": [
     {
       "id": "linoyts/gnm-face-expression-editor",
       "created": "2026-12-22",
-      "likes": 55
+      "likes": 61
     },
     {
       "id": "Zyphra/ZONOS3-Small",
       "created": "2026-12-22",
-      "likes": 36
-    },
-    {
-      "id": "Ziadhero/Krea2Max",
-      "created": "2026-12-22",
-      "likes": 14
+      "likes": 42
     },
     {
       "id": "speridlabs/iris-360",
       "created": "2026-12-21",
-      "likes": 44
+      "likes": 51
     },
     {
       "id": "glebmang/wan2-2-fp8da-aoti-preview-2c-finishing",
       "created": "2026-12-20",
-      "likes": 20
+      "likes": 23
     },
     {
       "id": "Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
       "created": "2026-12-19",
-      "likes": 64
+      "likes": 68
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -40,37 +35,37 @@
     {
       "id": "Zenx122/Krea2T-Revamped",
       "created": "2026-12-15",
-      "likes": 111
+      "likes": 120
     },
     {
       "id": "townbox/FLiTo",
       "created": "2026-12-15",
-      "likes": 71
+      "likes": 73
     },
     {
       "id": "Tbill7787/wan2-2-i2v-v3jm",
       "created": "2026-12-14",
-      "likes": 111
+      "likes": 115
     },
     {
       "id": "Poij3012/Myspace",
       "created": "2026-12-10",
-      "likes": 490
+      "likes": 504
     },
     {
       "id": "facebook/ActionMeshV2",
       "created": "2026-12-10",
-      "likes": 178
+      "likes": 185
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "created": "2026-12-09",
-      "likes": 174
+      "likes": 175
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "created": "2026-12-04",
-      "likes": 138
+      "likes": 143
     }
   ]
 }
