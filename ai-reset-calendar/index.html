@@ -16,14 +16,14 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI 리셋 캘린더 | 사용량 한도 초기화 및 리셋권 일정 · AI InsightHub</title>
-<meta name="description" content="Claude 리셋권 만료와 GitHub Copilot 크레딧 초기화 일정을 한국시간으로 확인하고 ChatGPT, Codex, Gemini의 다음 사용량 초기화 알림을 등록하세요.">
+<meta name="description" content="Manus, Lovable, Gemini API, GitHub Copilot의 정기 초기화 및 Claude 이벤트 일정을 한국시간으로 확인하고 ChatGPT, Codex, Gemini의 다음 사용량 초기화 알림을 등록하세요.">
 <link rel="canonical" href="https://ai-insighthub.github.io/ai-reset-calendar/">
 <meta property="og:title" content="AI 사용량 리셋 캘린더"><meta property="og:url" content="https://ai-insighthub.github.io/ai-reset-calendar/">
 <meta property="og:image" content="https://ai-insighthub.github.io/images/og-ai-insighthub.png">
-<link rel="stylesheet" href="/assets/css/insighthub.css"><link rel="stylesheet" href="calendar.css">
+<link rel="stylesheet" href="/assets/css/insighthub.css"><link rel="stylesheet" href="calendar.css?v=2">
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="AI 리셋 소식">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI 사용량 리셋 캘린더","url":"https://ai-insighthub.github.io/ai-reset-calendar/"}</script>
-<script defer src="calendar.js"></script></head>
+<script defer src="calendar.js?v=2"></script></head>
 <body>
 <a class="skip-link" href="#main">본문 바로가기</a>
 <header class="header">
@@ -38,11 +38,12 @@
 <main id="main">
 <div class="row"><div><small>AI INSIGHTHUB　 /　 한국시간 KST</small><h1>AI 리셋 캘린더</h1></div><a class="primary" href="#personal">＋ 내 일정 추가</a></div>
 <section id="up" aria-live="polite">공식 일정을 확인하고 있습니다.</section>
+<section class="panel" id="regular" hidden></section>
 <div class="panel">
 <div class="row"><div><button id="prev" aria-label="이전 달">‹</button> <strong id="month"></strong> <button id="next" aria-label="다음 달">›</button> <button id="today">오늘</button></div><div><button id="mode">목록 보기</button> <a href="feed.xml">RSS</a> · <a href="events.ics">전체 ICS</a></div></div>
 <div class="filters"><select id="service" aria-label="서비스"><option value="">전체 서비스</option></select><select id="kind" aria-label="유형"><option value="">전체 유형</option></select><label><input type="checkbox" id="mine"> 내 일정만</label></div>
-<div id="grid"></div><div id="details" aria-live="polite"></div></div>
-<section id="personal" class="panel"><h2>내 초기화 알림</h2>
+<label class="toggle"><input id="daily" type="checkbox"> 달력과 목록에 매일 반복 일정 포함</label><div id="grid"></div><div id="details" aria-live="polite"></div></div>
+<details class="panel"><summary>서비스별 공식 안내 및 개인 일정 등록</summary><p>공용 시각이 없는 서비스는 계정의 사용량 화면에서 다음 초기화 시각을 확인하세요.</p><div id="guides"></div></details><section id="personal" class="panel"><h2>내 초기화 알림</h2>
 <p>계정에 표시된 다음 시각을 한국시간으로 입력하세요. 이 브라우저에만 저장됩니다.</p>
 <form id="add"><select id="app" aria-label="내 서비스"></select><select id="type" aria-label="내 일정 유형"><option>한도 초기화</option><option>주간 초기화</option><option>리셋권 만료</option><option>크레딧 지급</option></select><input required type="datetime-local" id="time" aria-label="한국시간"><button class="primary">저장</button></form>
 <div id="saved"></div><p><button id="notify">브라우저 알림 켜기</button> <span id="status" role="status"></span></p>
