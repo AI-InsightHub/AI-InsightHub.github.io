@@ -70,6 +70,23 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:5cfc512953b1d4edef47cdd4@ai-insighthub.github.io
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T180000Z
+SUMMARY:ChatGPT Skydive 무료 체험 종료
+DESCRIPTION:대상 Plus 계정(유럽경제지역·영국·스위스 제외
+ )과 Business Standard 좌석의 주 1시간 무료 체험이 종료됩니
+ 다. 잔여 시간도 만료됩니다. 미국 태평양시간 1월 2일 
+ 오전 10시 기준입니다.
+URL:https://help.openai.com/en/articles/20001753-skydive-holiday-promo
+DURATION:PT10M
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AI reset
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c1cd8275cd0028a8f151696d@ai-insighthub.github.io
 DTSTAMP:20270101T000000Z
 DTSTART:20270101T000000Z
@@ -833,6 +850,30 @@ RDATE:20281230T080000Z
 RDATE:20281231T080000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:e1f39420662b382a6fd51998@ai-insighthub.github.io
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T000000Z
+SUMMARY:OpenRouter 일간 예산 한도 초기화
+DESCRIPTION:조직에서 일간 지출 한도(Guardrails)를 설정한 대
+ 상에만 적용됩니다. UTC 기준 매일 자정에 지출 집계가 
+ 다시 시작됩니다. 크레딧 지급은 없습니다.
+URL:https://www.openrouter.ai/docs/guides/features/guardrails
+DURATION:PT10M
+RRULE:FREQ=DAILY
+END:VEVENT
+BEGIN:VEVENT
+UID:eb67a74e739ea997fa1de09e@ai-insighthub.github.io
+DTSTAMP:20270101T000000Z
+DTSTART:20270104T000000Z
+SUMMARY:OpenRouter 주간 예산 한도 초기화
+DESCRIPTION:조직에서 주간 지출 한도(Guardrails)를 설정한 대
+ 상에만 적용됩니다. UTC 기준 매주 월요일 자정에 지출 
+ 집계가 다시 시작됩니다. 크레딧 지급은 없습니다.
+URL:https://www.openrouter.ai/docs/guides/features/guardrails
+DURATION:PT10M
+RRULE:FREQ=WEEKLY
+END:VEVENT
+BEGIN:VEVENT
 UID:dfaf64d25fb22365807f20e9@ai-insighthub.github.io
 DTSTAMP:20270101T000000Z
 DTSTART:20261201T000000Z
@@ -853,6 +894,31 @@ SUMMARY:Lovable 월간 무료 제공량
 DESCRIPTION:무료 플랜의 Cloud·AI·커넥터 제공량이 갱신됩니
  다. 유료 플랜은 결제 주기를 확인하세요.
 URL:https://docs.lovable.dev/introduction/out-of-credits
+DURATION:PT10M
+RRULE:FREQ=MONTHLY
+END:VEVENT
+BEGIN:VEVENT
+UID:cd14f341fc7ffb1e44183822@ai-insighthub.github.io
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T000000Z
+SUMMARY:Manus 무료 계정 월간 한도
+DESCRIPTION:무료 계정의 일일 무료 크레딧 사용 상한(월 1\,5
+ 00)이 매월 1일 00:00 UTC에 초기화됩니다. 일일 크레딧은 
+ 로그인해야 받을 수 있습니다.
+URL:https://help.manus.im/en/articles/11985189-what-should-i-do-if-my-daily
+ -refresh-credits-have-not-refreshed
+DURATION:PT10M
+RRULE:FREQ=MONTHLY
+END:VEVENT
+BEGIN:VEVENT
+UID:3eca1b2cbd0cd8d8043caa6c@ai-insighthub.github.io
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T000000Z
+SUMMARY:OpenRouter 월간 예산 한도 초기화
+DESCRIPTION:조직에서 월간 지출 한도(Guardrails)를 설정한 대
+ 상에만 적용됩니다. UTC 기준 매월 1일 자정에 지출 집계
+ 가 다시 시작됩니다. 크레딧 지급은 없습니다.
+URL:https://www.openrouter.ai/docs/guides/features/guardrails
 DURATION:PT10M
 RRULE:FREQ=MONTHLY
 END:VEVENT

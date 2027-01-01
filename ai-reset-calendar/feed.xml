@@ -29,6 +29,12 @@
       <guid isPermaLink="false">cb2831166701347612853a87@ai-insighthub.github.io</guid>
     </item>
     <item>
+      <title>ChatGPT Skydive 무료 체험 종료</title>
+      <link>https://help.openai.com/en/articles/20001753-skydive-holiday-promo</link>
+      <description> 2027-01-03 03:00 KST · 대상 Plus 계정(유럽경제지역·영국·스위스 제외)과 Business Standard 좌석의 주 1시간 무료 체험이 종료됩니다. 잔여 시간도 만료됩니다. 미국 태평양시간 1월 2일 오전 10시 기준입니다.</description>
+      <guid isPermaLink="false">5cfc512953b1d4edef47cdd4@ai-insighthub.github.io</guid>
+    </item>
+    <item>
       <title>Manus 일일 크레딧</title>
       <link>https://help.manus.im/en/articles/11711121-will-my-daily-refresh-credits-accumulate-or-reset</link>
       <description>매일 2027-01-01 09:00 KST · 일일 갱신 대상 계정에 적용됩니다. 월간 한도에 도달하면 지급이 중단될 수 있습니다.</description>
@@ -47,6 +53,18 @@
       <guid isPermaLink="false">bec33a6d06f285757b8c3086@ai-insighthub.github.io</guid>
     </item>
     <item>
+      <title>OpenRouter 일간 예산 한도 초기화</title>
+      <link>https://www.openrouter.ai/docs/guides/features/guardrails</link>
+      <description>매일 2027-01-01 09:00 KST · 조직에서 일간 지출 한도(Guardrails)를 설정한 대상에만 적용됩니다. UTC 기준 매일 자정에 지출 집계가 다시 시작됩니다. 크레딧 지급은 없습니다.</description>
+      <guid isPermaLink="false">e1f39420662b382a6fd51998@ai-insighthub.github.io</guid>
+    </item>
+    <item>
+      <title>OpenRouter 주간 예산 한도 초기화</title>
+      <link>https://www.openrouter.ai/docs/guides/features/guardrails</link>
+      <description>매주 2027-01-04 09:00 KST · 조직에서 주간 지출 한도(Guardrails)를 설정한 대상에만 적용됩니다. UTC 기준 매주 월요일 자정에 지출 집계가 다시 시작됩니다. 크레딧 지급은 없습니다.</description>
+      <guid isPermaLink="false">eb67a74e739ea997fa1de09e@ai-insighthub.github.io</guid>
+    </item>
+    <item>
       <title>Copilot 정기 초기화</title>
       <link>https://docs.github.com/en/copilot/reference/copilot-billing/license-changes</link>
       <description>매월 2026-12-01 09:00 KST · GitHub Copilot 개인용 월간 포함 크레딧이 매월 1일 오전 9시에 초기화됩니다. 잔여분은 이월되지 않습니다.</description>
@@ -57,6 +75,18 @@
       <link>https://docs.lovable.dev/introduction/out-of-credits</link>
       <description>매월 2027-01-01 09:00 KST · 무료 플랜의 Cloud·AI·커넥터 제공량이 갱신됩니다. 유료 플랜은 결제 주기를 확인하세요.</description>
       <guid isPermaLink="false">6c3913bc1db8a3446398d90b@ai-insighthub.github.io</guid>
+    </item>
+    <item>
+      <title>Manus 무료 계정 월간 한도</title>
+      <link>https://help.manus.im/en/articles/11985189-what-should-i-do-if-my-daily-refresh-credits-have-not-refreshed</link>
+      <description>매월 2027-01-01 09:00 KST · 무료 계정의 일일 무료 크레딧 사용 상한(월 1,500)이 매월 1일 00:00 UTC에 초기화됩니다. 일일 크레딧은 로그인해야 받을 수 있습니다.</description>
+      <guid isPermaLink="false">cd14f341fc7ffb1e44183822@ai-insighthub.github.io</guid>
+    </item>
+    <item>
+      <title>OpenRouter 월간 예산 한도 초기화</title>
+      <link>https://www.openrouter.ai/docs/guides/features/guardrails</link>
+      <description>매월 2027-01-01 09:00 KST · 조직에서 월간 지출 한도(Guardrails)를 설정한 대상에만 적용됩니다. UTC 기준 매월 1일 자정에 지출 집계가 다시 시작됩니다. 크레딧 지급은 없습니다.</description>
+      <guid isPermaLink="false">3eca1b2cbd0cd8d8043caa6c@ai-insighthub.github.io</guid>
     </item>
   </channel>
 </rss>
