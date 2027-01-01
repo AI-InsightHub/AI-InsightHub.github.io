@@ -38,11 +38,11 @@
 <main id="main">
 <div class="row"><div><small>AI INSIGHTHUB　 /　 한국시간 KST</small><h1>AI 리셋 캘린더</h1></div><a class="primary" href="#personal">＋ 내 일정 추가</a></div>
 <section id="up" aria-live="polite">공식 일정을 확인하고 있습니다.</section>
-<section class="panel" id="regular" hidden></section>
 <div class="panel">
 <div class="row"><div><button id="prev" aria-label="이전 달">‹</button> <strong id="month"></strong> <button id="next" aria-label="다음 달">›</button> <button id="today">오늘</button></div><div><button id="mode">목록 보기</button> <a href="feed.xml">RSS</a> · <a href="events.ics">전체 ICS</a></div></div>
 <div class="filters"><select id="service" aria-label="서비스"><option value="">전체 서비스</option></select><select id="kind" aria-label="유형"><option value="">전체 유형</option></select><label><input type="checkbox" id="mine"> 내 일정만</label></div>
 <label class="toggle"><input id="daily" type="checkbox"> 달력과 목록에 매일 반복 일정 포함</label><div id="grid"></div><div id="details" aria-live="polite"></div></div>
+<section class="panel" id="regular" hidden></section>
 <details class="panel"><summary>서비스별 공식 안내 및 개인 일정 등록</summary><p>공용 시각이 없는 서비스는 계정의 사용량 화면에서 다음 초기화 시각을 확인하세요.</p><div id="guides"></div></details><section id="personal" class="panel"><h2>내 초기화 알림</h2>
 <p>계정에 표시된 다음 시각을 한국시간으로 입력하세요. 이 브라우저에만 저장됩니다.</p>
 <form id="add"><select id="app" aria-label="내 서비스"></select><select id="type" aria-label="내 일정 유형"><option>한도 초기화</option><option>주간 초기화</option><option>리셋권 만료</option><option>크레딧 지급</option></select><input required type="datetime-local" id="time" aria-label="한국시간"><button class="primary">저장</button></form>
