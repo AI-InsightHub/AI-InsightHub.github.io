@@ -1,7 +1,7 @@
 {
   "source": "perq",
   "attribution": "https://perq.sh/",
-  "count": 508,
+  "count": 513,
   "offers": [
     {
       "id": "devzero-inference-free",
@@ -1372,6 +1372,18 @@
       "page_url": "https://perq.sh/offers/neevcloud-sandbox-free"
     },
     {
+      "id": "scrapingant-free",
+      "vendor": "ScrapingAnt",
+      "category": "agents/automation",
+      "offer_type": "free tier",
+      "credit_value": "10,000 API credits per month",
+      "eligibility": "Free accounts, no card required",
+      "code": null,
+      "source_url": "https://scrapingant.com/",
+      "last_verified": "2027-01-01",
+      "page_url": "https://perq.sh/offers/scrapingant-free"
+    },
+    {
       "id": "tabstack-free-credits",
       "vendor": "Mozilla (Tabstack)",
       "category": "agents/automation",
@@ -1382,6 +1394,18 @@
       "source_url": "https://tabstack.ai/pricing",
       "last_verified": "2027-01-01T06:25:07-05:00",
       "page_url": "https://perq.sh/offers/tabstack-free-credits"
+    },
+    {
+      "id": "scrapingdog-free",
+      "vendor": "Scrapingdog",
+      "category": "agents/automation",
+      "offer_type": "signup credit",
+      "credit_value": "100 free API credits",
+      "eligibility": "New accounts, no card required",
+      "code": null,
+      "source_url": "https://www.scrapingdog.com/pricing/",
+      "last_verified": "2027-01-01",
+      "page_url": "https://perq.sh/offers/scrapingdog-free"
     },
     {
       "id": "searchapi-free",
@@ -1514,6 +1538,18 @@
       "source_url": "https://searlo.tech",
       "last_verified": "2027-01-01T06:25:07-05:00",
       "page_url": "https://perq.sh/offers/searlo-free-credits"
+    },
+    {
+      "id": "kasaro-trial",
+      "vendor": "Kasaro",
+      "category": "agents/automation",
+      "offer_type": "signup credit",
+      "credit_value": "5 GB of residential proxy traffic for 30 days",
+      "eligibility": "New accounts with a payment card",
+      "code": null,
+      "source_url": "https://kasaro.com/",
+      "last_verified": "2027-01-01",
+      "page_url": "https://perq.sh/offers/kasaro-trial"
     },
     {
       "id": "anchor-browser-free",
@@ -3592,6 +3628,18 @@
       "page_url": "https://perq.sh/offers/heydeer-free"
     },
     {
+      "id": "zerobounce-free",
+      "vendor": "ZeroBounce",
+      "category": "dev tools",
+      "offer_type": "free tier",
+      "credit_value": "100 email verifications per month",
+      "eligibility": "Signups with a business or premium email domain",
+      "code": null,
+      "source_url": "https://www.zerobounce.net/pricing",
+      "last_verified": "2027-01-01",
+      "page_url": "https://perq.sh/offers/zerobounce-free"
+    },
+    {
       "id": "greptile-starter-free",
       "vendor": "Greptile",
       "category": "dev tools",
@@ -4706,6 +4754,18 @@
       "source_url": "https://platform.stability.ai/pricing",
       "last_verified": "2027-01-01T06:25:07-05:00",
       "page_url": "https://perq.sh/offers/stability-25-credits"
+    },
+    {
+      "id": "pixverse-activate",
+      "vendor": "PixVerse",
+      "category": "image/video",
+      "offer_type": "marketplace perk",
+      "credit_value": "3,000 free API credits and 10% off PixVerse API services",
+      "eligibility": "Eligible AWS Activate startups",
+      "code": null,
+      "source_url": "https://pixverse.ai/en/blog/pixverse-aws-activate-startup-api-offer",
+      "last_verified": "2027-01-01",
+      "page_url": "https://perq.sh/offers/pixverse-activate"
     },
     {
       "id": "synthesia-free",
